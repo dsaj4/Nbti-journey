@@ -8,3 +8,25 @@ reports/
 __pycache__/
 *.pyc
 .agents/godotmaker.yaml
+
+# Godot
+.godot/
+*.import
+export_presets.cfg
+reports/
+
+# GodotMaker tooling
+.claude/
+
+# Build artifacts
+*.translation
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.swp
+*~
