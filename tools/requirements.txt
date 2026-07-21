@@ -1,0 +1,5 @@
+xai-sdk
+google-genai
+openai
+requests
+pillow

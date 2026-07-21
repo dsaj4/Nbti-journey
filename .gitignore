@@ -1,0 +1,10 @@
+.godotmaker/state.json
+.godotmaker/metrics.jsonl
+.godotmaker/metrics_current.jsonl
+.godotmaker/traces/
+.godotmaker/applied_migrations.json
+.godotmaker/logs/
+reports/
+__pycache__/
+*.pyc
+.agents/godotmaker.yaml
