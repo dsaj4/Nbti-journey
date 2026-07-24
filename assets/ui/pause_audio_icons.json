@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "asset_id": "pause_audio_icons",
+  "tag": "v0.1.0",
+  "runtime_artifact": "region_atlas",
+  "atlas_path": "assets/ui/pause_audio_icons.png",
+  "regions": [
+    {
+      "name": "pause",
+      "rect": [70, 13, 77, 98],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "continue",
+      "rect": [215, 12, 84, 99],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "restart",
+      "rect": [353, 6, 96, 109],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "return_title",
+      "rect": [59, 140, 103, 102],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "mute",
+      "rect": [209, 142, 93, 102],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "unmute",
+      "rect": [352, 143, 106, 98],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    }
+  ]
+}

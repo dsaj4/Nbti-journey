@@ -1,0 +1,37 @@
+Template: illustration-art-style (reference cases 346 and 6). Create one production-ready reusable UI surface atlas source, not a screen mockup.
+
+REFERENCE IMAGE ROLES
+- Reference 1, scene_PauseOverlay: primary shape anchor for the paper modal, flat rectangular command surfaces, thin hand-inked borders, restrained corner treatment, and quiet paper interior.
+- Reference 2, scene_JudgmentView: primary interaction-state anchor for stable choice rows, focus readability, deep-teal line weight, paper/mineral palette, and tiny vermilion commitment accents.
+- Reference 3, scene_TravelNoteView: secondary material anchor for low-contrast paper-white texture and wavering charcoal/teal ink.
+- Preserve only those UI materials, ink character, palette relationships, rectangular geometry, and state clarity. Change the screenshots into six isolated reusable components. Do not reproduce any screen layout, landscape, text area, icon, label, or composite interface from the references.
+
+CANVAS AND LAYOUT
+- Native square 1024x1024 canvas.
+- Entire background is one perfectly flat solid chroma key color #FF00FF, including all gutters and all canvas edges.
+- Arrange exactly six isolated components in a deliberate three-column by two-row reading order, with generous clear magenta separation and no touching or overlap:
+  top row: button_surface, panel_surface, focus_frame
+  bottom row: selected_frame, disabled_surface, divider
+- Keep every component wholly inside its visual cell with broad magenta gutters. No grid lines, captions, labels, swatches, annotations, or extra objects.
+
+COMPONENT CONTRACT
+1. button_surface: a wide stable rectangular paper-white button surface, 0-6px corner character, wavering deep-teal/charcoal ink border, low-frequency center, consistent border thickness, no icon and no text. Its center and edge bands must support NinePatch scaling.
+2. panel_surface: a larger stable rectangular paper-white panel surface, 0-6px corners, a slightly stronger double or offset ink perimeter, very quiet mineral-cyan paper wash near the edge, broad low-frequency center, no internal sections. Its center and edge bands must support NinePatch scaling.
+3. focus_frame: a hollow transparent-inside rectangular focus frame, visibly thicker double ink outline with four small outward corner ticks or breaks. It must remain identifiable by outline shape without color.
+4. selected_frame: a hollow transparent-inside rectangular selected frame, single deep-teal outline plus two restrained vermilion corner notches or seal-like brush tabs. It must have a different silhouette/outline rhythm from focus_frame, not merely a different color.
+5. disabled_surface: a wide stable paper surface in fog-shadow gray with a broken/dashed secondary inner contour and one clipped corner cue. It must remain identifiable as disabled by shape and line treatment without relying only on desaturation. No cross-out symbol.
+6. divider: one long thin horizontal hand-inked divider with a restrained mineral-cyan secondary stroke and tapered irregular ends; no ornaments and no text.
+
+VISUAL STYLE
+- Original non-pixel 2D hand-painted paper/mineral interface art.
+- Clean but naturally wavering deep-teal #244C51 and charcoal #272D2B ink.
+- Low-contrast paper white #F3F0E5, restrained mineral cyan #4F8990 and fog shadow #667577, with vermilion #B4493E only on the selected-frame accents.
+- Matte pigment, subtle fibers, crisp runtime-size silhouettes, controlled detail, no beige-only or monochrome result.
+- Stable rectangles only; corners square to subtly hand-rounded, never pills.
+
+STRICT NEGATIVE CONSTRAINTS
+- No readable text, pseudo-text, letters, numbers, labels, symbols, icons, writing strokes, logos, signature, or watermark.
+- No full screen, app screenshot, menu, HUD, card frame, portrait frame, nested panel, tabs, page stack, progress bar, badge, reward, scenery, character, props, or decorative border around the overall canvas.
+- No transparent/checkerboard background request; render the specified solid #FF00FF extraction background.
+- No cast shadow, drop shadow, ambient shadow halo, glow, bloom, gradient orb, bokeh, glossy 3D, pixel art, photorealism, heavy vignette, sepia-only palette, purple bias, or dark-blue monochrome.
+- Exactly six components and nothing else.

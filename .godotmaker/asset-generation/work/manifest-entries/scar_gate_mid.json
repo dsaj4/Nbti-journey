@@ -1,0 +1,73 @@
+{
+  "asset_id": "scar_gate_mid",
+  "tag": "v0.1.0",
+  "family": "background",
+  "production_shape": "single_image",
+  "runtime_role": "scar_gate_mid_background",
+  "source_path": ".godotmaker/asset-generation/sources/scar_gate_mid_source.png",
+  "final_path": "assets/backgrounds/scar_gate_mid.png",
+  "target_size": "1280x720",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_mid.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "provider": "external:gpt-image-2-style-library",
+    "provider_metadata_path": ".godotmaker/asset-generation/sources/scar_gate_mid_source.png.json",
+    "generation_mode": "image_generated",
+    "requested_dimensions": "1536x1024",
+    "returned_dimensions": "1536x1024",
+    "crop_mode": "center_crop",
+    "crop_box": [
+      0,
+      80,
+      1536,
+      944
+    ],
+    "final_dimensions": "1280x720",
+    "stretching": false,
+    "reference_inputs": [
+      ".godotmaker/asset-generation/sources/scar_gate_far_source.png"
+    ],
+    "generation_attempts": 2,
+    "source_sha256": "188c77b1519b53dcd4ecc0e6981c76ab641737cf764f530f840453ecbdf511ef",
+    "processed_sha256": "9b98e1df1860efce8df555fe457d62157a46b7ae741c352f44a68c5ff07d3fee",
+    "final_sha256": "9b98e1df1860efce8df555fe457d62157a46b7ae741c352f44a68c5ff07d3fee",
+    "chroma_processing": {
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "processed_path": ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.json",
+      "soft_threshold": 0.25,
+      "hard_threshold": 0.5,
+      "spill_threshold": 0.18,
+      "fade_start_x": 650,
+      "max_visible_x": 704,
+      "right_fade_pixels": 23766,
+      "source_spill_pixels": 1676,
+      "edge_color_propagated_pixels": 1676,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0,
+      "nonzero_alpha_x_gte_704": 0,
+      "ok": true
+    },
+    "finalization": {
+      "tool": "tools/asset_image_finalize.py",
+      "required_aspect": "16:9",
+      "aspect_delta": 0.0,
+      "resize_applied": false,
+      "no_origin": true,
+      "output_mode": "RGBA"
+    },
+    "visual_inspection_notes": "PASS: Native RGBA inspection and enlarged compositing over scar_gate_far show intact broken-gate stones, readable central passage, clean alpha edges without magenta or green fringe, a natural x=650-703 scenic fade, and no visible content at x>=704. The right-side 45 percent text-safe field remains clear."
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Accepted transparent middle layer for the scar-gate landscape; combines with scar_gate_far beneath and the separate foreground layer when available."
+}

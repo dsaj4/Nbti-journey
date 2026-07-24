@@ -1,0 +1,97 @@
+{
+  "asset_id": "wenxi_emblem",
+  "tag": "v0.1.0",
+  "family": "card_component_sheet",
+  "production_shape": "curation_required",
+  "runtime_role": "wenxi_missing_condition_gap_emblem",
+  "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+  "final_path": "assets/cards/wenxi_emblem.png",
+  "target_size": "256x256",
+  "target_aspect": "1:1",
+  "derived_from": "method_emblems_sheet",
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "curation": {
+    "status": "selected",
+    "strategy": "transparent_grid",
+    "report_path": ".godotmaker/asset-generation/curation/method_emblems/curation.json",
+    "selected_count": 2,
+    "rejected_count": 0,
+    "selected_candidate_ids": [
+      "method_emblems_sheet.wenxi",
+      "method_emblems_sheet.yanhen"
+    ]
+  },
+  "qc": {
+    "curation_candidate": {
+      "candidate_id": "method_emblems_sheet.wenxi",
+      "name": "wenxi",
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "crop_bbox": [
+        78,
+        88,
+        418,
+        439
+      ],
+      "component_count": 5,
+      "selected_component_bbox": null,
+      "selected_component_area": null
+    },
+    "provider": {
+      "provider": "external:gpt-image-2-style-library",
+      "model": "gpt-image-2",
+      "metadata_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+      "generation_mode": "image_generated",
+      "requested_size": "1536x1024",
+      "returned_size": "1536x1024",
+      "crop_box": [0, 128, 1536, 896],
+      "final_size": "1024x512",
+      "stretching": false,
+      "attempt_count": 1,
+      "semantic_cell": "left"
+    },
+    "processed_source": {
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "380F17777CDA2BA17EDB88425F58CCEBDE88D3159678C30EF4A005E223D05E90",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 1558,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "finalization": {
+      "fit": "contain",
+      "target_size": [256, 256],
+      "padding": "transparent_centered",
+      "stretching": false,
+      "mode": "RGBA",
+      "alpha_bounds": [16, 13, 239, 243],
+      "sha256": "366600B5069B06EB658D32E955682751DFF80705CD8F6AFA6163B1DA03DAC5DE",
+      "visual_qa": "pass",
+      "composite_path": ".godotmaker/asset-generation/curation/method_emblems/qa_emblems_alpha_composite.png"
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "display_size": [88, 88],
+      "incomplete_map_contour_clear": true,
+      "single_gap_locator_clear": true,
+      "lantern_gold_accent_clear": true,
+      "combat_skill_reading": false,
+      "preview_path": ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+    }
+  },
+  "preview_path": "assets/cards/wenxi_emblem.png",
+  "notes": "Left-cell Wenxi emblem selected from the deliberate 2x1 sheet: incomplete map contour with one lantern-gold gap locator, contain-fit to 256x256 RGBA and legible at 88x88."
+}

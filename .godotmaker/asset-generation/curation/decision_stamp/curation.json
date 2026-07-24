@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "ok": true,
+  "asset_id": "decision_stamp",
+  "tag": "v0.1.0",
+  "source": ".godotmaker\\asset-generation\\processed\\decision_stamp_keyed.png",
+  "source_path": ".godotmaker\\asset-generation\\processed\\decision_stamp_keyed.png",
+  "strategy": "transparent_autoslice",
+  "status": "selected",
+  "background": "transparent",
+  "cleanup": {
+    "background": "transparent",
+    "magenta_threshold": null,
+    "magenta_edge_threshold": null,
+    "removed_pixels": 0,
+    "edge_removed_pixels": 0
+  },
+  "snap_mode": "autoslice",
+  "component_mode": "all",
+  "component_padding": 256,
+  "min_component_area": 8,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "edge_touch_margin": 4,
+  "grid": {
+    "cols": 1,
+    "rows": 1
+  },
+  "cell_size": [
+    256,
+    256
+  ],
+  "candidates": [
+    {
+      "candidate_id": "decision_stamp.decision_stamp",
+      "name": "decision_stamp",
+      "path": ".godotmaker\\asset-generation\\curation\\decision_stamp\\decision_stamp.png",
+      "state": "selected",
+      "bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "crop_bbox": [
+        45,
+        44,
+        211,
+        212
+      ],
+      "component_count": 1,
+      "selected_component_bbox": [
+        45,
+        44,
+        211,
+        212
+      ],
+      "selected_component_area": 27888,
+      "role": "route_commitment_seal",
+      "final_path": "assets\\ui\\decision_stamp.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\decision_stamp\\decision_stamp.png",
+        "path": "assets\\ui\\decision_stamp.png",
+        "bytes": 45513,
+        "width": 256,
+        "height": 256,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 256,
+        "original_height": 256,
+        "label": "decision_stamp",
+        "asset_id": "decision_stamp"
+      }
+    }
+  ],
+  "accepted": [
+    {
+      "name": "decision_stamp",
+      "candidate_id": "decision_stamp.decision_stamp",
+      "state": "candidate",
+      "index": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": 27888,
+      "selected_component_bbox": [
+        45,
+        44,
+        211,
+        212
+      ],
+      "path": ".godotmaker\\asset-generation\\curation\\decision_stamp\\decision_stamp.png",
+      "crop_bbox": [
+        45,
+        44,
+        211,
+        212
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 4,
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "rejected": [],
+  "accepted_count": 1,
+  "rejected_count": 0,
+  "edge_touch_candidates": [],
+  "selected_count": 1,
+  "selected_candidate_ids": [
+    "decision_stamp.decision_stamp"
+  ],
+  "provider_source_path": ".godotmaker/asset-generation/sources/decision_stamp_source.png",
+  "processing": {
+    "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+    "processed_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.png",
+    "report_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.json",
+    "source_sha256": "3F0030E9AB4DF0092ADBD2812FBDC35B011B3E0A962F870D4866FF3F138AA370",
+    "ok": true,
+    "soft_threshold": 0.45,
+    "hard_threshold": 0.7,
+    "spill_threshold": 0.18,
+    "edge_color_propagated_pixels": 229,
+    "source_spill_pixels": 229,
+    "unresolved_partial_pixels": 0,
+    "residual_magenta_pixels": 0
+  },
+  "finalization": {
+    "target_size": [256, 256],
+    "fit": "source_canvas_preserved",
+    "padding": "transparent",
+    "stretching": false,
+    "selection_tool": "tools/asset_curation_select.py"
+  },
+  "visual_qa": {
+    "status": "pass",
+    "runtime_sizes": [96, 72],
+    "transparent_canvas_border": true,
+    "semantic_checks": "One abstract converging-route seal; no glyph, pseudo-text, checkmark, star, trophy, reward badge, glow, or celebration."
+  },
+  "notes": "Single restrained route-commitment seal selected from the normalized transparent source at its native 256x256 final canvas."
+}

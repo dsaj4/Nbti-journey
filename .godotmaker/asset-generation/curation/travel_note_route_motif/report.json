@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "asset_id": "travel_note_route_motif",
+  "tag": "v0.1.0",
+  "source_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png",
+  "strategy": "manual_selection",
+  "status": "selected",
+  "candidates": [
+    {
+      "candidate_id": "travel_note_route_motif.full_canvas",
+      "name": "route_motif",
+      "path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+      "state": "selected",
+      "bbox": [
+        45,
+        83,
+        508,
+        123
+      ],
+      "crop_bbox": [
+        0,
+        0,
+        600,
+        280
+      ],
+      "selected_component_bbox": [
+        45,
+        83,
+        508,
+        123
+      ],
+      "selected_component_area": 9026,
+      "role": "route_summary",
+      "final_path": "assets\\ui\\travel_note_route_motif.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\processed\\travel_note_route_motif_keyed.png",
+        "path": "assets\\ui\\travel_note_route_motif.png",
+        "bytes": 31576,
+        "width": 600,
+        "height": 280,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 600,
+        "original_height": 280,
+        "label": "travel_note_route_motif",
+        "asset_id": "travel_note_route_motif"
+      }
+    }
+  ],
+  "rejected": [],
+  "notes": "Select the complete transparent 600x280 canvas without resize so the fork, both branches, merge, and shared gate retain their authored spacing.",
+  "selected_count": 1,
+  "rejected_count": 0,
+  "selected_candidate_ids": [
+    "travel_note_route_motif.full_canvas"
+  ]
+}

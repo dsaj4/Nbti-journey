@@ -1,0 +1,328 @@
+{
+    "version":  1,
+    "assets":  [
+                   {
+                       "asset_id":  "method_card_frame",
+                       "tag":  "v0.1.0",
+                       "family":  "card_frame_source",
+                       "production_shape":  "single_image",
+                       "runtime_role":  "shared_method_card_frame",
+                       "source_path":  ".godotmaker/asset-generation/sources/method_card_frame_source.png",
+                       "processed_path":  ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+                       "final_path":  "assets/ui/method_card_frame.png",
+                       "target_size":  "520x720",
+                       "target_aspect":  "13:18",
+                       "derived_from":  null,
+                       "canonical_reference":  "references/scene_JudgmentView.png",
+                       "prompt_path":  ".godotmaker/asset-generation/prompts/method_card_frame.txt",
+                       "runtime_artifact":  "single",
+                       "processing_status":  "ready",
+                       "extraction_status":  "processed",
+                       "curation":  {
+                                        "status":  "not_required",
+                                        "strategy":  "none",
+                                        "report_path":  null
+                                    },
+                       "qc":  {
+                                  "provider":  {
+                                                   "provider":  "external:gpt-image-2-style-library",
+                                                   "model":  "gpt-image-2",
+                                                   "metadata_path":  ".godotmaker/asset-generation/sources/method_card_frame_source.png.json",
+                                                   "generation_mode":  "image_generated",
+                                                   "requested_size":  "1024x1536",
+                                                   "returned_size":  "1024x1536",
+                                                   "crop_box":  [
+                                                                    0,
+                                                                    59,
+                                                                    1024,
+                                                                    1477
+                                                                ],
+                                                   "final_size":  "520x720",
+                                                   "stretching":  false,
+                                                   "reference_images":  [
+                                                                            "references/scene_JudgmentView.png",
+                                                                            "references/scene_TravelNoteView.png"
+                                                                        ],
+                                                   "attempt_count":  2,
+                                                   "accepted_attempt":  2,
+                                                   "rejected_attempts":  [
+                                                                             {
+                                                                                 "attempt":  1,
+                                                                                 "reason":  "Closed diamond emblem enclosure resembled a rarity gem and the enclosed lower compartment resembled a nested card."
+                                                                             }
+                                                                         ]
+                                               },
+                                  "processed_source":  {
+                                                           "report_path":  ".godotmaker/asset-generation/processed/method_card_frame_keyed.json",
+                                                           "tool":  ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+                                                           "source_sha256":  "E44F13D8D257D58A3A470EF09FA8C08122AED3426D8B1821518ECF474F48A94D",
+                                                           "soft_threshold":  0.45,
+                                                           "hard_threshold":  0.7,
+                                                           "spill_threshold":  0.18,
+                                                           "edge_color_propagated_pixels":  1873,
+                                                           "unresolved_partial_pixels":  0,
+                                                           "residual_magenta_pixels":  0
+                                                       },
+                                  "finalization":  {
+                                                       "source":  ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+                                                       "fit":  "none",
+                                                       "width":  520,
+                                                       "height":  720,
+                                                       "mode":  "RGBA",
+                                                       "alpha_bounds":  [
+                                                                            36,
+                                                                            6,
+                                                                            484,
+                                                                            714
+                                                                        ],
+                                                       "crop":  null,
+                                                       "resize":  null,
+                                                       "stretching":  false,
+                                                       "sha256":  "1B8903B21BEA07C38D3B0DB6026691D241CDEABC792B697B3F8BDB7B5B688137",
+                                                       "composite_path":  ".godotmaker/asset-generation/curation/method_emblems/qa_frame_alpha_composite.png"
+                                                   },
+                                  "runtime_legibility":  {
+                                                             "status":  "pass",
+                                                             "display_size":  [
+                                                                                  260,
+                                                                                  360
+                                                                              ],
+                                                             "corner_radius_px_at_runtime":  "0-6",
+                                                             "single_open_emblem_region":  true,
+                                                             "title_action_status_regions_clear":  true,
+                                                             "nested_card":  false,
+                                                             "forbidden_card_game_symbols":  false,
+                                                             "preview_path":  ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+                                                         }
+                              },
+                       "preview_path":  "assets/ui/method_card_frame.png",
+                       "notes":  "Shared open-paper method frame finalized directly at 520x720 RGBA with no resize or crop; readable at 260x360 and free of baked text, cost, rarity, attack, or reward language."
+                   },
+                   {
+                       "asset_id":  "wenxi_emblem",
+                       "tag":  "v0.1.0",
+                       "family":  "card_component_sheet",
+                       "production_shape":  "curation_required",
+                       "runtime_role":  "wenxi_missing_condition_gap_emblem",
+                       "source_path":  ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+                       "processed_path":  ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+                       "final_path":  "assets/cards/wenxi_emblem.png",
+                       "target_size":  "256x256",
+                       "target_aspect":  "1:1",
+                       "derived_from":  "method_emblems_sheet",
+                       "canonical_reference":  "references/scene_JudgmentView.png",
+                       "prompt_path":  ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+                       "runtime_artifact":  "single",
+                       "processing_status":  "ready",
+                       "extraction_status":  "processed",
+                       "curation":  {
+                                        "status":  "selected",
+                                        "strategy":  "transparent_grid",
+                                        "report_path":  ".godotmaker/asset-generation/curation/method_emblems/curation.json",
+                                        "selected_count":  2,
+                                        "rejected_count":  0,
+                                        "selected_candidate_ids":  [
+                                                                       "method_emblems_sheet.wenxi",
+                                                                       "method_emblems_sheet.yanhen"
+                                                                   ]
+                                    },
+                       "qc":  {
+                                  "curation_candidate":  {
+                                                             "candidate_id":  "method_emblems_sheet.wenxi",
+                                                             "name":  "wenxi",
+                                                             "bbox":  [
+                                                                          0,
+                                                                          0,
+                                                                          512,
+                                                                          512
+                                                                      ],
+                                                             "crop_bbox":  [
+                                                                               78,
+                                                                               88,
+                                                                               418,
+                                                                               439
+                                                                           ],
+                                                             "component_count":  5,
+                                                             "selected_component_bbox":  null,
+                                                             "selected_component_area":  null
+                                                         },
+                                  "provider":  {
+                                                   "provider":  "external:gpt-image-2-style-library",
+                                                   "model":  "gpt-image-2",
+                                                   "metadata_path":  ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+                                                   "generation_mode":  "image_generated",
+                                                   "requested_size":  "1536x1024",
+                                                   "returned_size":  "1536x1024",
+                                                   "crop_box":  [
+                                                                    0,
+                                                                    128,
+                                                                    1536,
+                                                                    896
+                                                                ],
+                                                   "final_size":  "1024x512",
+                                                   "stretching":  false,
+                                                   "attempt_count":  1,
+                                                   "semantic_cell":  "left"
+                                               },
+                                  "processed_source":  {
+                                                           "processed_path":  ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+                                                           "report_path":  ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+                                                           "tool":  ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+                                                           "source_sha256":  "380F17777CDA2BA17EDB88425F58CCEBDE88D3159678C30EF4A005E223D05E90",
+                                                           "soft_threshold":  0.45,
+                                                           "hard_threshold":  0.7,
+                                                           "spill_threshold":  0.18,
+                                                           "edge_color_propagated_pixels":  1558,
+                                                           "unresolved_partial_pixels":  0,
+                                                           "residual_magenta_pixels":  0
+                                                       },
+                                  "finalization":  {
+                                                       "fit":  "contain",
+                                                       "target_size":  [
+                                                                           256,
+                                                                           256
+                                                                       ],
+                                                       "padding":  "transparent_centered",
+                                                       "stretching":  false,
+                                                       "mode":  "RGBA",
+                                                       "alpha_bounds":  [
+                                                                            16,
+                                                                            13,
+                                                                            239,
+                                                                            243
+                                                                        ],
+                                                       "sha256":  "366600B5069B06EB658D32E955682751DFF80705CD8F6AFA6163B1DA03DAC5DE",
+                                                       "visual_qa":  "pass",
+                                                       "composite_path":  ".godotmaker/asset-generation/curation/method_emblems/qa_emblems_alpha_composite.png"
+                                                   },
+                                  "runtime_legibility":  {
+                                                             "status":  "pass",
+                                                             "display_size":  [
+                                                                                  88,
+                                                                                  88
+                                                                              ],
+                                                             "incomplete_map_contour_clear":  true,
+                                                             "single_gap_locator_clear":  true,
+                                                             "lantern_gold_accent_clear":  true,
+                                                             "combat_skill_reading":  false,
+                                                             "preview_path":  ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+                                                         }
+                              },
+                       "preview_path":  "assets/cards/wenxi_emblem.png",
+                       "notes":  "Left-cell Wenxi emblem selected from the deliberate 2x1 sheet: incomplete map contour with one lantern-gold gap locator, contain-fit to 256x256 RGBA and legible at 88x88."
+                   },
+                   {
+                       "asset_id":  "yanhen_emblem",
+                       "tag":  "v0.1.0",
+                       "family":  "card_component_sheet",
+                       "production_shape":  "curation_required",
+                       "runtime_role":  "yanhen_trace_cross_check_emblem",
+                       "source_path":  ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+                       "processed_path":  ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+                       "final_path":  "assets/cards/yanhen_emblem.png",
+                       "target_size":  "256x256",
+                       "target_aspect":  "1:1",
+                       "derived_from":  "method_emblems_sheet",
+                       "canonical_reference":  "references/scene_JudgmentView.png",
+                       "prompt_path":  ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+                       "runtime_artifact":  "single",
+                       "processing_status":  "ready",
+                       "extraction_status":  "processed",
+                       "curation":  {
+                                        "status":  "selected",
+                                        "strategy":  "transparent_grid",
+                                        "report_path":  ".godotmaker/asset-generation/curation/method_emblems/curation.json",
+                                        "selected_count":  2,
+                                        "rejected_count":  0,
+                                        "selected_candidate_ids":  [
+                                                                       "method_emblems_sheet.wenxi",
+                                                                       "method_emblems_sheet.yanhen"
+                                                                   ]
+                                    },
+                       "qc":  {
+                                  "curation_candidate":  {
+                                                             "candidate_id":  "method_emblems_sheet.yanhen",
+                                                             "name":  "yanhen",
+                                                             "bbox":  [
+                                                                          512,
+                                                                          0,
+                                                                          1024,
+                                                                          512
+                                                                      ],
+                                                             "crop_bbox":  [
+                                                                               67,
+                                                                               94,
+                                                                               418,
+                                                                               446
+                                                                           ],
+                                                             "component_count":  1,
+                                                             "selected_component_bbox":  null,
+                                                             "selected_component_area":  null
+                                                         },
+                                  "provider":  {
+                                                   "provider":  "external:gpt-image-2-style-library",
+                                                   "model":  "gpt-image-2",
+                                                   "metadata_path":  ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+                                                   "generation_mode":  "image_generated",
+                                                   "requested_size":  "1536x1024",
+                                                   "returned_size":  "1536x1024",
+                                                   "crop_box":  [
+                                                                    0,
+                                                                    128,
+                                                                    1536,
+                                                                    896
+                                                                ],
+                                                   "final_size":  "1024x512",
+                                                   "stretching":  false,
+                                                   "attempt_count":  1,
+                                                   "semantic_cell":  "right"
+                                               },
+                                  "processed_source":  {
+                                                           "processed_path":  ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+                                                           "report_path":  ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+                                                           "tool":  ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+                                                           "source_sha256":  "380F17777CDA2BA17EDB88425F58CCEBDE88D3159678C30EF4A005E223D05E90",
+                                                           "soft_threshold":  0.45,
+                                                           "hard_threshold":  0.7,
+                                                           "spill_threshold":  0.18,
+                                                           "edge_color_propagated_pixels":  1558,
+                                                           "unresolved_partial_pixels":  0,
+                                                           "residual_magenta_pixels":  0
+                                                       },
+                                  "finalization":  {
+                                                       "fit":  "contain",
+                                                       "target_size":  [
+                                                                           256,
+                                                                           256
+                                                                       ],
+                                                       "padding":  "transparent_centered",
+                                                       "stretching":  false,
+                                                       "mode":  "RGBA",
+                                                       "alpha_bounds":  [
+                                                                            13,
+                                                                            13,
+                                                                            242,
+                                                                            243
+                                                                        ],
+                                                       "sha256":  "0D924DF999F6CD8B3706B0EEB5BCE4D4676D58BB05BBA7EBD030A9B210958E90",
+                                                       "visual_qa":  "pass",
+                                                       "composite_path":  ".godotmaker/asset-generation/curation/method_emblems/qa_emblems_alpha_composite.png"
+                                                   },
+                                  "runtime_legibility":  {
+                                                             "status":  "pass",
+                                                             "display_size":  [
+                                                                                  88,
+                                                                                  88
+                                                                              ],
+                                                             "layered_strata_clear":  true,
+                                                             "single_recent_trace_clear":  true,
+                                                             "mineral_cyan_accent_clear":  true,
+                                                             "combat_skill_reading":  false,
+                                                             "preview_path":  ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+                                                         }
+                              },
+                       "preview_path":  "assets/cards/yanhen_emblem.png",
+                       "notes":  "Right-cell Yanhen emblem selected from the deliberate 2x1 sheet: layered rubbing strata with one mineral-cyan recent trace, contain-fit to 256x256 RGBA and legible at 88x88."
+                   }
+               ]
+}

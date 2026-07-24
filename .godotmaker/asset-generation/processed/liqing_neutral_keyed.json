@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "source": ".godotmaker\\asset-generation\\sources\\liqing_neutral_source.png",
+  "path": ".godotmaker\\asset-generation\\processed\\liqing_neutral_keyed.png",
+  "width": 720,
+  "height": 900,
+  "estimated_key_rgb": [
+    249,
+    4,
+    246
+  ],
+  "border_key_samples": 57024,
+  "soft_threshold": 0.45,
+  "hard_threshold": 0.7,
+  "spill_threshold": 0.18,
+  "transparent_pixels": 483379,
+  "partial_alpha_pixels": 973,
+  "opaque_pixels": 163648,
+  "right_fade_pixels": 0,
+  "edge_color_propagated_pixels": 3186,
+  "source_spill_pixels": 3186,
+  "unresolved_partial_pixels": 0,
+  "discarded_unresolved_pixels": 0,
+  "discarded_residual_pixels": 2,
+  "unresolved_discard_limit": 324,
+  "fade_start_x": null,
+  "max_visible_x": null,
+  "residual_magenta_pixels": 0,
+  "bytes": 401635
+}

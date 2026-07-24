@@ -1,0 +1,101 @@
+{
+  "unit_id": "character_liqing",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/character-bundle.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": ["liqing_canonical", "liqing_neutral", "liqing_method"],
+  "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"],
+  "reference_images": [
+    "references/scene_JudgmentView.png",
+    "references/scene_TravelNoteView.png"
+  ],
+  "items": [
+    {
+      "asset_id": "liqing_canonical",
+      "family": "character_canonical",
+      "production_shape": "single_image",
+      "source_size": "1024x1536",
+      "target_size": "1024x1536",
+      "target_aspect": "2:3",
+      "prompt_path": ".godotmaker/asset-generation/prompts/liqing_canonical.txt",
+      "source_path": ".godotmaker/asset-generation/sources/liqing_canonical_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/liqing_canonical_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/liqing_canonical_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/liqing_canonical_keyed.json",
+      "final_path": "references/characters/liqing_canonical.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/liqing_canonical.json"
+    },
+    {
+      "asset_id": "liqing_neutral",
+      "family": "character_portrait",
+      "production_shape": "single_image",
+      "source_size": "1024x1536",
+      "target_size": "720x900",
+      "target_aspect": "4:5",
+      "prompt_path": ".godotmaker/asset-generation/prompts/liqing_neutral.txt",
+      "source_path": ".godotmaker/asset-generation/sources/liqing_neutral_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/liqing_neutral_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/liqing_neutral_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/liqing_neutral_keyed.json",
+      "final_path": "assets/characters/liqing_neutral.png",
+      "runtime_artifact": "single",
+      "canonical_reference": "references/characters/liqing_canonical.png",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/liqing_neutral.json"
+    },
+    {
+      "asset_id": "liqing_method",
+      "family": "character_portrait",
+      "production_shape": "single_image",
+      "source_size": "1024x1536",
+      "target_size": "720x900",
+      "target_aspect": "4:5",
+      "prompt_path": ".godotmaker/asset-generation/prompts/liqing_method.txt",
+      "source_path": ".godotmaker/asset-generation/sources/liqing_method_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/liqing_method_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/liqing_method_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/liqing_method_keyed.json",
+      "final_path": "assets/characters/liqing_method.png",
+      "runtime_artifact": "single",
+      "canonical_reference": "references/characters/liqing_canonical.png",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/liqing_method.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/liqing_canonical_source.png",
+    ".godotmaker/asset-generation/sources/liqing_neutral_source.png",
+    ".godotmaker/asset-generation/sources/liqing_method_source.png"
+  ],
+  "final_paths": [
+    "references/characters/liqing_canonical.png",
+    "assets/characters/liqing_neutral.png",
+    "assets/characters/liqing_method.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/liqing_canonical.txt",
+    ".godotmaker/asset-generation/prompts/liqing_neutral.txt",
+    ".godotmaker/asset-generation/prompts/liqing_method.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/character_liqing.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/liqing_canonical.json",
+    ".godotmaker/asset-generation/work/manifest-entries/liqing_neutral.json",
+    ".godotmaker/asset-generation/work/manifest-entries/liqing_method.json"
+  ],
+  "runtime_artifacts": ["single", "single", "single"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/liqing_canonical_source.png.json",
+    ".godotmaker/asset-generation/sources/liqing_neutral_source.png.json",
+    ".godotmaker/asset-generation/sources/liqing_method_source.png.json"
+  ],
+  "processed_paths": [
+    ".godotmaker/asset-generation/processed/liqing_canonical_keyed.png",
+    ".godotmaker/asset-generation/processed/liqing_neutral_keyed.png",
+    ".godotmaker/asset-generation/processed/liqing_method_keyed.png"
+  ],
+  "processing_report_paths": [
+    ".godotmaker/asset-generation/processed/liqing_canonical_keyed.json",
+    ".godotmaker/asset-generation/processed/liqing_neutral_keyed.json",
+    ".godotmaker/asset-generation/processed/liqing_method_keyed.json"
+  ]
+}

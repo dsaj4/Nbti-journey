@@ -1,0 +1,83 @@
+{
+  "asset_id": "travel_note_frame",
+  "tag": "v0.1.0",
+  "family": "panel_source",
+  "production_shape": "single_image",
+  "runtime_role": "single_page_travel_note_surface",
+  "source_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+  "final_path": "assets/ui/travel_note_frame.png",
+  "target_size": "1120x630",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": "references/scene_TravelNoteView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_frame.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "provider": {
+      "provider": "external:gpt-image-2-style-library",
+      "model": "gpt-image-2",
+      "metadata_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png.json",
+      "generation_mode": "image_generated",
+      "requested_size": "1536x1024",
+      "returned_size": "1536x1024",
+      "crop_box": [0, 80, 1536, 944],
+      "final_size": "1120x630",
+      "stretching": false,
+      "reference_images": [
+        "references/scene_TravelNoteView.png",
+        "references/scene_PauseOverlay.png",
+        "references/scene_JudgmentView.png"
+      ],
+      "attempt_count": 2,
+      "accepted_attempt": 2,
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "reason": "The generated paper touched the top and bottom crop edges, preventing complete four-edge extraction."
+        }
+      ]
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "CF8FBF24D7902D557E434921E254F84EF9406832B84C6E7D932FC85A49ACAAB1",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 1204,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "finalization": {
+      "source": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+      "fit": "proportional_inset_with_transparent_padding",
+      "width": 1120,
+      "height": 630,
+      "mode": "RGBA",
+      "alpha_bounds": [73, 11, 1049, 619],
+      "crop": null,
+      "resize_sequence": ["1080x630", "1120x630"],
+      "stretching": false,
+      "sha256": "A5700C0DA86640126DE3C308EF53073655F3F9F6D0CE42ACCA8AC6C9C0F0E0B1"
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "display_size": [1120, 630],
+      "all_four_edges_visible": true,
+      "two_column_safe_body": true,
+      "quiet_header_footer": true,
+      "nested_panels": false,
+      "pseudo_text": false
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": "assets/ui/travel_note_frame.png",
+  "notes": "One paper-white 1120x630 RGBA note surface with a low-frequency two-column-safe body. The accepted provider art was proportionally inset and padded, never stretched, to expose all four outer ink edges."
+}

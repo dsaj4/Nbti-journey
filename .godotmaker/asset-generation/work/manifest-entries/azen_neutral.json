@@ -1,0 +1,82 @@
+{
+  "asset_id": "azen_neutral",
+  "tag": "v0.1.0",
+  "family": "character_portrait",
+  "production_shape": "single_image",
+  "runtime_role": "narrative_display_neutral",
+  "source_path": "references/characters/azen_canonical.png",
+  "final_path": "assets/characters/azen_neutral.png",
+  "target_size": "720x900",
+  "target_aspect": "4:5",
+  "derived_from": "azen_canonical",
+  "canonical_reference": "references/characters/azen_canonical.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/azen_neutral.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "derivation": {
+      "type": "canonical_derived_contain_fit",
+      "provider_called": false,
+      "canonical_provider_source": ".godotmaker/asset-generation/sources/azen_canonical_source.png",
+      "canonical_reference": "references/characters/azen_canonical.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/azen_neutral_keyed.json",
+      "source_size": "1024x1536",
+      "contained_size": "600x900",
+      "canvas_size": "720x900",
+      "padding": [60, 0, 60, 0],
+      "crop": null,
+      "stretching": false
+    },
+    "chroma_key": {
+      "report_path": ".godotmaker/asset-generation/processed/azen_neutral_keyed.json",
+      "ok": true,
+      "residual_magenta_pixels": 0,
+      "unresolved_partial_pixels": 0
+    },
+    "history": {
+      "provider_attempt_count": 2,
+      "provider_attempts_accepted": 0,
+      "failed_provider_source": ".godotmaker/asset-generation/sources/azen_neutral_source.png",
+      "failed_provider_metadata": ".godotmaker/asset-generation/sources/azen_neutral_source.png.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "result": "rejected_crop",
+          "reason": "Hair and boots failed the final crop-safe area; this attempt was replaced at the fixed provider source path."
+        },
+        {
+          "attempt": 2,
+          "result": "rejected_crop",
+          "reason": "Both boots remained clipped at the lower 720x900 edge.",
+          "preserved_source": ".godotmaker/asset-generation/sources/azen_neutral_source.png",
+          "preserved_metadata": ".godotmaker/asset-generation/sources/azen_neutral_source.png.json"
+        }
+      ],
+      "provider_source_used_for_final": false
+    },
+    "final": {
+      "width": 720,
+      "height": 900,
+      "mode": "RGBA",
+      "alpha_bounds": [218, 49, 581, 850],
+      "edge_touch": false,
+      "stretching": false
+    },
+    "visual_inspection": {
+      "status": "pass",
+      "identity": "pass",
+      "neutral_semantics": "pass",
+      "silhouette": "pass",
+      "runtime_readability_324px": "pass",
+      "transparent_edges": "pass"
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Manager-level deterministic salvage from the accepted full-body Azen canonical. The canonical neutral stance was proportionally contained on a transparent 720x900 canvas with no synthesis, stretching, or cropping."
+}

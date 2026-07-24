@@ -1,0 +1,97 @@
+{
+  "asset_id": "yanhen_emblem",
+  "tag": "v0.1.0",
+  "family": "card_component_sheet",
+  "production_shape": "curation_required",
+  "runtime_role": "yanhen_trace_cross_check_emblem",
+  "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+  "final_path": "assets/cards/yanhen_emblem.png",
+  "target_size": "256x256",
+  "target_aspect": "1:1",
+  "derived_from": "method_emblems_sheet",
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "curation": {
+    "status": "selected",
+    "strategy": "transparent_grid",
+    "report_path": ".godotmaker/asset-generation/curation/method_emblems/curation.json",
+    "selected_count": 2,
+    "rejected_count": 0,
+    "selected_candidate_ids": [
+      "method_emblems_sheet.wenxi",
+      "method_emblems_sheet.yanhen"
+    ]
+  },
+  "qc": {
+    "curation_candidate": {
+      "candidate_id": "method_emblems_sheet.yanhen",
+      "name": "yanhen",
+      "bbox": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "crop_bbox": [
+        67,
+        94,
+        418,
+        446
+      ],
+      "component_count": 1,
+      "selected_component_bbox": null,
+      "selected_component_area": null
+    },
+    "provider": {
+      "provider": "external:gpt-image-2-style-library",
+      "model": "gpt-image-2",
+      "metadata_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+      "generation_mode": "image_generated",
+      "requested_size": "1536x1024",
+      "returned_size": "1536x1024",
+      "crop_box": [0, 128, 1536, 896],
+      "final_size": "1024x512",
+      "stretching": false,
+      "attempt_count": 1,
+      "semantic_cell": "right"
+    },
+    "processed_source": {
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "380F17777CDA2BA17EDB88425F58CCEBDE88D3159678C30EF4A005E223D05E90",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 1558,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "finalization": {
+      "fit": "contain",
+      "target_size": [256, 256],
+      "padding": "transparent_centered",
+      "stretching": false,
+      "mode": "RGBA",
+      "alpha_bounds": [13, 13, 242, 243],
+      "sha256": "0D924DF999F6CD8B3706B0EEB5BCE4D4676D58BB05BBA7EBD030A9B210958E90",
+      "visual_qa": "pass",
+      "composite_path": ".godotmaker/asset-generation/curation/method_emblems/qa_emblems_alpha_composite.png"
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "display_size": [88, 88],
+      "layered_strata_clear": true,
+      "single_recent_trace_clear": true,
+      "mineral_cyan_accent_clear": true,
+      "combat_skill_reading": false,
+      "preview_path": ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+    }
+  },
+  "preview_path": "assets/cards/yanhen_emblem.png",
+  "notes": "Right-cell Yanhen emblem selected from the deliberate 2x1 sheet: layered rubbing strata with one mineral-cyan recent trace, contain-fit to 256x256 RGBA and legible at 88x88."
+}

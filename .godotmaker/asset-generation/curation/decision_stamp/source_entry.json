@@ -1,0 +1,11 @@
+{
+  "asset_id": "decision_stamp_source",
+  "tag": "v0.1.0",
+  "family": "icon_pack",
+  "production_shape": "curation_required",
+  "runtime_role": "route_commitment_seal",
+  "source_path": ".godotmaker/asset-generation/sources/decision_stamp_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/decision_stamp.txt",
+  "canonical_reference": "references/scene_JudgmentView.png"
+}

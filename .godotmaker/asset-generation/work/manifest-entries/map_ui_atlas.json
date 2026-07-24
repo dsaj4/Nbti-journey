@@ -1,0 +1,59 @@
+{
+  "asset_id": "map_ui_atlas",
+  "tag": "v0.1.0",
+  "family": "icon_pack",
+  "production_shape": "grid_sheet",
+  "runtime_role": "journey_map_navigation_symbols",
+  "source_path": ".godotmaker/asset-generation/sources/map_ui_atlas_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/map_ui_atlas_keyed.png",
+  "final_path": "assets/ui/map_ui_atlas.png",
+  "target_size": "1024x512",
+  "target_aspect": "2:1",
+  "derived_from": null,
+  "canonical_reference": "references/scene_TravelNoteView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/map_ui_atlas.txt",
+  "runtime_artifact": "region_atlas",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "atlas_metadata": {
+      "metadata_path": "assets/ui/map_ui_atlas.json",
+      "region_count": 8
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/map_ui_atlas_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "38FDB3C219C0EF0803AEE374A7EE76952D94D30C14A8BC6F71ED2906E5A175B9",
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "cell_validation": {
+      "layout": "4x2_equal_cells",
+      "cell_size": [256, 256],
+      "all_cells_nonempty": true,
+      "names_in_order": [
+        "guide_azen",
+        "guide_liqing",
+        "scar_gate_locked",
+        "scar_gate_open",
+        "current_marker",
+        "route_unselected",
+        "route_selected",
+        "route_completed"
+      ]
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "node_sizes": [64, 72],
+      "current_marker_size": 29,
+      "distinct_without_color": true
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": "assets/ui/map_ui_atlas.png",
+  "notes": "Eight transparent navigation symbols in the required 4x2 order; no baked labels."
+}

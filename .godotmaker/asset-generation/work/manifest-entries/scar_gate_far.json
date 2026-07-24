@@ -1,0 +1,55 @@
+{
+  "asset_id": "scar_gate_far",
+  "tag": "v0.1.0",
+  "family": "background",
+  "production_shape": "single_image",
+  "runtime_role": "scar_gate_far_background",
+  "source_path": ".godotmaker/asset-generation/sources/scar_gate_far_source.png",
+  "final_path": "assets/backgrounds/scar_gate_far.png",
+  "target_size": "1280x720",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_far.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "not_required",
+  "qc": {
+    "provider": "external:gpt-image-2-style-library",
+    "provider_metadata_path": ".godotmaker/asset-generation/sources/scar_gate_far_source.png.json",
+    "generation_mode": "image_generated",
+    "requested_dimensions": "1536x1024",
+    "returned_dimensions": "1536x1024",
+    "crop_mode": "center_crop",
+    "crop_box": [
+      0,
+      80,
+      1536,
+      944
+    ],
+    "final_dimensions": "1280x720",
+    "stretching": false,
+    "reference_inputs": [
+      "references/scene_JudgmentView.png"
+    ],
+    "generation_attempts": 1,
+    "source_sha256": "8f627bdc53c15b024674c6c5fdfa65fcf6af4f2d259e94453ada2919eaf6eaba",
+    "final_sha256": "8f627bdc53c15b024674c6c5fdfa65fcf6af4f2d259e94453ada2919eaf6eaba",
+    "finalization": {
+      "status": "existing_accepted_final_reused",
+      "required_aspect": "16:9",
+      "aspect_delta": 0.0,
+      "resize_applied": false,
+      "output_mode": "RGB",
+      "redispatch_action": "inspected_only"
+    },
+    "visual_inspection_notes": "PASS: Native-resolution inspection against references/scene_JudgmentView.png confirmed an opaque layered ridge field, a readable narrow pass on the scenic left, and a quiet low-detail paper field across the right-side text-safe area. No text, UI, alpha gaps, magenta contamination, or high-contrast scenic intrusion was visible. The accepted final is byte-identical to the provider source and remains exactly 1280x720 RGB."
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Accepted opaque far layer for the scar-gate landscape. Midground and foreground remain separate RGBA runtime layers."
+}

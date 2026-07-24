@@ -1,0 +1,89 @@
+{
+  "unit_id": "background_scar_gate",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/background-map.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": ["scar_gate_far", "scar_gate_mid", "scar_gate_foreground"],
+  "dependencies": ["foundation_judgment_reference"],
+  "reference_images": ["references/scene_JudgmentView.png"],
+  "items": [
+    {
+      "asset_id": "scar_gate_far",
+      "family": "background",
+      "production_shape": "single_image",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_far.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_far_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scar_gate_far_source.png.json",
+      "final_path": "assets/backgrounds/scar_gate_far.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_far.json"
+    },
+    {
+      "asset_id": "scar_gate_mid",
+      "family": "background",
+      "production_shape": "single_image",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_mid.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_mid_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scar_gate_mid_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.json",
+      "final_path": "assets/backgrounds/scar_gate_mid.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_mid.json"
+    },
+    {
+      "asset_id": "scar_gate_foreground",
+      "family": "background",
+      "production_shape": "single_image",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_foreground.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.json",
+      "final_path": "assets/backgrounds/scar_gate_foreground.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_foreground.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/scar_gate_far_source.png",
+    ".godotmaker/asset-generation/sources/scar_gate_mid_source.png",
+    ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png"
+  ],
+  "final_paths": [
+    "assets/backgrounds/scar_gate_far.png",
+    "assets/backgrounds/scar_gate_mid.png",
+    "assets/backgrounds/scar_gate_foreground.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/scar_gate_far.txt",
+    ".godotmaker/asset-generation/prompts/scar_gate_mid.txt",
+    ".godotmaker/asset-generation/prompts/scar_gate_foreground.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/background_scar_gate.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_far.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_mid.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_foreground.json"
+  ],
+  "runtime_artifacts": ["single", "single", "single"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/scar_gate_far_source.png.json",
+    ".godotmaker/asset-generation/sources/scar_gate_mid_source.png.json",
+    ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png.json"
+  ],
+  "processed_paths": [
+    ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.png",
+    ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.png"
+  ],
+  "processing_report_paths": [
+    ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.json",
+    ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.json"
+  ]
+}

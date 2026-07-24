@@ -1,0 +1,69 @@
+{
+  "asset_id": "decision_stamp",
+  "tag": "v0.1.0",
+  "family": "icon_pack",
+  "production_shape": "curation_required",
+  "runtime_role": "route_commitment_seal",
+  "source_path": ".godotmaker/asset-generation/sources/decision_stamp_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.png",
+  "final_path": "assets/ui/decision_stamp.png",
+  "target_size": "256x256",
+  "target_aspect": "1:1",
+  "derived_from": "decision_stamp_source",
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/decision_stamp.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "curation": {
+    "status": "selected",
+    "strategy": "transparent_autoslice",
+    "report_path": ".godotmaker/asset-generation/curation/decision_stamp/curation.json",
+    "selected_count": 1,
+    "rejected_count": 0,
+    "selected_candidate_ids": [
+      "decision_stamp.decision_stamp"
+    ]
+  },
+  "qc": {
+    "curation_candidate": {
+      "candidate_id": "decision_stamp.decision_stamp",
+      "name": "decision_stamp",
+      "bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "crop_bbox": [
+        45,
+        44,
+        211,
+        212
+      ],
+      "component_count": 1,
+      "selected_component_bbox": [
+        45,
+        44,
+        211,
+        212
+      ],
+      "selected_component_area": 27888
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "3F0030E9AB4DF0092ADBD2812FBDC35B011B3E0A962F870D4866FF3F138AA370",
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "display_sizes": [96, 72],
+      "abstract_route_geometry_clear": true,
+      "forbidden_reward_symbols": false
+    }
+  },
+  "preview_path": "assets/ui/decision_stamp.png",
+  "notes": "Restrained abstract route-commitment seal selected at 256x256 RGBA; no reward or text symbols."
+}

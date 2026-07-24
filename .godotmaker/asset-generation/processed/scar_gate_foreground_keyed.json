@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "source": ".godotmaker\\asset-generation\\sources\\scar_gate_foreground_source.png",
+  "path": ".godotmaker\\asset-generation\\processed\\scar_gate_foreground_keyed.png",
+  "width": 1280,
+  "height": 720,
+  "estimated_key_rgb": [
+    248,
+    3,
+    246
+  ],
+  "border_key_samples": 48207,
+  "soft_threshold": 0.25,
+  "hard_threshold": 0.5,
+  "spill_threshold": 0.18,
+  "transparent_pixels": 738525,
+  "partial_alpha_pixels": 4998,
+  "opaque_pixels": 178077,
+  "right_fade_pixels": 4502,
+  "edge_color_propagated_pixels": 2288,
+  "source_spill_pixels": 2334,
+  "unresolved_partial_pixels": 0,
+  "discarded_unresolved_pixels": 46,
+  "discarded_residual_pixels": 2,
+  "unresolved_discard_limit": 460,
+  "fade_start_x": 650,
+  "max_visible_x": 704,
+  "residual_magenta_pixels": 0,
+  "bytes": 416883
+}

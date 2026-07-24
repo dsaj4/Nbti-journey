@@ -1,0 +1,39 @@
+{
+  "asset_id": "scene_TravelNoteView",
+  "tag": "v0.1.0",
+  "family": "screen_reference",
+  "production_shape": "reference_only",
+  "runtime_role": "visual_reference",
+  "source_path": ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png",
+  "final_path": "references/scene_TravelNoteView.png",
+  "target_size": "1280x720",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scene_TravelNoteView.txt",
+  "runtime_artifact": "reference",
+  "processing_status": "ready",
+  "extraction_status": "not_required",
+  "qc": {
+    "provider": "external:gpt-image-2-style-library",
+    "provider_metadata_path": ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png.json",
+    "generation_mode": "image_generated",
+    "returned_dimensions": "1536x1024",
+    "crop_box": [
+      0,
+      80,
+      1536,
+      944
+    ],
+    "final_dimensions": "1280x720",
+    "stretching": false,
+    "visual_inspection_notes": "PASS (redispatch attempt 1): One complete wide horizontal paper surface with all four edges visible; one blank header and seal; exactly two unframed columns divided by one vertical rule; one branched route motif; one wide blank safety region; and exactly two equal blank command controls. No text, pseudo-text, extra panels, overlap, copied JudgmentView geometry, or critical edge clipping."
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "TravelNoteView composition contract: one centered 1120x630 paper result surface over a clear route landscape, with a 980x58 header, two 480x370 text-safe columns, one 300x140 route motif, one 700x36 safety statement region, and two 200x52 commands within the fixed footer."
+}

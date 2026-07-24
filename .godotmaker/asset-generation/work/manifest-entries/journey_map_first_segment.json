@@ -1,0 +1,51 @@
+{
+  "asset_id": "journey_map_first_segment",
+  "tag": "v0.1.0",
+  "family": "background",
+  "production_shape": "single_image",
+  "runtime_role": "journey_map_background",
+  "source_path": ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png",
+  "final_path": "assets/backgrounds/journey_map_first_segment.png",
+  "target_size": "1280x720",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": null,
+  "prompt_path": ".godotmaker/asset-generation/prompts/journey_map_first_segment.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "not_required",
+  "qc": {
+    "provider": "external:gpt-image-2-style-library",
+    "provider_metadata_path": ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png.json",
+    "generation_mode": "image_generated",
+    "requested_dimensions": "1536x1024",
+    "returned_dimensions": "1536x1024",
+    "crop_mode": "center_crop",
+    "crop_box": [
+      0,
+      80,
+      1536,
+      944
+    ],
+    "final_dimensions": "1280x720",
+    "stretching": false,
+    "reference_inputs": [],
+    "generation_attempts": 2,
+    "regeneration_reason": "The first source placed high-frequency paths, rocks, and water inside the left title-safe area and bottom information band.",
+    "finalization": {
+      "tool": "tools/asset_image_finalize.py",
+      "required_aspect": "16:9",
+      "aspect_delta": 0.0,
+      "resize_applied": false,
+      "output_mode": "RGB"
+    },
+    "visual_inspection_notes": "PASS after one regeneration: the elevated stone-work terrace, mineral stream with exposed strata, and split narrow pass with a blank broken stele form three distinct landmark environments; two natural terrain paths visibly merge before the gate without nodes, route ink, labels, text, pseudo-text, characters, UI, or baked route-state markers. The title field is open mist, the central note area uses broad subdued values, the route junction and landmarks remain above the map information band, and foreground mist lowers detail behind bottom overlays."
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Original fictional first-segment journey-map background for TitleView, PrologueView, JourneyMapView, GuideEncounterView, and TravelNoteView. Runtime node icons, labels, route ink, and route state remain separate Godot overlays."
+}

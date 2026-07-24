@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-07-24T13:04:47+08:00",
+  "mode": "image_generated",
+  "name": "decision_stamp",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "Template: illustration-art-style. Reference cases: 346 and 6.\n\nCreate one original restrained abstract route-commitment seal for the fictional NBTI Journey interface. This is a single isolated runtime symbol, not a badge, reward, logo, or screen mockup. The supplied project screenshots are visual anchors only: preserve their clean slightly wavering charcoal/deep-teal ink, dry hand-painted vermilion, quiet paper/mineral material, subtle handmade asymmetry, and calm reflective tone. Do not copy their page layouts, panels, scenery, or existing circular placeholder.\n\nCanvas:\n- Exactly 1024x1024, later proportionally resized to 256x256 without cropping.\n- One flat, solid #FF00FF chroma background over the entire canvas, with no texture, variation, border, vignette, ground plane, or shadow.\n- Place exactly one centered seal. Keep a generous clean magenta margin on all sides. The painted mark should occupy about 55-62 percent of the canvas and must not touch an edge.\n\nSeal design:\n- An abstract hand-impressed vermilion route seal: an incomplete, softly squared circular brush enclosure with two quiet route strokes entering from below, converging into one committed path, and ending at a small offset mineral-paper void.\n- Build recognition through the converging-path geometry and the restrained broken enclosure, not through any written character or familiar reward symbol.\n- Use vermilion #B4493E as the main dry-brush impression, with a very small deep-teal #244C51 counter-stroke and limited paper-white #F3F0E5 interior fill.\n- Bold enough to remain legible at 96x96 and 72x72, with clean negative spaces and no hairline detail.\n- Uneven ink density may be subtle and organic, but the outer silhouette and route junction must remain crisp.\n\nStrict exclusions: no glyph, letter, monogram, pseudo-text, number, checkmark, star, trophy, medal, laurel, ribbon, crown, sparkle, score, achievement badge, approval badge, target, location pin, face, hand, celebratory burst, glow, shadow, ring of text, logo, watermark, frame, card, button, pill, or additional object. Exactly one quiet abstract commitment seal on solid #FF00FF.",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\decision_stamp.txt",
+  "refs": [
+    "E:\\Project\\nbti-journey\\references\\scene_TravelNoteView.png",
+    "E:\\Project\\nbti-journey\\references\\scene_JudgmentView.png"
+  ],
+  "requested_size": "1024x1024",
+  "returned_size": "1024x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "256x256",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\decision_stamp_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 724,
+    "output_bytes": 65680
+  }
+}

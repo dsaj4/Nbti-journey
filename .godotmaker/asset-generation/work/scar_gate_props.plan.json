@@ -1,0 +1,106 @@
+{
+  "unit_id": "scar_gate_props",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/scene-prop-set.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": [
+    "scar_gate_stele",
+    "scar_gate_ledger",
+    "scar_gate_footprints",
+    "scar_gate_recarving"
+  ],
+  "dependencies": ["foundation_judgment_reference"],
+  "reference_images": ["references/scene_JudgmentView.png"],
+  "source_sheet": {
+    "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+    "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+    "metadata_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png.json",
+    "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+    "processing_report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+    "source_size": "1024x1024",
+    "layout": "2x2_equal_cells",
+    "background": "#FF00FF"
+  },
+  "items": [
+    {
+      "asset_id": "scar_gate_stele",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_stele.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_stele.json"
+    },
+    {
+      "asset_id": "scar_gate_ledger",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_ledger.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_ledger.json"
+    },
+    {
+      "asset_id": "scar_gate_footprints",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_footprints.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_footprints.json"
+    },
+    {
+      "asset_id": "scar_gate_recarving",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_recarving.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scar_gate_recarving.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png"
+  ],
+  "final_paths": [
+    "assets/props/scar_gate_stele.png",
+    "assets/props/scar_gate_ledger.png",
+    "assets/props/scar_gate_footprints.png",
+    "assets/props/scar_gate_recarving.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/scar_gate_props.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_stele.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_ledger.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_footprints.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scar_gate_recarving.json"
+  ],
+  "runtime_artifacts": ["single", "single", "single", "single"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png.json"
+  ],
+  "processed_paths": [
+    ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png"
+  ],
+  "processing_report_paths": [
+    ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json"
+  ],
+  "curation_paths": [
+    ".godotmaker/asset-generation/curation/scar_gate_props/"
+  ]
+}

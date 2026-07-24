@@ -1,0 +1,107 @@
+{
+  "asset_id": "travel_note_route_motif",
+  "tag": "v0.1.0",
+  "family": "icon_pack",
+  "production_shape": "curation_required",
+  "runtime_role": "route_summary",
+  "source_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+  "final_path": "assets/ui/travel_note_route_motif.png",
+  "target_size": "600x280",
+  "target_aspect": "15:7",
+  "derived_from": "travel_note_route_motif_source",
+  "canonical_reference": "references/scene_TravelNoteView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_route_motif.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "curation": {
+    "status": "selected",
+    "strategy": "manual_selection",
+    "report_path": ".godotmaker/asset-generation/curation/travel_note_route_motif/report.json",
+    "selected_count": 1,
+    "rejected_count": 0,
+    "selected_candidate_ids": [
+      "travel_note_route_motif.full_canvas"
+    ]
+  },
+  "qc": {
+    "curation_candidate": {
+      "candidate_id": "travel_note_route_motif.full_canvas",
+      "name": "route_motif",
+      "bbox": [
+        45,
+        83,
+        508,
+        123
+      ],
+      "crop_bbox": [
+        0,
+        0,
+        600,
+        280
+      ],
+      "component_count": null,
+      "selected_component_bbox": [
+        45,
+        83,
+        508,
+        123
+      ],
+      "selected_component_area": 9026
+    },
+    "provider": {
+      "provider": "external:gpt-image-2-style-library",
+      "model": "gpt-image-2",
+      "metadata_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png.json",
+      "generation_mode": "image_generated",
+      "requested_size": "1536x1024",
+      "returned_size": "1536x1024",
+      "crop_box": [0, 153, 1536, 870],
+      "final_size": "600x280",
+      "stretching": false,
+      "reference_images": [
+        "references/scene_TravelNoteView.png",
+        "references/scene_JudgmentView.png"
+      ],
+      "attempt_count": 1,
+      "accepted_attempt": 1,
+      "rejected_attempts": []
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "8E086BE26912E3BFF66C0DEDF1B4DC2F0504B74878C72D79974B71C128111FDA",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 1288,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "finalization": {
+      "source": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+      "fit": "none",
+      "width": 600,
+      "height": 280,
+      "mode": "RGBA",
+      "alpha_bounds": [45, 83, 553, 206],
+      "crop": null,
+      "resize": null,
+      "stretching": false,
+      "sha256": "1154DB4F648FABCFF5A34CFC07EA5B672D581031BA0C0E60F7F526A39A53B7F4"
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "display_sizes": [[600, 280], [300, 140]],
+      "chosen_branch_solid_vermilion": true,
+      "unchosen_branch_outline_distinct": true,
+      "single_merge_and_shared_gate": true,
+      "background_card": false,
+      "pseudo_text": false,
+      "reward_symbolism": false
+    }
+  },
+  "preview_path": "assets/ui/travel_note_route_motif.png",
+  "notes": "Compact branched route motif selected on its complete transparent 600x280 canvas without resize or stretching."
+}

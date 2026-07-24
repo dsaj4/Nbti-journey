@@ -1,0 +1,29 @@
+{
+  "unit_id": "foundation_judgment_reference",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/screen-reference.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "provider_override": ".godotmaker/asset-generation/provider-override.json",
+  "adapter": ".godotmaker/asset-generation/tools/generate_landscape.py",
+  "dependencies": [],
+  "items": [
+    {
+      "asset_id": "scene_JudgmentView",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_JudgmentView.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_JudgmentView_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_JudgmentView_source.png.json",
+      "final_path": "references/scene_JudgmentView.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_JudgmentView.json"
+    }
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/foundation_judgment_reference.json",
+  "metadata_paths": [
+    ".godotmaker/asset-generation/provider-override.json",
+    ".godotmaker/asset-generation/sources/scene_JudgmentView_source.png.json"
+  ]
+}

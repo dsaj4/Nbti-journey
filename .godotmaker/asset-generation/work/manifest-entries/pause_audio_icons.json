@@ -1,0 +1,57 @@
+{
+  "asset_id": "pause_audio_icons",
+  "tag": "v0.1.0",
+  "family": "icon_pack",
+  "production_shape": "grid_sheet",
+  "runtime_role": "pause_and_audio_command_icons",
+  "source_path": ".godotmaker/asset-generation/sources/pause_audio_icons_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/pause_audio_icons_keyed.png",
+  "final_path": "assets/ui/pause_audio_icons.png",
+  "target_size": "512x256",
+  "target_aspect": "2:1",
+  "derived_from": null,
+  "canonical_reference": "references/scene_PauseOverlay.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/pause_audio_icons.txt",
+  "runtime_artifact": "region_atlas",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "atlas_metadata": {
+      "metadata_path": "assets/ui/pause_audio_icons.json",
+      "region_count": 6
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/pause_audio_icons_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "D477D032EE9954A3CA6D3DA79ED0AE7B89A487F71F2A2E03FAB40468E0AECA03",
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "packed_region_validation": {
+      "layout": "3x2",
+      "rect_policy": "measured_alpha_bounds_plus_4px_sampling_gutter",
+      "all_regions_nonempty": true,
+      "names_in_order": [
+        "pause",
+        "continue",
+        "restart",
+        "return_title",
+        "mute",
+        "unmute"
+      ]
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "icon_size": 48,
+      "matched_weight": true,
+      "mute_unmute_shape_distinct": true
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": "assets/ui/pause_audio_icons.png",
+  "notes": "Six transparent command icons with explicit measured integer atlas regions; no equal-width approximation."
+}

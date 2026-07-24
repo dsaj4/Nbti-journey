@@ -1,0 +1,132 @@
+{
+  "unit_id": "ui_surfaces",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/ui-kit.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": ["ui_panel_kit", "travel_note_frame", "travel_note_route_motif"],
+  "dependencies": ["screen_refs_outcome", "foundation_judgment_reference"],
+  "reference_images": [
+    "references/scene_TravelNoteView.png",
+    "references/scene_PauseOverlay.png",
+    "references/scene_JudgmentView.png"
+  ],
+  "sources": [
+    {
+      "source_id": "ui_panel_kit",
+      "prompt_path": ".godotmaker/asset-generation/prompts/ui_panel_kit.txt",
+      "source_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.json",
+      "source_size": "1024x1024",
+      "final_size": "1024x1024",
+      "layout": "3x2_equal_cells",
+      "background": "#FF00FF"
+    },
+    {
+      "source_id": "travel_note_frame",
+      "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_frame.txt",
+      "source_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.json",
+      "source_size": "1536x1024",
+      "final_size": "1120x630",
+      "background": "#FF00FF"
+    },
+    {
+      "source_id": "travel_note_route_motif",
+      "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_route_motif.txt",
+      "source_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.json",
+      "source_size": "1536x1024",
+      "final_size": "600x280",
+      "background": "#FF00FF"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "ui_panel_kit",
+      "family": "ui_component_sheet",
+      "production_shape": "grid_sheet",
+      "target_size": "1024x1024",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/ui_panel_kit.txt",
+      "source_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+      "final_path": "assets/ui/ui_panel_kit.png",
+      "runtime_metadata_path": "assets/ui/ui_panel_kit.json",
+      "runtime_artifact": "region_atlas",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/ui_panel_kit.json"
+    },
+    {
+      "asset_id": "travel_note_frame",
+      "family": "panel_source",
+      "production_shape": "single_image",
+      "target_size": "1120x630",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_frame.txt",
+      "source_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+      "final_path": "assets/ui/travel_note_frame.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/travel_note_frame.json"
+    },
+    {
+      "asset_id": "travel_note_route_motif",
+      "family": "icon_pack",
+      "production_shape": "curation_required",
+      "target_size": "600x280",
+      "target_aspect": "15:7",
+      "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_route_motif.txt",
+      "source_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+      "final_path": "assets/ui/travel_note_route_motif.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/travel_note_route_motif.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/ui_panel_kit_source.png",
+    ".godotmaker/asset-generation/sources/travel_note_frame_source.png",
+    ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png"
+  ],
+  "final_paths": [
+    "assets/ui/ui_panel_kit.png",
+    "assets/ui/travel_note_frame.png",
+    "assets/ui/travel_note_route_motif.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/ui_panel_kit.txt",
+    ".godotmaker/asset-generation/prompts/travel_note_frame.txt",
+    ".godotmaker/asset-generation/prompts/travel_note_route_motif.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/ui_surfaces.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/ui_panel_kit.json",
+    ".godotmaker/asset-generation/work/manifest-entries/travel_note_frame.json",
+    ".godotmaker/asset-generation/work/manifest-entries/travel_note_route_motif.json"
+  ],
+  "runtime_artifacts": ["region_atlas", "single", "single"],
+  "runtime_metadata_paths": ["assets/ui/ui_panel_kit.json"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/ui_panel_kit_source.png.json",
+    ".godotmaker/asset-generation/sources/travel_note_frame_source.png.json",
+    ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png.json"
+  ],
+  "processed_paths": [
+    ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+    ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+    ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png"
+  ],
+  "processing_report_paths": [
+    ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.json",
+    ".godotmaker/asset-generation/processed/travel_note_frame_keyed.json",
+    ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.json"
+  ],
+  "curation_paths": [
+    ".godotmaker/asset-generation/curation/travel_note_route_motif/"
+  ]
+}

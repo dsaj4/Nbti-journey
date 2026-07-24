@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "ok": true,
+  "asset_id": "method_emblems_sheet",
+  "tag": "v0.1.0",
+  "source": ".godotmaker\\asset-generation\\processed\\method_emblems_sheet_keyed.png",
+  "source_path": ".godotmaker\\asset-generation\\processed\\method_emblems_sheet_keyed.png",
+  "strategy": "transparent_grid",
+  "status": "selected",
+  "background": "transparent",
+  "cleanup": {
+    "background": "transparent",
+    "magenta_threshold": null,
+    "magenta_edge_threshold": null,
+    "removed_pixels": 0,
+    "edge_removed_pixels": 0
+  },
+  "snap_mode": "grid",
+  "component_mode": "all",
+  "component_padding": 24,
+  "min_component_area": 4,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "edge_touch_margin": 8,
+  "grid": {
+    "cols": 2,
+    "rows": 1
+  },
+  "cell_size": [
+    512,
+    512
+  ],
+  "candidates": [
+    {
+      "candidate_id": "method_emblems_sheet.wenxi",
+      "name": "wenxi",
+      "path": ".godotmaker\\asset-generation\\curation\\method_emblems\\wenxi.png",
+      "state": "selected",
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "crop_bbox": [
+        78,
+        88,
+        418,
+        439
+      ],
+      "component_count": 5,
+      "selected_component_bbox": null,
+      "selected_component_area": null,
+      "role": "method_gap_locator",
+      "final_path": "assets\\cards\\wenxi_emblem.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\method_emblems\\wenxi.png",
+        "path": "assets\\cards\\wenxi_emblem.png",
+        "bytes": 79390,
+        "width": 256,
+        "height": 256,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 256,
+        "original_height": 256,
+        "label": "wenxi_emblem",
+        "asset_id": "wenxi_emblem"
+      }
+    },
+    {
+      "candidate_id": "method_emblems_sheet.yanhen",
+      "name": "yanhen",
+      "path": ".godotmaker\\asset-generation\\curation\\method_emblems\\yanhen.png",
+      "state": "selected",
+      "bbox": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "crop_bbox": [
+        67,
+        94,
+        418,
+        446
+      ],
+      "component_count": 1,
+      "selected_component_bbox": null,
+      "selected_component_area": null,
+      "role": "method_trace_verifier",
+      "final_path": "assets\\cards\\yanhen_emblem.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\method_emblems\\yanhen.png",
+        "path": "assets\\cards\\yanhen_emblem.png",
+        "bytes": 114203,
+        "width": 256,
+        "height": 256,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 256,
+        "original_height": 256,
+        "label": "yanhen_emblem",
+        "asset_id": "yanhen_emblem"
+      }
+    }
+  ],
+  "accepted": [
+    {
+      "name": "wenxi",
+      "candidate_id": "method_emblems_sheet.wenxi",
+      "state": "candidate",
+      "index": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 5,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "path": ".godotmaker\\asset-generation\\curation\\method_emblems\\wenxi.png",
+      "crop_bbox": [
+        78,
+        88,
+        418,
+        439
+      ],
+      "padded_crop_bbox": [
+        54,
+        64,
+        442,
+        463
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 8,
+      "width": 388,
+      "height": 399
+    },
+    {
+      "name": "yanhen",
+      "candidate_id": "method_emblems_sheet.yanhen",
+      "state": "candidate",
+      "index": 1,
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "path": ".godotmaker\\asset-generation\\curation\\method_emblems\\yanhen.png",
+      "crop_bbox": [
+        67,
+        94,
+        418,
+        446
+      ],
+      "padded_crop_bbox": [
+        43,
+        70,
+        442,
+        470
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 8,
+      "width": 399,
+      "height": 400
+    }
+  ],
+  "rejected": [],
+  "accepted_count": 2,
+  "rejected_count": 0,
+  "edge_touch_candidates": [],
+  "selected_count": 2,
+  "selected_candidate_ids": [
+    "method_emblems_sheet.wenxi",
+    "method_emblems_sheet.yanhen"
+  ],
+  "notes": "Left cell selected for wenxi: incomplete map contour with one lantern-gold gap locator. Right cell selected for yanhen: layered rubbing strata with one mineral-cyan recent trace. Both are edge-safe, contain-fit to transparent 256x256, and remain legible at the shared 88x88 runtime size."
+}

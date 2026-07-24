@@ -1,0 +1,1942 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "asset_id": "scene_JudgmentView",
+      "tag": "v0.1.0",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "runtime_role": "visual_reference",
+      "source_path": ".godotmaker/asset-generation/sources/scene_JudgmentView_source.png",
+      "final_path": "references/scene_JudgmentView.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": null,
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_JudgmentView.txt",
+      "runtime_artifact": "reference",
+      "processing_status": "ready",
+      "extraction_status": "not_required",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/scene_JudgmentView_source.png.json",
+        "generation_mode": "image_generated",
+        "returned_dimensions": "1536x1024",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "visual_inspection_notes": "PASS: Coherent 55/45 scenic-paper layout; blank fractured stele; one compact neutral evidence cluster; one empty method slot; three equal unselected rows; two top-right controls; text-safe regions remain blank; no text, figures, extra cards, or selection/correctness cues."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "JudgmentView composition contract: layered narrow-pass landscape on the left and an integrated blank paper workspace on the right, with one neutral evidence cluster, one empty method slot, three equal judgment rows, and two persistent tools."
+    },
+    {
+      "asset_id": "scene_PauseOverlay",
+      "tag": "v0.1.0",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "runtime_role": "visual_reference",
+      "source_path": ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png",
+      "final_path": "references/scene_PauseOverlay.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_PauseOverlay.txt",
+      "runtime_artifact": "reference",
+      "processing_status": "ready",
+      "extraction_status": "not_required",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png.json",
+        "generation_mode": "image_generated",
+        "returned_dimensions": "1536x1024",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "visual_inspection_notes": "PASS (attempt 2): One centered compact paper modal over a coherent full-screen mountain journey and uniform neutral veil; exactly three blank command rows and one familiar speaker control; no text, pseudo-text, extra cards, copied judgment composition, overlap, or critical crop loss."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "PauseOverlay composition contract: keep the active journey visible under one uniform input-blocking veil; center one 560x300 paper modal with three fixed 360x52 command rows and one 48x48 mute control; restart confirmation replaces the same modal content rather than nesting another card."
+    },
+    {
+      "asset_id": "scene_TravelNoteView",
+      "tag": "v0.1.0",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "runtime_role": "visual_reference",
+      "source_path": ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png",
+      "final_path": "references/scene_TravelNoteView.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_TravelNoteView.txt",
+      "runtime_artifact": "reference",
+      "processing_status": "ready",
+      "extraction_status": "not_required",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png.json",
+        "generation_mode": "image_generated",
+        "returned_dimensions": "1536x1024",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "visual_inspection_notes": "PASS (redispatch attempt 1): One complete wide horizontal paper surface with all four edges visible; one blank header and seal; exactly two unframed columns divided by one vertical rule; one branched route motif; one wide blank safety region; and exactly two equal blank command controls. No text, pseudo-text, extra panels, overlap, copied JudgmentView geometry, or critical edge clipping."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "TravelNoteView composition contract: one centered 1120x630 paper result surface over a clear route landscape, with a 980x58 header, two 480x370 text-safe columns, one 300x140 route motif, one 700x36 safety statement region, and two 200x52 commands within the fixed footer."
+    },
+    {
+      "asset_id": "journey_map_first_segment",
+      "tag": "v0.1.0",
+      "family": "background",
+      "production_shape": "single_image",
+      "runtime_role": "journey_map_background",
+      "source_path": ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png",
+      "final_path": "assets/backgrounds/journey_map_first_segment.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": null,
+      "prompt_path": ".godotmaker/asset-generation/prompts/journey_map_first_segment.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "not_required",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png.json",
+        "generation_mode": "image_generated",
+        "requested_dimensions": "1536x1024",
+        "returned_dimensions": "1536x1024",
+        "crop_mode": "center_crop",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "reference_inputs": [],
+        "generation_attempts": 2,
+        "regeneration_reason": "The first source placed high-frequency paths, rocks, and water inside the left title-safe area and bottom information band.",
+        "finalization": {
+          "tool": "tools/asset_image_finalize.py",
+          "required_aspect": "16:9",
+          "aspect_delta": 0.0,
+          "resize_applied": false,
+          "output_mode": "RGB"
+        },
+        "visual_inspection_notes": "PASS after one regeneration: the elevated stone-work terrace, mineral stream with exposed strata, and split narrow pass with a blank broken stele form three distinct landmark environments; two natural terrain paths visibly merge before the gate without nodes, route ink, labels, text, pseudo-text, characters, UI, or baked route-state markers. The title field is open mist, the central note area uses broad subdued values, the route junction and landmarks remain above the map information band, and foreground mist lowers detail behind bottom overlays."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Original fictional first-segment journey-map background for TitleView, PrologueView, JourneyMapView, GuideEncounterView, and TravelNoteView. Runtime node icons, labels, route ink, and route state remain separate Godot overlays."
+    },
+    {
+      "asset_id": "scar_gate_far",
+      "tag": "v0.1.0",
+      "family": "background",
+      "production_shape": "single_image",
+      "runtime_role": "scar_gate_far_background",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_far_source.png",
+      "final_path": "assets/backgrounds/scar_gate_far.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_far.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "not_required",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/scar_gate_far_source.png.json",
+        "generation_mode": "image_generated",
+        "requested_dimensions": "1536x1024",
+        "returned_dimensions": "1536x1024",
+        "crop_mode": "center_crop",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "reference_inputs": [
+          "references/scene_JudgmentView.png"
+        ],
+        "generation_attempts": 1,
+        "source_sha256": "8f627bdc53c15b024674c6c5fdfa65fcf6af4f2d259e94453ada2919eaf6eaba",
+        "final_sha256": "8f627bdc53c15b024674c6c5fdfa65fcf6af4f2d259e94453ada2919eaf6eaba",
+        "finalization": {
+          "status": "existing_accepted_final_reused",
+          "required_aspect": "16:9",
+          "aspect_delta": 0.0,
+          "resize_applied": false,
+          "output_mode": "RGB",
+          "redispatch_action": "inspected_only"
+        },
+        "visual_inspection_notes": "PASS: Native-resolution inspection against references/scene_JudgmentView.png confirmed an opaque layered ridge field, a readable narrow pass on the scenic left, and a quiet low-detail paper field across the right-side text-safe area. No text, UI, alpha gaps, magenta contamination, or high-contrast scenic intrusion was visible. The accepted final is byte-identical to the provider source and remains exactly 1280x720 RGB."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Accepted opaque far layer for the scar-gate landscape. Midground and foreground remain separate RGBA runtime layers."
+    },
+    {
+      "asset_id": "scar_gate_stele",
+      "tag": "v0.1.0",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "runtime_role": "wenxi_warning_stele_evidence",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_stele.png",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "derived_from": "scar_gate_props_sheet",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_autoslice",
+        "report_path": ".godotmaker/asset-generation/curation/scar_gate_props/curation.json",
+        "selected_count": 4,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "scar_gate_props_sheet.scar_gate_stele",
+          "scar_gate_props_sheet.scar_gate_ledger",
+          "scar_gate_props_sheet.scar_gate_footprints",
+          "scar_gate_props_sheet.scar_gate_recarving"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "scar_gate_props_sheet.scar_gate_stele",
+          "name": "scar_gate_stele",
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "crop_bbox": [
+            131,
+            65,
+            370,
+            466
+          ],
+          "component_count": 1,
+          "selected_component_bbox": [
+            131,
+            65,
+            370,
+            466
+          ],
+          "selected_component_area": 95839
+        },
+        "processed_source": {
+          "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "3C6326683030064D916659A781DD61E2A54F16394762115C28F07E6EB445F091",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 4085,
+          "source_spill_pixels": 4085,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "fit": "contain",
+          "target_size": [
+            512,
+            512
+          ],
+          "padding": "transparent_centered",
+          "stretching": false,
+          "mode": "RGBA",
+          "visual_qa": "pass",
+          "composite_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_processed_composite.png"
+        }
+      },
+      "preview_path": "assets/props/scar_gate_stele.png",
+      "notes": "Blank broken warning stele selected from the latest corrected transparent scar-gate prop sheet; 512x512 RGBA runtime evidence prop."
+    },
+    {
+      "asset_id": "scar_gate_ledger",
+      "tag": "v0.1.0",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "runtime_role": "yanhen_route_ledger_evidence",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_ledger.png",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "derived_from": "scar_gate_props_sheet",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_autoslice",
+        "report_path": ".godotmaker/asset-generation/curation/scar_gate_props/curation.json",
+        "selected_count": 4,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "scar_gate_props_sheet.scar_gate_stele",
+          "scar_gate_props_sheet.scar_gate_ledger",
+          "scar_gate_props_sheet.scar_gate_footprints",
+          "scar_gate_props_sheet.scar_gate_recarving"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "scar_gate_props_sheet.scar_gate_ledger",
+          "name": "scar_gate_ledger",
+          "bbox": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "crop_bbox": [
+            518,
+            152,
+            998,
+            443
+          ],
+          "component_count": 1,
+          "selected_component_bbox": [
+            518,
+            152,
+            998,
+            443
+          ],
+          "selected_component_area": 139680
+        },
+        "processed_source": {
+          "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "3C6326683030064D916659A781DD61E2A54F16394762115C28F07E6EB445F091",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 4085,
+          "source_spill_pixels": 4085,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "fit": "contain",
+          "target_size": [
+            512,
+            512
+          ],
+          "padding": "transparent_centered",
+          "stretching": false,
+          "mode": "RGBA",
+          "visual_qa": "pass",
+          "composite_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_processed_composite.png"
+        }
+      },
+      "preview_path": "assets/props/scar_gate_ledger.png",
+      "notes": "Blank unruled weathered ledger selected from the latest corrected transparent scar-gate prop sheet; 512x512 RGBA runtime evidence prop."
+    },
+    {
+      "asset_id": "scar_gate_footprints",
+      "tag": "v0.1.0",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "runtime_role": "yanhen_recent_footprints_evidence",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_footprints.png",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "derived_from": "scar_gate_props_sheet",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_autoslice",
+        "report_path": ".godotmaker/asset-generation/curation/scar_gate_props/curation.json",
+        "selected_count": 4,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "scar_gate_props_sheet.scar_gate_stele",
+          "scar_gate_props_sheet.scar_gate_ledger",
+          "scar_gate_props_sheet.scar_gate_footprints",
+          "scar_gate_props_sheet.scar_gate_recarving"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "scar_gate_props_sheet.scar_gate_footprints",
+          "name": "scar_gate_footprints",
+          "bbox": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "crop_bbox": [
+            104,
+            597,
+            400,
+            954
+          ],
+          "component_count": 2,
+          "selected_component_bbox": [
+            104,
+            597,
+            400,
+            954
+          ],
+          "selected_component_area": 73308
+        },
+        "processed_source": {
+          "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "3C6326683030064D916659A781DD61E2A54F16394762115C28F07E6EB445F091",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 4085,
+          "source_spill_pixels": 4085,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "fit": "contain",
+          "target_size": [
+            512,
+            512
+          ],
+          "padding": "transparent_centered",
+          "stretching": false,
+          "mode": "RGBA",
+          "visual_qa": "pass",
+          "composite_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_processed_composite.png"
+        }
+      },
+      "preview_path": "assets/props/scar_gate_footprints.png",
+      "notes": "Exactly two recent footprints selected from the latest corrected transparent scar-gate prop sheet; 512x512 RGBA runtime evidence prop."
+    },
+    {
+      "asset_id": "scar_gate_recarving",
+      "tag": "v0.1.0",
+      "family": "scene_prop_set",
+      "production_shape": "curation_required",
+      "runtime_role": "wenxi_recarving_evidence",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+      "final_path": "assets/props/scar_gate_recarving.png",
+      "target_size": "512x512",
+      "target_aspect": "1:1",
+      "derived_from": "scar_gate_props_sheet",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_autoslice",
+        "report_path": ".godotmaker/asset-generation/curation/scar_gate_props/curation.json",
+        "selected_count": 4,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "scar_gate_props_sheet.scar_gate_stele",
+          "scar_gate_props_sheet.scar_gate_ledger",
+          "scar_gate_props_sheet.scar_gate_footprints",
+          "scar_gate_props_sheet.scar_gate_recarving"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "scar_gate_props_sheet.scar_gate_recarving",
+          "name": "scar_gate_recarving",
+          "bbox": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "crop_bbox": [
+            552,
+            622,
+            963,
+            945
+          ],
+          "component_count": 1,
+          "selected_component_bbox": [
+            552,
+            622,
+            963,
+            945
+          ],
+          "selected_component_area": 132753
+        },
+        "processed_source": {
+          "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "3C6326683030064D916659A781DD61E2A54F16394762115C28F07E6EB445F091",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 4085,
+          "source_spill_pixels": 4085,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "fit": "contain",
+          "target_size": [
+            512,
+            512
+          ],
+          "padding": "transparent_centered",
+          "stretching": false,
+          "mode": "RGBA",
+          "visual_qa": "pass",
+          "composite_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_processed_composite.png"
+        }
+      },
+      "preview_path": "assets/props/scar_gate_recarving.png",
+      "notes": "Fresh recarving beside older erosion selected from the latest corrected transparent scar-gate prop sheet; 512x512 RGBA runtime evidence prop."
+    },
+    {
+      "asset_id": "azen_canonical",
+      "tag": "v0.1.0",
+      "family": "character_canonical",
+      "production_shape": "single_image",
+      "runtime_role": "static_narrative_guide_identity",
+      "source_path": ".godotmaker/asset-generation/sources/azen_canonical_source.png",
+      "final_path": "references/characters/azen_canonical.png",
+      "target_size": "1024x1536",
+      "target_aspect": "2:3",
+      "derived_from": null,
+      "canonical_reference": null,
+      "prompt_path": ".godotmaker/asset-generation/prompts/azen_canonical.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "generation_metadata": {
+          "metadata_path": ".godotmaker/asset-generation/sources/azen_canonical_source.png.json",
+          "mode": "image_generated",
+          "model": "gpt-image-2",
+          "requested_size": "1024x1536",
+          "returned_size": "1024x1536",
+          "crop_box": [
+            0,
+            0,
+            1024,
+            1536
+          ],
+          "final_size": "1024x1536",
+          "stretching": false
+        },
+        "chroma_key": {
+          "report_path": ".godotmaker/asset-generation/processed/azen_canonical_keyed.json",
+          "ok": true,
+          "residual_magenta_pixels": 0
+        },
+        "final": {
+          "width": 1024,
+          "height": 1536,
+          "mode": "RGBA",
+          "stretching": false
+        },
+        "visual_inspection": {
+          "status": "pass",
+          "identity": "pass",
+          "silhouette": "pass",
+          "transparent_edges": "pass"
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Accepted on the first provider attempt; full-body identity reference with stitched paper mantle, joined missing-section map, and one notched brass survey tool."
+    },
+    {
+      "asset_id": "azen_method",
+      "tag": "v0.1.0",
+      "family": "character_portrait",
+      "production_shape": "single_image",
+      "runtime_role": "narrative_display_method_intervention",
+      "source_path": ".godotmaker/asset-generation/sources/azen_method_source.png",
+      "final_path": "assets/characters/azen_method.png",
+      "target_size": "720x900",
+      "target_aspect": "4:5",
+      "derived_from": "azen_canonical",
+      "canonical_reference": "references/characters/azen_canonical.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/azen_method.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "generation_metadata": {
+          "metadata_path": ".godotmaker/asset-generation/sources/azen_method_source.png.json",
+          "mode": "image_generated",
+          "model": "gpt-image-2",
+          "requested_size": "1024x1536",
+          "returned_size": "1024x1536",
+          "crop_box": [
+            0,
+            128,
+            1024,
+            1408
+          ],
+          "final_size": "720x900",
+          "stretching": false
+        },
+        "chroma_key": {
+          "report_path": ".godotmaker/asset-generation/processed/azen_method_keyed.json",
+          "ok": true,
+          "soft_threshold": 0.35,
+          "hard_threshold": 0.58,
+          "residual_magenta_pixels": 0
+        },
+        "final": {
+          "width": 720,
+          "height": 900,
+          "mode": "RGBA",
+          "stretching": false
+        },
+        "visual_inspection": {
+          "status": "pass",
+          "identity": "pass",
+          "silhouette": "pass",
+          "pose_semantics": "pass",
+          "runtime_readability_324px": "pass",
+          "transparent_edges": "pass"
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Accepted on the second provider attempt after increasing crop-safe margins; attentive pose indicates the map gap with the single notched brass tool."
+    },
+    {
+      "asset_id": "scar_gate_mid",
+      "tag": "v0.1.0",
+      "family": "background",
+      "production_shape": "single_image",
+      "runtime_role": "scar_gate_mid_background",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_mid_source.png",
+      "final_path": "assets/backgrounds/scar_gate_mid.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_mid.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/scar_gate_mid_source.png.json",
+        "generation_mode": "image_generated",
+        "requested_dimensions": "1536x1024",
+        "returned_dimensions": "1536x1024",
+        "crop_mode": "center_crop",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "reference_inputs": [
+          ".godotmaker/asset-generation/sources/scar_gate_far_source.png"
+        ],
+        "generation_attempts": 2,
+        "source_sha256": "188c77b1519b53dcd4ecc0e6981c76ab641737cf764f530f840453ecbdf511ef",
+        "processed_sha256": "9b98e1df1860efce8df555fe457d62157a46b7ae741c352f44a68c5ff07d3fee",
+        "final_sha256": "9b98e1df1860efce8df555fe457d62157a46b7ae741c352f44a68c5ff07d3fee",
+        "chroma_processing": {
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "processed_path": ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/scar_gate_mid_keyed.json",
+          "soft_threshold": 0.25,
+          "hard_threshold": 0.5,
+          "spill_threshold": 0.18,
+          "fade_start_x": 650,
+          "max_visible_x": 704,
+          "right_fade_pixels": 23766,
+          "source_spill_pixels": 1676,
+          "edge_color_propagated_pixels": 1676,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0,
+          "nonzero_alpha_x_gte_704": 0,
+          "ok": true
+        },
+        "finalization": {
+          "tool": "tools/asset_image_finalize.py",
+          "required_aspect": "16:9",
+          "aspect_delta": 0.0,
+          "resize_applied": false,
+          "no_origin": true,
+          "output_mode": "RGBA"
+        },
+        "visual_inspection_notes": "PASS: Native RGBA inspection and enlarged compositing over scar_gate_far show intact broken-gate stones, readable central passage, clean alpha edges without magenta or green fringe, a natural x=650-703 scenic fade, and no visible content at x>=704. The right-side 45 percent text-safe field remains clear."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Accepted transparent middle layer for the scar-gate landscape; combines with scar_gate_far beneath and the separate foreground layer when available."
+    },
+    {
+      "asset_id": "azen_neutral",
+      "tag": "v0.1.0",
+      "family": "character_portrait",
+      "production_shape": "single_image",
+      "runtime_role": "narrative_display_neutral",
+      "source_path": "references/characters/azen_canonical.png",
+      "final_path": "assets/characters/azen_neutral.png",
+      "target_size": "720x900",
+      "target_aspect": "4:5",
+      "derived_from": "azen_canonical",
+      "canonical_reference": "references/characters/azen_canonical.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/azen_neutral.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "derivation": {
+          "type": "canonical_derived_contain_fit",
+          "provider_called": false,
+          "canonical_provider_source": ".godotmaker/asset-generation/sources/azen_canonical_source.png",
+          "canonical_reference": "references/characters/azen_canonical.png",
+          "processing_report_path": ".godotmaker/asset-generation/processed/azen_neutral_keyed.json",
+          "source_size": "1024x1536",
+          "contained_size": "600x900",
+          "canvas_size": "720x900",
+          "padding": [
+            60,
+            0,
+            60,
+            0
+          ],
+          "crop": null,
+          "stretching": false
+        },
+        "chroma_key": {
+          "report_path": ".godotmaker/asset-generation/processed/azen_neutral_keyed.json",
+          "ok": true,
+          "residual_magenta_pixels": 0,
+          "unresolved_partial_pixels": 0
+        },
+        "history": {
+          "provider_attempt_count": 2,
+          "provider_attempts_accepted": 0,
+          "failed_provider_source": ".godotmaker/asset-generation/sources/azen_neutral_source.png",
+          "failed_provider_metadata": ".godotmaker/asset-generation/sources/azen_neutral_source.png.json",
+          "attempts": [
+            {
+              "attempt": 1,
+              "result": "rejected_crop",
+              "reason": "Hair and boots failed the final crop-safe area; this attempt was replaced at the fixed provider source path."
+            },
+            {
+              "attempt": 2,
+              "result": "rejected_crop",
+              "reason": "Both boots remained clipped at the lower 720x900 edge.",
+              "preserved_source": ".godotmaker/asset-generation/sources/azen_neutral_source.png",
+              "preserved_metadata": ".godotmaker/asset-generation/sources/azen_neutral_source.png.json"
+            }
+          ],
+          "provider_source_used_for_final": false
+        },
+        "final": {
+          "width": 720,
+          "height": 900,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            218,
+            49,
+            581,
+            850
+          ],
+          "edge_touch": false,
+          "stretching": false
+        },
+        "visual_inspection": {
+          "status": "pass",
+          "identity": "pass",
+          "neutral_semantics": "pass",
+          "silhouette": "pass",
+          "runtime_readability_324px": "pass",
+          "transparent_edges": "pass"
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Manager-level deterministic salvage from the accepted full-body Azen canonical. The canonical neutral stance was proportionally contained on a transparent 720x900 canvas with no synthesis, stretching, or cropping."
+    },
+    {
+      "asset_id": "scar_gate_foreground",
+      "tag": "v0.1.0",
+      "family": "background",
+      "production_shape": "single_image",
+      "runtime_role": "scar_gate_foreground_background",
+      "source_path": ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png",
+      "final_path": "assets/backgrounds/scar_gate_foreground.png",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_foreground.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "provider": "external:gpt-image-2-style-library",
+        "provider_metadata_path": ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png.json",
+        "generation_mode": "image_generated",
+        "requested_dimensions": "1536x1024",
+        "returned_dimensions": "1536x1024",
+        "crop_mode": "center_crop",
+        "crop_box": [
+          0,
+          80,
+          1536,
+          944
+        ],
+        "final_dimensions": "1280x720",
+        "stretching": false,
+        "generation_attempts": 2,
+        "source_sha256": "77357731c46d65505aaed3dd675c924cb24f5ccbfe7b09e9122b4c6eb64188f8",
+        "processed_sha256": "026fa222af7f03e3b020030bed0793eff16740e9ca36a2a2b79ab502d8a933b4",
+        "final_sha256": "026fa222af7f03e3b020030bed0793eff16740e9ca36a2a2b79ab502d8a933b4",
+        "chroma_processing": {
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "processed_path": ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.json",
+          "soft_threshold": 0.25,
+          "hard_threshold": 0.5,
+          "spill_threshold": 0.18,
+          "fade_start_x": 650,
+          "max_visible_x": 704,
+          "right_fade_pixels": 4502,
+          "source_spill_pixels": 2334,
+          "edge_color_propagated_pixels": 2288,
+          "unresolved_partial_pixels": 0,
+          "discarded_unresolved_pixels": 46,
+          "discarded_residual_pixels": 2,
+          "unresolved_discard_limit": 460,
+          "residual_magenta_pixels": 0,
+          "nonzero_alpha_x_gte_704": 0,
+          "ok": true
+        },
+        "finalization": {
+          "tool": "tools/asset_image_finalize.py",
+          "required_aspect": "16:9",
+          "aspect_delta": 0.0,
+          "resize_applied": false,
+          "no_origin": true,
+          "output_mode": "RGBA"
+        },
+        "visual_inspection_notes": "PASS: Native RGBA inspection and one far+mid+foreground composite show that the remaining muted purple leaf colors are coherent intentional foliage shading, not key fringe or contamination. No bright magenta edge or green/cyan cleanup halo is visible; the ledge silhouette is intact, the x=650-703 fade is natural, and alpha is zero at x>=704 for a clean 55/45 boundary."
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Accepted transparent foreground layer for the scar-gate landscape; combines over scar_gate_far and scar_gate_mid while preserving the right-side 45 percent text-safe field."
+    },
+    {
+      "asset_id": "liqing_canonical",
+      "tag": "v0.1.0",
+      "family": "character_canonical",
+      "production_shape": "single_image",
+      "runtime_role": "static_narrative_guide_identity_reference",
+      "source_path": ".godotmaker/asset-generation/sources/liqing_canonical_source.png",
+      "final_path": "references/characters/liqing_canonical.png",
+      "target_size": "1024x1536",
+      "target_aspect": "2:3",
+      "derived_from": null,
+      "canonical_reference": null,
+      "prompt_path": ".godotmaker/asset-generation/prompts/liqing_canonical.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "source_generation": {
+          "status": "pass",
+          "metadata_path": ".godotmaker/asset-generation/sources/liqing_canonical_source.png.json",
+          "mode": "image_generated",
+          "model": "gpt-image-2",
+          "requested_size": "1024x1536",
+          "returned_size": "1024x1536",
+          "crop_box": [
+            0,
+            0,
+            1024,
+            1536
+          ],
+          "final_size": "1024x1536",
+          "stretching": false,
+          "attempts": 1
+        },
+        "chroma_key": {
+          "status": "pass",
+          "processed_path": ".godotmaker/asset-generation/processed/liqing_canonical_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/liqing_canonical_keyed.json",
+          "ok": true,
+          "residual_magenta_pixels": 0,
+          "unresolved_partial_pixels": 0
+        },
+        "visual": {
+          "status": "pass",
+          "composition": "full_body_centered_with_crop_clearance",
+          "identity": "canonical_locked",
+          "alpha_edges": "clean",
+          "forbidden_content": "none"
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Original Liqing identity reference with locked face, hair, proportions, strata clothing, compact rubbing ledger, charcoal fingertips, palette, and finish."
+    },
+    {
+      "asset_id": "liqing_neutral",
+      "tag": "v0.1.0",
+      "family": "character_portrait",
+      "production_shape": "single_image",
+      "runtime_role": "narrative_display_neutral",
+      "source_path": ".godotmaker/asset-generation/sources/liqing_neutral_source.png",
+      "final_path": "assets/characters/liqing_neutral.png",
+      "target_size": "720x900",
+      "target_aspect": "4:5",
+      "derived_from": "liqing_canonical",
+      "canonical_reference": "references/characters/liqing_canonical.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/liqing_neutral.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "source_generation": {
+          "status": "pass",
+          "metadata_path": ".godotmaker/asset-generation/sources/liqing_neutral_source.png.json",
+          "mode": "image_generated",
+          "model": "gpt-image-2",
+          "requested_size": "1024x1536",
+          "returned_size": "1024x1536",
+          "crop_box": [
+            0,
+            128,
+            1024,
+            1408
+          ],
+          "final_size": "720x900",
+          "stretching": false,
+          "attempts": 2
+        },
+        "chroma_key": {
+          "status": "pass",
+          "processed_path": ".godotmaker/asset-generation/processed/liqing_neutral_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/liqing_neutral_keyed.json",
+          "ok": true,
+          "residual_magenta_pixels": 0,
+          "unresolved_partial_pixels": 0
+        },
+        "visual": {
+          "status": "pass",
+          "composition": "full_figure_and_compact_stone_inside_center_crop",
+          "identity": "consistent_with_liqing_canonical",
+          "pose": "calm_arrival_observing_stone_texture_with_closed_ledger",
+          "alpha_edges": "clean",
+          "runtime_size": "readable_at_324px_height",
+          "forbidden_content": "none"
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Accepted on the second allowed attempt after the first attempt cropped the hair, footwear, and stone."
+    },
+    {
+      "asset_id": "liqing_method",
+      "tag": "v0.1.0",
+      "family": "character_portrait",
+      "production_shape": "single_image",
+      "runtime_role": "narrative_display_method_intervention",
+      "source_path": ".godotmaker/asset-generation/sources/liqing_method_source.png",
+      "final_path": "assets/characters/liqing_method.png",
+      "target_size": "720x900",
+      "target_aspect": "4:5",
+      "derived_from": "liqing_canonical",
+      "canonical_reference": "references/characters/liqing_canonical.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/liqing_method.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "source_generation": {
+          "status": "pass",
+          "metadata_path": ".godotmaker/asset-generation/sources/liqing_method_source.png.json",
+          "mode": "image_generated",
+          "model": "gpt-image-2",
+          "requested_size": "1024x1536",
+          "returned_size": "1024x1536",
+          "crop_box": [
+            0,
+            128,
+            1024,
+            1408
+          ],
+          "final_size": "720x900",
+          "stretching": false,
+          "attempts": 1
+        },
+        "chroma_key": {
+          "status": "pass",
+          "processed_path": ".godotmaker/asset-generation/processed/liqing_method_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/liqing_method_keyed.json",
+          "ok": true,
+          "residual_magenta_pixels": 0,
+          "unresolved_partial_pixels": 0
+        },
+        "visual": {
+          "status": "pass",
+          "composition": "full_figure_rubbing_and_stone_inside_center_crop",
+          "identity": "consistent_with_liqing_canonical",
+          "pose": "restrained_comparison_of_fresh_rubbing_with_matching_rock_strata",
+          "alpha_edges": "clean",
+          "runtime_size": "readable_at_324px_height",
+          "forbidden_content": "none"
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": null,
+      "notes": "Fresh rubbing contains only three broad nonlinguistic strata bands matching the adjacent rock surface."
+    },
+    {
+      "asset_id": "map_ui_atlas",
+      "tag": "v0.1.0",
+      "family": "icon_pack",
+      "production_shape": "grid_sheet",
+      "runtime_role": "journey_map_navigation_symbols",
+      "source_path": ".godotmaker/asset-generation/sources/map_ui_atlas_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/map_ui_atlas_keyed.png",
+      "final_path": "assets/ui/map_ui_atlas.png",
+      "target_size": "1024x512",
+      "target_aspect": "2:1",
+      "derived_from": null,
+      "canonical_reference": "references/scene_TravelNoteView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/map_ui_atlas.txt",
+      "runtime_artifact": "region_atlas",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "atlas_metadata": {
+          "metadata_path": "assets/ui/map_ui_atlas.json",
+          "region_count": 8
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/map_ui_atlas_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "38FDB3C219C0EF0803AEE374A7EE76952D94D30C14A8BC6F71ED2906E5A175B9",
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "cell_validation": {
+          "layout": "4x2_equal_cells",
+          "cell_size": [
+            256,
+            256
+          ],
+          "all_cells_nonempty": true,
+          "names_in_order": [
+            "guide_azen",
+            "guide_liqing",
+            "scar_gate_locked",
+            "scar_gate_open",
+            "current_marker",
+            "route_unselected",
+            "route_selected",
+            "route_completed"
+          ]
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "node_sizes": [
+            64,
+            72
+          ],
+          "current_marker_size": 29,
+          "distinct_without_color": true
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": "assets/ui/map_ui_atlas.png",
+      "notes": "Eight transparent navigation symbols in the required 4x2 order; no baked labels."
+    },
+    {
+      "asset_id": "decision_stamp",
+      "tag": "v0.1.0",
+      "family": "icon_pack",
+      "production_shape": "curation_required",
+      "runtime_role": "route_commitment_seal",
+      "source_path": ".godotmaker/asset-generation/sources/decision_stamp_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.png",
+      "final_path": "assets/ui/decision_stamp.png",
+      "target_size": "256x256",
+      "target_aspect": "1:1",
+      "derived_from": "decision_stamp_source",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/decision_stamp.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_autoslice",
+        "report_path": ".godotmaker/asset-generation/curation/decision_stamp/curation.json",
+        "selected_count": 1,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "decision_stamp.decision_stamp"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "decision_stamp.decision_stamp",
+          "name": "decision_stamp",
+          "bbox": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "crop_bbox": [
+            45,
+            44,
+            211,
+            212
+          ],
+          "component_count": 1,
+          "selected_component_bbox": [
+            45,
+            44,
+            211,
+            212
+          ],
+          "selected_component_area": 27888
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/decision_stamp_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "3F0030E9AB4DF0092ADBD2812FBDC35B011B3E0A962F870D4866FF3F138AA370",
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "display_sizes": [
+            96,
+            72
+          ],
+          "abstract_route_geometry_clear": true,
+          "forbidden_reward_symbols": false
+        }
+      },
+      "preview_path": "assets/ui/decision_stamp.png",
+      "notes": "Restrained abstract route-commitment seal selected at 256x256 RGBA; no reward or text symbols."
+    },
+    {
+      "asset_id": "pause_audio_icons",
+      "tag": "v0.1.0",
+      "family": "icon_pack",
+      "production_shape": "grid_sheet",
+      "runtime_role": "pause_and_audio_command_icons",
+      "source_path": ".godotmaker/asset-generation/sources/pause_audio_icons_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/pause_audio_icons_keyed.png",
+      "final_path": "assets/ui/pause_audio_icons.png",
+      "target_size": "512x256",
+      "target_aspect": "2:1",
+      "derived_from": null,
+      "canonical_reference": "references/scene_PauseOverlay.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/pause_audio_icons.txt",
+      "runtime_artifact": "region_atlas",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "atlas_metadata": {
+          "metadata_path": "assets/ui/pause_audio_icons.json",
+          "region_count": 6
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/pause_audio_icons_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "D477D032EE9954A3CA6D3DA79ED0AE7B89A487F71F2A2E03FAB40468E0AECA03",
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "packed_region_validation": {
+          "layout": "3x2",
+          "rect_policy": "measured_alpha_bounds_plus_4px_sampling_gutter",
+          "all_regions_nonempty": true,
+          "names_in_order": [
+            "pause",
+            "continue",
+            "restart",
+            "return_title",
+            "mute",
+            "unmute"
+          ]
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "icon_size": 48,
+          "matched_weight": true,
+          "mute_unmute_shape_distinct": true
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": "assets/ui/pause_audio_icons.png",
+      "notes": "Six transparent command icons with explicit measured integer atlas regions; no equal-width approximation."
+    },
+    {
+      "asset_id": "method_card_frame",
+      "tag": "v0.1.0",
+      "family": "card_frame_source",
+      "production_shape": "single_image",
+      "runtime_role": "shared_method_card_frame",
+      "source_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+      "final_path": "assets/ui/method_card_frame.png",
+      "target_size": "520x720",
+      "target_aspect": "13:18",
+      "derived_from": null,
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_card_frame.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "qc": {
+        "provider": {
+          "provider": "external:gpt-image-2-style-library",
+          "model": "gpt-image-2",
+          "metadata_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png.json",
+          "generation_mode": "image_generated",
+          "requested_size": "1024x1536",
+          "returned_size": "1024x1536",
+          "crop_box": [
+            0,
+            59,
+            1024,
+            1477
+          ],
+          "final_size": "520x720",
+          "stretching": false,
+          "reference_images": [
+            "references/scene_JudgmentView.png",
+            "references/scene_TravelNoteView.png"
+          ],
+          "attempt_count": 2,
+          "accepted_attempt": 2,
+          "rejected_attempts": [
+            {
+              "attempt": 1,
+              "reason": "Closed diamond emblem enclosure resembled a rarity gem and the enclosed lower compartment resembled a nested card."
+            }
+          ]
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "E44F13D8D257D58A3A470EF09FA8C08122AED3426D8B1821518ECF474F48A94D",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 1873,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "source": ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+          "fit": "none",
+          "width": 520,
+          "height": 720,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            36,
+            6,
+            484,
+            714
+          ],
+          "crop": null,
+          "resize": null,
+          "stretching": false,
+          "sha256": "1B8903B21BEA07C38D3B0DB6026691D241CDEABC792B697B3F8BDB7B5B688137",
+          "composite_path": ".godotmaker/asset-generation/curation/method_emblems/qa_frame_alpha_composite.png"
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "display_size": [
+            260,
+            360
+          ],
+          "corner_radius_px_at_runtime": "0-6",
+          "single_open_emblem_region": true,
+          "title_action_status_regions_clear": true,
+          "nested_card": false,
+          "forbidden_card_game_symbols": false,
+          "preview_path": ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+        }
+      },
+      "preview_path": "assets/ui/method_card_frame.png",
+      "notes": "Shared open-paper method frame finalized directly at 520x720 RGBA with no resize or crop; readable at 260x360 and free of baked text, cost, rarity, attack, or reward language."
+    },
+    {
+      "asset_id": "wenxi_emblem",
+      "tag": "v0.1.0",
+      "family": "card_component_sheet",
+      "production_shape": "curation_required",
+      "runtime_role": "wenxi_missing_condition_gap_emblem",
+      "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "final_path": "assets/cards/wenxi_emblem.png",
+      "target_size": "256x256",
+      "target_aspect": "1:1",
+      "derived_from": "method_emblems_sheet",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_grid",
+        "report_path": ".godotmaker/asset-generation/curation/method_emblems/curation.json",
+        "selected_count": 2,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "method_emblems_sheet.wenxi",
+          "method_emblems_sheet.yanhen"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "method_emblems_sheet.wenxi",
+          "name": "wenxi",
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "crop_bbox": [
+            78,
+            88,
+            418,
+            439
+          ],
+          "component_count": 5,
+          "selected_component_bbox": null,
+          "selected_component_area": null
+        },
+        "provider": {
+          "provider": "external:gpt-image-2-style-library",
+          "model": "gpt-image-2",
+          "metadata_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+          "generation_mode": "image_generated",
+          "requested_size": "1536x1024",
+          "returned_size": "1536x1024",
+          "crop_box": [
+            0,
+            128,
+            1536,
+            896
+          ],
+          "final_size": "1024x512",
+          "stretching": false,
+          "attempt_count": 1,
+          "semantic_cell": "left"
+        },
+        "processed_source": {
+          "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "380F17777CDA2BA17EDB88425F58CCEBDE88D3159678C30EF4A005E223D05E90",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 1558,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "fit": "contain",
+          "target_size": [
+            256,
+            256
+          ],
+          "padding": "transparent_centered",
+          "stretching": false,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            16,
+            13,
+            239,
+            243
+          ],
+          "sha256": "366600B5069B06EB658D32E955682751DFF80705CD8F6AFA6163B1DA03DAC5DE",
+          "visual_qa": "pass",
+          "composite_path": ".godotmaker/asset-generation/curation/method_emblems/qa_emblems_alpha_composite.png"
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "display_size": [
+            88,
+            88
+          ],
+          "incomplete_map_contour_clear": true,
+          "single_gap_locator_clear": true,
+          "lantern_gold_accent_clear": true,
+          "combat_skill_reading": false,
+          "preview_path": ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+        }
+      },
+      "preview_path": "assets/cards/wenxi_emblem.png",
+      "notes": "Left-cell Wenxi emblem selected from the deliberate 2x1 sheet: incomplete map contour with one lantern-gold gap locator, contain-fit to 256x256 RGBA and legible at 88x88."
+    },
+    {
+      "asset_id": "yanhen_emblem",
+      "tag": "v0.1.0",
+      "family": "card_component_sheet",
+      "production_shape": "curation_required",
+      "runtime_role": "yanhen_trace_cross_check_emblem",
+      "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "final_path": "assets/cards/yanhen_emblem.png",
+      "target_size": "256x256",
+      "target_aspect": "1:1",
+      "derived_from": "method_emblems_sheet",
+      "canonical_reference": "references/scene_JudgmentView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "transparent_grid",
+        "report_path": ".godotmaker/asset-generation/curation/method_emblems/curation.json",
+        "selected_count": 2,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "method_emblems_sheet.wenxi",
+          "method_emblems_sheet.yanhen"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "method_emblems_sheet.yanhen",
+          "name": "yanhen",
+          "bbox": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "crop_bbox": [
+            67,
+            94,
+            418,
+            446
+          ],
+          "component_count": 1,
+          "selected_component_bbox": null,
+          "selected_component_area": null
+        },
+        "provider": {
+          "provider": "external:gpt-image-2-style-library",
+          "model": "gpt-image-2",
+          "metadata_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+          "generation_mode": "image_generated",
+          "requested_size": "1536x1024",
+          "returned_size": "1536x1024",
+          "crop_box": [
+            0,
+            128,
+            1536,
+            896
+          ],
+          "final_size": "1024x512",
+          "stretching": false,
+          "attempt_count": 1,
+          "semantic_cell": "right"
+        },
+        "processed_source": {
+          "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+          "report_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "380F17777CDA2BA17EDB88425F58CCEBDE88D3159678C30EF4A005E223D05E90",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 1558,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "fit": "contain",
+          "target_size": [
+            256,
+            256
+          ],
+          "padding": "transparent_centered",
+          "stretching": false,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            13,
+            13,
+            242,
+            243
+          ],
+          "sha256": "0D924DF999F6CD8B3706B0EEB5BCE4D4676D58BB05BBA7EBD030A9B210958E90",
+          "visual_qa": "pass",
+          "composite_path": ".godotmaker/asset-generation/curation/method_emblems/qa_emblems_alpha_composite.png"
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "display_size": [
+            88,
+            88
+          ],
+          "layered_strata_clear": true,
+          "single_recent_trace_clear": true,
+          "mineral_cyan_accent_clear": true,
+          "combat_skill_reading": false,
+          "preview_path": ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+        }
+      },
+      "preview_path": "assets/cards/yanhen_emblem.png",
+      "notes": "Right-cell Yanhen emblem selected from the deliberate 2x1 sheet: layered rubbing strata with one mineral-cyan recent trace, contain-fit to 256x256 RGBA and legible at 88x88."
+    },
+    {
+      "asset_id": "ui_panel_kit",
+      "tag": "v0.1.0",
+      "family": "ui_component_sheet",
+      "production_shape": "grid_sheet",
+      "runtime_role": "reusable_interface_surfaces_and_states",
+      "source_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+      "final_path": "assets/ui/ui_panel_kit.png",
+      "target_size": "1024x1024",
+      "target_aspect": "1:1",
+      "derived_from": null,
+      "canonical_reference": "references/scene_PauseOverlay.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/ui_panel_kit.txt",
+      "runtime_artifact": "region_atlas",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "provider": {
+          "provider": "external:gpt-image-2-style-library",
+          "model": "gpt-image-2",
+          "metadata_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png.json",
+          "generation_mode": "image_generated",
+          "requested_size": "1024x1024",
+          "returned_size": "1024x1024",
+          "crop_box": [
+            0,
+            0,
+            1024,
+            1024
+          ],
+          "final_size": "1024x1024",
+          "stretching": false,
+          "reference_images": [
+            "references/scene_PauseOverlay.png",
+            "references/scene_JudgmentView.png",
+            "references/scene_TravelNoteView.png"
+          ],
+          "attempt_count": 1,
+          "accepted_attempt": 1,
+          "rejected_attempts": []
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "44D90889ED6FFA26187569D4EF0D6C1494249082D11B69EED24A2E715ECA4C40",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 7928,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "atlas_metadata": {
+          "metadata_path": "assets/ui/ui_panel_kit.json",
+          "region_count": 6
+        },
+        "packed_region_validation": {
+          "layout": "3x2",
+          "rect_policy": "measured_alpha_bounds_plus_4px_transparent_guard",
+          "all_regions_nonempty": true,
+          "names_in_order": [
+            "button_surface",
+            "panel_surface",
+            "focus_frame",
+            "selected_frame",
+            "disabled_surface",
+            "divider"
+          ],
+          "equal_thirds_used": false
+        },
+        "finalization": {
+          "source": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+          "fit": "none",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            24,
+            183,
+            1001,
+            839
+          ],
+          "crop": null,
+          "resize": null,
+          "stretching": false,
+          "sha256": "56F58B812FC3EA263C1C569070DC11B387AC3D4B126CF74D6FD4A3E62AED727B"
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "button_nine_slice": true,
+          "panel_nine_slice": true,
+          "focus_selected_disabled_shape_distinct": true,
+          "no_pseudo_text": true
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": "assets/ui/ui_panel_kit.png",
+      "notes": "Six transparent paper/mineral UI components in deliberate row-major order with explicit measured integer regions and per-side NinePatch margins; no equal-third approximation."
+    },
+    {
+      "asset_id": "travel_note_frame",
+      "tag": "v0.1.0",
+      "family": "panel_source",
+      "production_shape": "single_image",
+      "runtime_role": "single_page_travel_note_surface",
+      "source_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+      "final_path": "assets/ui/travel_note_frame.png",
+      "target_size": "1120x630",
+      "target_aspect": "16:9",
+      "derived_from": null,
+      "canonical_reference": "references/scene_TravelNoteView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_frame.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "qc": {
+        "provider": {
+          "provider": "external:gpt-image-2-style-library",
+          "model": "gpt-image-2",
+          "metadata_path": ".godotmaker/asset-generation/sources/travel_note_frame_source.png.json",
+          "generation_mode": "image_generated",
+          "requested_size": "1536x1024",
+          "returned_size": "1536x1024",
+          "crop_box": [
+            0,
+            80,
+            1536,
+            944
+          ],
+          "final_size": "1120x630",
+          "stretching": false,
+          "reference_images": [
+            "references/scene_TravelNoteView.png",
+            "references/scene_PauseOverlay.png",
+            "references/scene_JudgmentView.png"
+          ],
+          "attempt_count": 2,
+          "accepted_attempt": 2,
+          "rejected_attempts": [
+            {
+              "attempt": 1,
+              "reason": "The generated paper touched the top and bottom crop edges, preventing complete four-edge extraction."
+            }
+          ]
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "CF8FBF24D7902D557E434921E254F84EF9406832B84C6E7D932FC85A49ACAAB1",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 1204,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "source": ".godotmaker/asset-generation/processed/travel_note_frame_keyed.png",
+          "fit": "proportional_inset_with_transparent_padding",
+          "width": 1120,
+          "height": 630,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            73,
+            11,
+            1049,
+            619
+          ],
+          "crop": null,
+          "resize_sequence": [
+            "1080x630",
+            "1120x630"
+          ],
+          "stretching": false,
+          "sha256": "A5700C0DA86640126DE3C308EF53073655F3F9F6D0CE42ACCA8AC6C9C0F0E0B1"
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "display_size": [
+            1120,
+            630
+          ],
+          "all_four_edges_visible": true,
+          "two_column_safe_body": true,
+          "quiet_header_footer": true,
+          "nested_panels": false,
+          "pseudo_text": false
+        }
+      },
+      "curation": {
+        "status": "not_required",
+        "strategy": "none",
+        "report_path": null
+      },
+      "preview_path": "assets/ui/travel_note_frame.png",
+      "notes": "One paper-white 1120x630 RGBA note surface with a low-frequency two-column-safe body. The accepted provider art was proportionally inset and padded, never stretched, to expose all four outer ink edges."
+    },
+    {
+      "asset_id": "travel_note_route_motif",
+      "tag": "v0.1.0",
+      "family": "icon_pack",
+      "production_shape": "curation_required",
+      "runtime_role": "route_summary",
+      "source_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+      "final_path": "assets/ui/travel_note_route_motif.png",
+      "target_size": "600x280",
+      "target_aspect": "15:7",
+      "derived_from": "travel_note_route_motif_source",
+      "canonical_reference": "references/scene_TravelNoteView.png",
+      "prompt_path": ".godotmaker/asset-generation/prompts/travel_note_route_motif.txt",
+      "runtime_artifact": "single",
+      "processing_status": "ready",
+      "extraction_status": "processed",
+      "curation": {
+        "status": "selected",
+        "strategy": "manual_selection",
+        "report_path": ".godotmaker/asset-generation/curation/travel_note_route_motif/report.json",
+        "selected_count": 1,
+        "rejected_count": 0,
+        "selected_candidate_ids": [
+          "travel_note_route_motif.full_canvas"
+        ]
+      },
+      "qc": {
+        "curation_candidate": {
+          "candidate_id": "travel_note_route_motif.full_canvas",
+          "name": "route_motif",
+          "bbox": [
+            45,
+            83,
+            508,
+            123
+          ],
+          "crop_bbox": [
+            0,
+            0,
+            600,
+            280
+          ],
+          "component_count": null,
+          "selected_component_bbox": [
+            45,
+            83,
+            508,
+            123
+          ],
+          "selected_component_area": 9026
+        },
+        "provider": {
+          "provider": "external:gpt-image-2-style-library",
+          "model": "gpt-image-2",
+          "metadata_path": ".godotmaker/asset-generation/sources/travel_note_route_motif_source.png.json",
+          "generation_mode": "image_generated",
+          "requested_size": "1536x1024",
+          "returned_size": "1536x1024",
+          "crop_box": [
+            0,
+            153,
+            1536,
+            870
+          ],
+          "final_size": "600x280",
+          "stretching": false,
+          "reference_images": [
+            "references/scene_TravelNoteView.png",
+            "references/scene_JudgmentView.png"
+          ],
+          "attempt_count": 1,
+          "accepted_attempt": 1,
+          "rejected_attempts": []
+        },
+        "processed_source": {
+          "report_path": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.json",
+          "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+          "source_sha256": "8E086BE26912E3BFF66C0DEDF1B4DC2F0504B74878C72D79974B71C128111FDA",
+          "soft_threshold": 0.45,
+          "hard_threshold": 0.7,
+          "spill_threshold": 0.18,
+          "edge_color_propagated_pixels": 1288,
+          "unresolved_partial_pixels": 0,
+          "residual_magenta_pixels": 0
+        },
+        "finalization": {
+          "source": ".godotmaker/asset-generation/processed/travel_note_route_motif_keyed.png",
+          "fit": "none",
+          "width": 600,
+          "height": 280,
+          "mode": "RGBA",
+          "alpha_bounds": [
+            45,
+            83,
+            553,
+            206
+          ],
+          "crop": null,
+          "resize": null,
+          "stretching": false,
+          "sha256": "1154DB4F648FABCFF5A34CFC07EA5B672D581031BA0C0E60F7F526A39A53B7F4"
+        },
+        "runtime_legibility": {
+          "status": "pass",
+          "display_sizes": [
+            [
+              600,
+              280
+            ],
+            [
+              300,
+              140
+            ]
+          ],
+          "chosen_branch_solid_vermilion": true,
+          "unchosen_branch_outline_distinct": true,
+          "single_merge_and_shared_gate": true,
+          "background_card": false,
+          "pseudo_text": false,
+          "reward_symbolism": false
+        }
+      },
+      "preview_path": "assets/ui/travel_note_route_motif.png",
+      "notes": "Compact branched route motif selected on its complete transparent 600x280 canvas without resize or stretching."
+    }
+  ]
+}

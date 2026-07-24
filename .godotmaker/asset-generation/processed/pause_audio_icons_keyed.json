@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "source": ".godotmaker\\asset-generation\\sources\\pause_audio_icons_source.png",
+  "path": ".godotmaker\\asset-generation\\processed\\pause_audio_icons_keyed.png",
+  "width": 512,
+  "height": 256,
+  "estimated_key_rgb": [
+    248,
+    6,
+    248
+  ],
+  "border_key_samples": 12032,
+  "soft_threshold": 0.45,
+  "hard_threshold": 0.7,
+  "spill_threshold": 0.18,
+  "transparent_pixels": 102256,
+  "partial_alpha_pixels": 343,
+  "opaque_pixels": 28473,
+  "right_fade_pixels": 0,
+  "edge_color_propagated_pixels": 1128,
+  "source_spill_pixels": 1128,
+  "unresolved_partial_pixels": 0,
+  "discarded_unresolved_pixels": 0,
+  "discarded_residual_pixels": 3,
+  "unresolved_discard_limit": 65,
+  "fade_start_x": null,
+  "max_visible_x": null,
+  "residual_magenta_pixels": 0,
+  "bytes": 58276
+}

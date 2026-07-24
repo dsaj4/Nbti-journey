@@ -1,0 +1,59 @@
+{
+  "unit_id": "screen_refs_route",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/screen-reference.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": [],
+  "dependencies": ["foundation_judgment_reference"],
+  "reference_images": ["references/scene_JudgmentView.png"],
+  "items": [
+    {
+      "asset_id": "scene_JourneyMapView",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_JourneyMapView.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_JourneyMapView_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_JourneyMapView_source.png.json",
+      "final_path": "references/scene_JourneyMapView.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_JourneyMapView.json"
+    },
+    {
+      "asset_id": "scene_GuideEncounterView",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_GuideEncounterView.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_GuideEncounterView_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_GuideEncounterView_source.png.json",
+      "final_path": "references/scene_GuideEncounterView.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_GuideEncounterView.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/scene_JourneyMapView_source.png",
+    ".godotmaker/asset-generation/sources/scene_GuideEncounterView_source.png"
+  ],
+  "final_paths": [
+    "references/scene_JourneyMapView.png",
+    "references/scene_GuideEncounterView.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/scene_JourneyMapView.txt",
+    ".godotmaker/asset-generation/prompts/scene_GuideEncounterView.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/screen_refs_route.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/scene_JourneyMapView.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scene_GuideEncounterView.json"
+  ],
+  "runtime_artifacts": ["reference", "reference"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/scene_JourneyMapView_source.png.json",
+    ".godotmaker/asset-generation/sources/scene_GuideEncounterView_source.png.json"
+  ]
+}

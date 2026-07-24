@@ -1,0 +1,55 @@
+{
+  "asset_id": "liqing_method",
+  "tag": "v0.1.0",
+  "family": "character_portrait",
+  "production_shape": "single_image",
+  "runtime_role": "narrative_display_method_intervention",
+  "source_path": ".godotmaker/asset-generation/sources/liqing_method_source.png",
+  "final_path": "assets/characters/liqing_method.png",
+  "target_size": "720x900",
+  "target_aspect": "4:5",
+  "derived_from": "liqing_canonical",
+  "canonical_reference": "references/characters/liqing_canonical.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/liqing_method.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "source_generation": {
+      "status": "pass",
+      "metadata_path": ".godotmaker/asset-generation/sources/liqing_method_source.png.json",
+      "mode": "image_generated",
+      "model": "gpt-image-2",
+      "requested_size": "1024x1536",
+      "returned_size": "1024x1536",
+      "crop_box": [0, 128, 1024, 1408],
+      "final_size": "720x900",
+      "stretching": false,
+      "attempts": 1
+    },
+    "chroma_key": {
+      "status": "pass",
+      "processed_path": ".godotmaker/asset-generation/processed/liqing_method_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/liqing_method_keyed.json",
+      "ok": true,
+      "residual_magenta_pixels": 0,
+      "unresolved_partial_pixels": 0
+    },
+    "visual": {
+      "status": "pass",
+      "composition": "full_figure_rubbing_and_stone_inside_center_crop",
+      "identity": "consistent_with_liqing_canonical",
+      "pose": "restrained_comparison_of_fresh_rubbing_with_matching_rock_strata",
+      "alpha_edges": "clean",
+      "runtime_size": "readable_at_324px_height",
+      "forbidden_content": "none"
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Fresh rubbing contains only three broad nonlinguistic strata bands matching the adjacent rock surface."
+}

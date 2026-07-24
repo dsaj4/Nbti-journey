@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-07-24T13:12:16+08:00",
+  "mode": "image_generated",
+  "name": "travel_note_frame",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "Template: illustration-art-style (reference cases 346 and 6). Create exactly one complete reusable travel-note paper surface for a single-page results view, not a screen mockup.\n\nREFERENCE IMAGE ROLES\n- Reference 1, scene_TravelNoteView: primary composition and material anchor. Preserve the single broad paper surface, all-four-edge readability, quiet two-column body, understated center divider, generous content-safe negative space, and low-contrast paper texture.\n- Reference 2, scene_PauseOverlay: secondary anchor for restrained rectangular ink borders, 0-6px corners, matte paper, and the absence of cast shadow.\n- Reference 3, scene_JudgmentView: secondary palette anchor for deep-teal/charcoal ink, paper white, tiny vermilion commitment accents, and mineral-cyan edge variation.\n- Preserve only these material, border, spacing, and palette invariants. Remove every screenshot-specific landscape, button, icon, text placeholder, and panel subdivision. The result must be one standalone component.\n\nCANVAS AND CROP SAFETY\n- Provider canvas is 1536x1024 and will be center-cropped to the central 1536x864 area from y=80 through y=944, then proportionally resized to exactly 1120x630 without stretching.\n- Entire background outside the paper is one perfectly flat solid #FF00FF, including all canvas edges.\n- Center exactly one complete horizontal 16:9 paper surface strictly inside this native-source bounding box: left x=96, top y=134, right x=1440, bottom y=890. This 1344x756 box is the paper's maximum outer extent, not a crop guide and not a drawn border.\n- Keep the entire area outside that paper bounding box flat #FF00FF. The final cropped image must visibly retain magenta clearance on all four sides: approximately 70 final pixels at left/right and 39 final pixels at top/bottom. Every outer ink edge and every corner must be fully visible and surrounded by magenta.\n- No part of the paper may cross, touch, or be clipped by the stated bounding box or crop-safe boundary. Reject any composition where the sheet fills the canvas height. No duplicate sheet, page behind it, torn-off piece, clip, ribbon, binding, or surrounding frame.\n\nSURFACE CONTRACT\n- One broad low-contrast paper-white #F3F0E5 sheet with subtle cool mineral fibers and faint irregular wash, never beige-only and never dirty.\n- A clean naturally wavering deep-teal #244C51 and charcoal #272D2B outer ink contour, visually about 2-4 final pixels, square to subtly hand-softened corners within 0-6px character.\n- The interior is deliberately low frequency and nearly blank so long Simplified Chinese copy can be rendered by the game.\n- Preserve two safe body columns with balanced empty space. Add at most one very thin, quiet, slightly imperfect vertical ink divider confined to the central body zone; it must stop well before the header and footer.\n- Keep a quiet header zone across the top and a quiet footer zone across the bottom through spacing and barely perceptible paper tone only. Do not draw nested boxes, tabs, rules, labels, button wells, or text placeholders.\n- Add only one tiny restrained vermilion #B4493E corner notch or short seal stroke near the lower-right outer border, clearly decorative and not a badge. No circular medal, reward emblem, or large seal.\n- Matte hand-painted pigment with crisp usable edges at final 1120x630 size. No cast shadow or halo.\n\nCONTENT-SAFE GEOMETRY\n- Keep the outer border detail concentrated near the perimeter.\n- Leave the top header band, the full two-column body, the lower-left route-motif area, the center footer safety-copy line, and the lower-right command area visually quiet and free of decorative marks.\n- The component itself is the only framed surface. It must remain legible when displayed once at 1120x630 and when proportionally reduced for a 720x430 narrative use.\n\nSTRICT NEGATIVE CONSTRAINTS\n- No readable text, pseudo-text, handwriting, letters, numbers, labels, glyph-like scribbles, logos, signature, or watermark.\n- No composite screen, landscape, mountain, card, nested panel, inset box, tab, page stack, pagination, form field, button, icon, route drawing, map, progress mark, reward symbolism, character, or prop.\n- No transparent/checkerboard background request; render the specified solid #FF00FF extraction background.\n- No torn parchment stereotype, curled corners, scroll, thick leather border, ornate filigree, beige-only or sepia palette, brown/orange dominance, glossy 3D, photorealism, pixel art, heavy grain, blur, glow, drop shadow, cast shadow, vignette, gradient orb, or bokeh.\n- Exactly one complete paper surface and nothing else.",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\travel_note_frame.txt",
+  "refs": [
+    "E:\\Project\\nbti-journey\\references\\scene_TravelNoteView.png",
+    "E:\\Project\\nbti-journey\\references\\scene_PauseOverlay.png",
+    "E:\\Project\\nbti-journey\\references\\scene_JudgmentView.png"
+  ],
+  "requested_size": "1536x1024",
+  "returned_size": "1536x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    80,
+    1536,
+    944
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "1120x630",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\travel_note_frame_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 765,
+    "output_bytes": 694850
+  }
+}

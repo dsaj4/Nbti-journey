@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-07-24T13:03:47+08:00",
+  "mode": "image_generated",
+  "name": "map_ui_atlas",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "Template: illustration-art-style. Reference cases: 346 and 6.\n\nCreate one production-ready atlas of eight original hand-painted navigation symbols for the fictional NBTI Journey interface. This is an isolated reusable icon sheet, not a screen mockup. The supplied project screenshots are visual anchors only: preserve their clean wavering deep-teal and charcoal ink weight, quiet off-white paper and cool mineral fills, restrained flat-color painting, subtle handmade edge variation, sparse lantern-gold detail, and calm non-combat tone. Do not copy their layouts, landmarks, panels, or existing symbols.\n\nCanvas and crop discipline:\n- Native canvas is exactly 1536x1024.\n- Background across every pixel is one flat, solid #FF00FF chroma color with no texture, variation, vignette, border, shadow, or ground plane.\n- The adapter will retain only the central crop rectangle x=0..1536, y=128..896 and resize it to 1024x512. Keep every symbol and all painted edge pixels comfortably inside that central crop.\n- Inside the central crop, use a deliberate four-column by two-row layout. Logical source cells are 384x384. Center exactly one symbol in each cell with generous clear magenta separation. Keep each symbol comfortably inside its own cell and never let neighboring marks touch.\n- Symbols should occupy roughly 190-235 source pixels in their longest dimension, with stable compact silhouettes that remain clear when displayed at 64-72px.\n\nExact cell order, left to right:\nTop row:\n1. guide_azen: a distinct round map-guide marker built around a folded route map and small repair needle/notch motif, with one sparse lantern-gold accent.\n2. guide_liqing: a distinct angular map-guide marker built around a mineral rubbing tile and short rubbing-brush motif, with one muted mineral-cyan accent.\n3. scar_gate_locked: a split-stone narrow-pass silhouette visibly closed by a heavy transverse stone bar and tight sealed opening.\n4. scar_gate_open: the related split-stone pass silhouette with the bar removed, a clearly open central passage, and outward-facing stone edges.\nBottom row:\n5. current_marker: a compact solid charcoal ink-drop/brush-point marker with a small off-center paper cutout, not a location-pin outline and not a character.\n6. route_unselected: a quiet broken charcoal route curve with a hollow terminal notch; its interrupted contour must identify the state without color.\n7. route_selected: a continuous vermilion route curve with a strong directional bend and a doubled starting notch; visibly continuous rather than dashed.\n8. route_completed: a continuous deep-teal route curve terminating in a double impressed endpoint ring; no checkmark, star, trophy, medal, or celebration.\n\nVisual system:\n- Use deep teal #244C51 and charcoal #272D2B for primary contours, paper white #F3F0E5 and cool mineral cyan/green for restrained fills, vermilion #B4493E only where specified, and lantern gold #D6A648 very sparingly.\n- Every state must differ by silhouette, contour, interruption, or endpoint construction, not color alone.\n- Matched line weight across all eight symbols. Clear interior negative spaces and moderately bold contours suitable for downscaling.\n- Original fictional visual language, restrained and utilitarian, with no combat, scoring, rarity, reward, achievement, or victory cues.\n\nStrict exclusions: no words, letters, glyphs, pseudo-text, numbers, labels, captions, legends, arrows between cells, divider lines, cell borders, card frames, portrait frames, panels, buttons, pills, badges, composite UI screen, map background, checkerboard, transparency preview, watermark, logo, glow, cast shadow, or decorative surrounding marks. Exactly eight isolated symbols in the stated order on solid #FF00FF.",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\map_ui_atlas.txt",
+  "refs": [
+    "E:\\Project\\nbti-journey\\references\\scene_TravelNoteView.png",
+    "E:\\Project\\nbti-journey\\references\\scene_JudgmentView.png"
+  ],
+  "requested_size": "1536x1024",
+  "returned_size": "1536x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    128,
+    1536,
+    896
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "1024x512",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\map_ui_atlas_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 765,
+    "output_bytes": 570297
+  }
+}

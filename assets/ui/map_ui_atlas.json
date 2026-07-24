@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "asset_id": "map_ui_atlas",
+  "tag": "v0.1.0",
+  "runtime_artifact": "region_atlas",
+  "atlas_path": "assets/ui/map_ui_atlas.png",
+  "regions": [
+    {
+      "name": "guide_azen",
+      "rect": [0, 0, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "guide_liqing",
+      "rect": [256, 0, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "scar_gate_locked",
+      "rect": [512, 0, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "scar_gate_open",
+      "rect": [768, 0, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "current_marker",
+      "rect": [0, 256, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "route_unselected",
+      "rect": [256, 256, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "route_selected",
+      "rect": [512, 256, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    },
+    {
+      "name": "route_completed",
+      "rect": [768, 256, 256, 256],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    }
+  ]
+}

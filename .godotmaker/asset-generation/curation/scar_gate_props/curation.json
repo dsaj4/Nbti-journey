@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "ok": true,
+  "asset_id": "scar_gate_props_sheet",
+  "tag": "v0.1.0",
+  "source": ".godotmaker\\asset-generation\\processed\\scar_gate_props_sheet_keyed.png",
+  "source_path": ".godotmaker\\asset-generation\\processed\\scar_gate_props_sheet_keyed.png",
+  "strategy": "transparent_autoslice",
+  "status": "selected",
+  "background": "transparent",
+  "cleanup": {
+    "background": "transparent",
+    "magenta_threshold": null,
+    "magenta_edge_threshold": null,
+    "removed_pixels": 0,
+    "edge_removed_pixels": 0
+  },
+  "snap_mode": "autoslice",
+  "component_mode": "all",
+  "component_padding": 24,
+  "min_component_area": 8,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "edge_touch_margin": 8,
+  "grid": {
+    "cols": 2,
+    "rows": 2
+  },
+  "cell_size": [
+    512,
+    512
+  ],
+  "candidates": [
+    {
+      "candidate_id": "scar_gate_props_sheet.scar_gate_stele",
+      "name": "scar_gate_stele",
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_stele.png",
+      "state": "selected",
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "crop_bbox": [
+        131,
+        65,
+        370,
+        466
+      ],
+      "component_count": 1,
+      "selected_component_bbox": [
+        131,
+        65,
+        370,
+        466
+      ],
+      "selected_component_area": 95839,
+      "role": "wenxi_warning_stele_evidence",
+      "final_path": "assets\\props\\scar_gate_stele.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_stele.png",
+        "path": "assets\\props\\scar_gate_stele.png",
+        "bytes": 250011,
+        "width": 512,
+        "height": 512,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 512,
+        "original_height": 512,
+        "label": "scar_gate_stele",
+        "asset_id": "scar_gate_stele"
+      }
+    },
+    {
+      "candidate_id": "scar_gate_props_sheet.scar_gate_ledger",
+      "name": "scar_gate_ledger",
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_ledger.png",
+      "state": "selected",
+      "bbox": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "crop_bbox": [
+        518,
+        152,
+        998,
+        443
+      ],
+      "component_count": 1,
+      "selected_component_bbox": [
+        518,
+        152,
+        998,
+        443
+      ],
+      "selected_component_area": 139680,
+      "role": "yanhen_route_ledger_evidence",
+      "final_path": "assets\\props\\scar_gate_ledger.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_ledger.png",
+        "path": "assets\\props\\scar_gate_ledger.png",
+        "bytes": 237977,
+        "width": 512,
+        "height": 512,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 512,
+        "original_height": 512,
+        "label": "scar_gate_ledger",
+        "asset_id": "scar_gate_ledger"
+      }
+    },
+    {
+      "candidate_id": "scar_gate_props_sheet.scar_gate_footprints",
+      "name": "scar_gate_footprints",
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_footprints.png",
+      "state": "selected",
+      "bbox": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "crop_bbox": [
+        104,
+        597,
+        400,
+        954
+      ],
+      "component_count": 2,
+      "selected_component_bbox": [
+        104,
+        597,
+        400,
+        954
+      ],
+      "selected_component_area": 73308,
+      "role": "yanhen_recent_footprints_evidence",
+      "final_path": "assets\\props\\scar_gate_footprints.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_footprints.png",
+        "path": "assets\\props\\scar_gate_footprints.png",
+        "bytes": 175993,
+        "width": 512,
+        "height": 512,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 512,
+        "original_height": 512,
+        "label": "scar_gate_footprints",
+        "asset_id": "scar_gate_footprints"
+      }
+    },
+    {
+      "candidate_id": "scar_gate_props_sheet.scar_gate_recarving",
+      "name": "scar_gate_recarving",
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_recarving.png",
+      "state": "selected",
+      "bbox": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "crop_bbox": [
+        552,
+        622,
+        963,
+        945
+      ],
+      "component_count": 1,
+      "selected_component_bbox": [
+        552,
+        622,
+        963,
+        945
+      ],
+      "selected_component_area": 132753,
+      "role": "wenxi_recarving_evidence",
+      "final_path": "assets\\props\\scar_gate_recarving.png",
+      "finalize": {
+        "ok": true,
+        "source": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_recarving.png",
+        "path": "assets\\props\\scar_gate_recarving.png",
+        "bytes": 315026,
+        "width": 512,
+        "height": 512,
+        "format": "PNG",
+        "mode": "RGBA",
+        "original_width": 512,
+        "original_height": 512,
+        "label": "scar_gate_recarving",
+        "asset_id": "scar_gate_recarving"
+      }
+    }
+  ],
+  "accepted": [
+    {
+      "name": "scar_gate_stele",
+      "candidate_id": "scar_gate_props_sheet.scar_gate_stele",
+      "state": "candidate",
+      "index": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": 95839,
+      "selected_component_bbox": [
+        131,
+        65,
+        370,
+        466
+      ],
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_stele.png",
+      "crop_bbox": [
+        131,
+        65,
+        370,
+        466
+      ],
+      "padded_crop_bbox": [
+        107,
+        41,
+        394,
+        490
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 8,
+      "width": 287,
+      "height": 449
+    },
+    {
+      "name": "scar_gate_ledger",
+      "candidate_id": "scar_gate_props_sheet.scar_gate_ledger",
+      "state": "candidate",
+      "index": 1,
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": 139680,
+      "selected_component_bbox": [
+        518,
+        152,
+        998,
+        443
+      ],
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_ledger.png",
+      "crop_bbox": [
+        518,
+        152,
+        998,
+        443
+      ],
+      "padded_crop_bbox": [
+        494,
+        128,
+        1022,
+        467
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 8,
+      "width": 528,
+      "height": 339
+    },
+    {
+      "name": "scar_gate_footprints",
+      "candidate_id": "scar_gate_props_sheet.scar_gate_footprints",
+      "state": "candidate",
+      "index": 2,
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": 73308,
+      "selected_component_bbox": [
+        104,
+        597,
+        400,
+        954
+      ],
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_footprints.png",
+      "crop_bbox": [
+        104,
+        597,
+        400,
+        954
+      ],
+      "padded_crop_bbox": [
+        80,
+        573,
+        424,
+        978
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 8,
+      "width": 344,
+      "height": 405
+    },
+    {
+      "name": "scar_gate_recarving",
+      "candidate_id": "scar_gate_props_sheet.scar_gate_recarving",
+      "state": "candidate",
+      "index": 3,
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": 132753,
+      "selected_component_bbox": [
+        552,
+        622,
+        963,
+        945
+      ],
+      "path": ".godotmaker\\asset-generation\\curation\\scar_gate_props\\scar_gate_recarving.png",
+      "crop_bbox": [
+        552,
+        622,
+        963,
+        945
+      ],
+      "padded_crop_bbox": [
+        528,
+        598,
+        987,
+        969
+      ],
+      "edge_touch": false,
+      "trim_border": 0,
+      "edge_clean_depth": 0,
+      "edge_touch_margin": 8,
+      "width": 459,
+      "height": 371
+    }
+  ],
+  "rejected": [],
+  "accepted_count": 4,
+  "rejected_count": 0,
+  "edge_touch_candidates": [],
+  "selected_count": 4,
+  "selected_candidate_ids": [
+    "scar_gate_props_sheet.scar_gate_stele",
+    "scar_gate_props_sheet.scar_gate_ledger",
+    "scar_gate_props_sheet.scar_gate_footprints",
+    "scar_gate_props_sheet.scar_gate_recarving"
+  ],
+  "provider_source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+  "processing": {
+    "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+    "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+    "report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+    "source_sha256": "3C6326683030064D916659A781DD61E2A54F16394762115C28F07E6EB445F091",
+    "ok": true,
+    "soft_threshold": 0.45,
+    "hard_threshold": 0.7,
+    "spill_threshold": 0.18,
+    "edge_color_propagated_pixels": 4085,
+    "source_spill_pixels": 4085,
+    "unresolved_partial_pixels": 0,
+    "residual_magenta_pixels": 0
+  },
+  "finalization": {
+    "target_size": [512, 512],
+    "fit": "contain",
+    "padding": "transparent_centered",
+    "stretching": false,
+    "candidate_resize_tool": "tools/asset_image_finalize.py",
+    "selection_tool": "tools/asset_curation_select.py"
+  },
+  "visual_qa": {
+    "status": "pass",
+    "composite_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_processed_composite.png",
+    "edge_zoom_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_edge_zoom.png",
+    "high_alpha_purple_dominant_pixels": 0,
+    "high_alpha_magenta_distance_lt_180": 0,
+    "transparent_canvas_border": true,
+    "semantic_checks": "Blank stele; blank unruled ledger; exactly two footprints; fresh recarving distinct from older erosion; no text or pseudo-text."
+  },
+  "notes": "All four candidates selected from the latest default spill-propagation output after transparent autoslice extraction, proportional contain fit, and native light/dark composite QA."
+}

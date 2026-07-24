@@ -1,0 +1,55 @@
+{
+  "asset_id": "liqing_neutral",
+  "tag": "v0.1.0",
+  "family": "character_portrait",
+  "production_shape": "single_image",
+  "runtime_role": "narrative_display_neutral",
+  "source_path": ".godotmaker/asset-generation/sources/liqing_neutral_source.png",
+  "final_path": "assets/characters/liqing_neutral.png",
+  "target_size": "720x900",
+  "target_aspect": "4:5",
+  "derived_from": "liqing_canonical",
+  "canonical_reference": "references/characters/liqing_canonical.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/liqing_neutral.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "source_generation": {
+      "status": "pass",
+      "metadata_path": ".godotmaker/asset-generation/sources/liqing_neutral_source.png.json",
+      "mode": "image_generated",
+      "model": "gpt-image-2",
+      "requested_size": "1024x1536",
+      "returned_size": "1024x1536",
+      "crop_box": [0, 128, 1024, 1408],
+      "final_size": "720x900",
+      "stretching": false,
+      "attempts": 2
+    },
+    "chroma_key": {
+      "status": "pass",
+      "processed_path": ".godotmaker/asset-generation/processed/liqing_neutral_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/liqing_neutral_keyed.json",
+      "ok": true,
+      "residual_magenta_pixels": 0,
+      "unresolved_partial_pixels": 0
+    },
+    "visual": {
+      "status": "pass",
+      "composition": "full_figure_and_compact_stone_inside_center_crop",
+      "identity": "consistent_with_liqing_canonical",
+      "pose": "calm_arrival_observing_stone_texture_with_closed_ledger",
+      "alpha_edges": "clean",
+      "runtime_size": "readable_at_324px_height",
+      "forbidden_content": "none"
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Accepted on the second allowed attempt after the first attempt cropped the hair, footwear, and stone."
+}

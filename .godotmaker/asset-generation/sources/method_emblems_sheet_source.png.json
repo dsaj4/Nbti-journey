@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-07-24T13:07:21+08:00",
+  "mode": "image_generated",
+  "name": "method_emblems_sheet",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "为原创叙事冒险游戏《NBTI Journey》制作一张严格 2x1 等分安全单元的“方法徽记”组件源。参考图一 scene_JudgmentView 只作为深青手绘墨线、矿物青灰、纸感完成度和安静证据氛围的视觉锚点；参考图二 scene_TravelNoteView 只作为路线墨迹、克制朱砂/灯金点色与清楚负空间的视觉锚点。不得复制参考图的山景、面板、按钮、印章或构图。\n\n画布与安全布局：提供商原生横向画布 1536x1024，后续中心裁切 [0,128]-[1536,896] 并缩放为 1024x512。整个画布必须是完全均匀、无纹理、无明暗变化的纯色 #FF00FF，不能透明。把中心裁切区严格视为左右两个 768x768 的正方形安全单元：左单元 x=0..768、y=128..896；右单元 x=768..1536、y=128..896。每个单元只放一个独立徽记，视觉中心分别位于 (384,512) 与 (1152,512)，徽记最大外接范围约 500-540px，四周至少保留 100px 连续纯洋红间距。两个徽记之间保持宽阔纯洋红隔离带，不画中线、分隔框、单元格边框、底板或整张画布外框，任何笔画都不能跨越中线或触碰裁切边缘。\n\n左侧徽记，问隙：表达“定位一个缺失条件或隐藏前提”。主体是一段不完整的手绘地图轮廓/路径等高线，轮廓有一个明确而克制的断口；断口旁只放一个精准的缺口定位记号，可使用短刻痕、细小对位角或单点灯金 #D6A648，像修补师先标出尚未补上的位置。图形必须一眼看出“发现缺口”，但不能像问号、地图图钉、警告标志、拼图块、锁、奖章或任务标记。主墨线为深青 #244C51 与炭黑 #272D2B，辅以极少量纸白/雾蓝矿物填色，灯金只作为一个小焦点。\n\n右侧徽记，验痕：表达“检查并交叉核对可再次观察的痕迹”。主体是两至三层清楚叠合的岩层/拓印轮廓，层理之间出现一条新近留下、可被追踪的单一痕迹，例如短而明确的压痕、擦痕或足迹式轮廓；这条新痕使用矿物青 #4F8990 强调。图形必须一眼看出“层叠旧痕中核对一条近期痕迹”，但不能像指纹识别 UI、放大镜、侦探徽章、雷达、攻击爪痕、伤口或警报。主墨线同样使用深青 #244C51 与炭黑 #272D2B，可有极少量雾蓝 #A8C3C7 和纸白矿物干刷。\n\n一致性与画法：两个徽记必须视觉重量、占地、线条密度、细节复杂度和完成度相等；都采用原创非像素 2D 手绘图形、轻微起伏的深色墨线、克制平涂与干刷纸感，清楚、简洁、成熟，在缩小到 88x88 时仍能辨认核心语义。每个徽记是自由悬浮的单一图形组合，不加圆章、盾牌、宝石、卡框、底座、外圈、阴影或光晕。允许构成图形内部有必要的断开线和小型独立记号，但所有部分都留在各自安全单元内并保持紧凑关系。\n\n格式：横向 2x1 组件源，纯 #FF00FF 抠图背景，清晰硬边与自然抗锯齿，无投影。不要透明背景、棋盘格或 alpha 网格。\n\n严格禁止：任何可读文字、伪文字、汉字、字母、数字、标签、方法名称、说明、箭头标注；人物、角色、手、场景、完整地图、书页、卡牌、UI 截图、按钮、面板；费用角标、数字徽章、稀有度宝石、攻击/伤害语言、武器、奖励闪光、收藏品光泽、胜负或正确答案暗示；左右语义互换、两个徽记大小失衡、细节量失衡、额外第三个图标、重复图标、单元格边框、整张源画布边框；霓虹、紫色渐变、蓝灰单色、棕褐单色、金色大面积填充、厚重装饰、写实 3D、像素风、摄影、模糊、暗角、水印、签名、Logo；渐变或有纹理的洋红背景、透明背景、棋盘格、投影。",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\method_emblems_sheet.txt",
+  "refs": [
+    "E:\\Project\\nbti-journey\\references\\scene_JudgmentView.png",
+    "E:\\Project\\nbti-journey\\references\\scene_TravelNoteView.png"
+  ],
+  "requested_size": "1536x1024",
+  "returned_size": "1536x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    128,
+    1536,
+    896
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "1024x512",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\method_emblems_sheet_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 765,
+    "output_bytes": 620258
+  }
+}

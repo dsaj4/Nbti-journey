@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "asset_id": "azen_neutral",
+  "operation": "canonical_derived_contain_fit",
+  "salvage": "manager_level_deterministic",
+  "provider_called": false,
+  "source": ".godotmaker/asset-generation/sources/azen_canonical_source.png",
+  "canonical_reference": "references/characters/azen_canonical.png",
+  "path": ".godotmaker/asset-generation/processed/azen_neutral_keyed.png",
+  "source_width": 1024,
+  "source_height": 1536,
+  "contained_width": 600,
+  "contained_height": 900,
+  "width": 720,
+  "height": 900,
+  "mode": "RGBA",
+  "scale": 0.5859375,
+  "padding": {
+    "left": 60,
+    "top": 0,
+    "right": 60,
+    "bottom": 0,
+    "color": [0, 0, 0, 0]
+  },
+  "crop": null,
+  "stretching": false,
+  "chroma_key": {
+    "estimated_key_rgb": [252, 4, 249],
+    "border_key_samples": 44100,
+    "soft_threshold": 0.45,
+    "hard_threshold": 0.7,
+    "spill_threshold": 0.18,
+    "transparent_pixels_before_padding": 409003,
+    "partial_alpha_pixels": 785,
+    "opaque_pixels": 130212,
+    "edge_color_propagated_pixels": 2474,
+    "source_spill_pixels": 2475,
+    "discarded_unresolved_pixels": 1,
+    "discarded_residual_pixels": 0,
+    "unresolved_partial_pixels": 0,
+    "residual_magenta_pixels": 0
+  },
+  "alpha_bounds": [218, 49, 581, 850],
+  "edge_touch": false,
+  "runtime_324": {
+    "canvas_size": [259, 324],
+    "alpha_bounds": [78, 18, 209, 306],
+    "silhouette_height": 288,
+    "identity": "pass",
+    "neutral_semantics": "pass",
+    "readability": "pass",
+    "transparent_edges": "pass"
+  },
+  "history": {
+    "failed_provider_source": ".godotmaker/asset-generation/sources/azen_neutral_source.png",
+    "failed_provider_metadata": ".godotmaker/asset-generation/sources/azen_neutral_source.png.json",
+    "provider_attempts": [
+      {
+        "attempt": 1,
+        "result": "rejected_crop",
+        "reason": "Hair and boots touched or crossed the final 720x900 crop; the fixed source path was subsequently replaced by attempt 2."
+      },
+      {
+        "attempt": 2,
+        "result": "rejected_crop",
+        "reason": "Head clearance improved, but both boots remained clipped at the lower final edge.",
+        "preserved_source": ".godotmaker/asset-generation/sources/azen_neutral_source.png",
+        "preserved_metadata": ".godotmaker/asset-generation/sources/azen_neutral_source.png.json"
+      }
+    ],
+    "provider_source_used_for_final": false
+  },
+  "commands": [
+    "python tools\\asset_image_finalize.py --source .godotmaker\\asset-generation\\sources\\azen_canonical_source.png --out .godotmaker\\asset-generation\\processed\\azen_neutral_keyed.png --resize 600x900 --require-aspect 2:3 --label azen_neutral_canonical_contained_subject --no-origin",
+    "python .godotmaker\\asset-generation\\tools\\normalize_chroma_key.py --source .godotmaker\\asset-generation\\processed\\azen_neutral_keyed.png --out .godotmaker\\asset-generation\\processed\\azen_neutral_keyed.png --report .godotmaker\\asset-generation\\processed\\azen_neutral_keyed.json",
+    "python tools\\asset_image_finalize.py --source .godotmaker\\asset-generation\\processed\\azen_neutral_keyed.png --out .godotmaker\\asset-generation\\processed\\azen_neutral_keyed.png --resize 720x900 --require-aspect 2:3 --label azen_neutral_canonical_derived --no-origin"
+  ],
+  "notes": "The accepted canonical neutral pose was resized proportionally before chroma cleanup, then centered without rescaling on the transparent 720x900 delivery canvas. No pixels were synthesized, stretched, or cropped."
+}

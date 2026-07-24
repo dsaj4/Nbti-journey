@@ -1,0 +1,10 @@
+{
+  "asset_id": "scar_gate_props_sheet",
+  "tag": "v0.1.0",
+  "family": "scene_prop_set",
+  "production_shape": "curation_required",
+  "runtime_role": "scar_gate_evidence_source_sheet",
+  "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+  "canonical_reference": "references/scene_JudgmentView.png"
+}

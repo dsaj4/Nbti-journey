@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "tag": "v0.1.0",
+  "provider": "external:gpt-image-2-style-library",
+  "visual_anchor": "references/scene_JudgmentView.png",
+  "visual_anchor_manifest_entry": ".godotmaker/asset-generation/work/manifest-entries/scene_JudgmentView.json",
+  "screen_reference_gate": {
+    "status": "closed_with_runtime_contract",
+    "report_path": ".godotmaker/asset-generation/reports/screen_reference_gate_v0.1.0.json"
+  },
+  "units": [
+    {
+      "unit_id": "foundation_judgment_reference",
+      "plan_path": ".godotmaker/asset-generation/work/foundation_judgment_reference.plan.json",
+      "status": "done",
+      "dependencies": []
+    },
+    {
+      "unit_id": "screen_refs_entry",
+      "plan_path": ".godotmaker/asset-generation/work/screen_refs_entry.plan.json",
+      "status": "failed_after_redispatch",
+      "redispatch_attempt": 1,
+      "dependencies": ["foundation_judgment_reference"]
+    },
+    {
+      "unit_id": "screen_refs_route",
+      "plan_path": ".godotmaker/asset-generation/work/screen_refs_route.plan.json",
+      "status": "failed_after_redispatch",
+      "redispatch_attempt": 1,
+      "dependencies": ["foundation_judgment_reference"]
+    },
+    {
+      "unit_id": "screen_refs_outcome",
+      "plan_path": ".godotmaker/asset-generation/work/screen_refs_outcome.plan.json",
+      "status": "done",
+      "redispatch_attempt": 1,
+      "dependencies": ["foundation_judgment_reference"]
+    },
+    {
+      "unit_id": "background_world",
+      "plan_path": ".godotmaker/asset-generation/work/background_world.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"]
+    },
+    {
+      "unit_id": "background_scar_gate",
+      "plan_path": ".godotmaker/asset-generation/work/background_scar_gate.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference"]
+    },
+    {
+      "unit_id": "scar_gate_props",
+      "plan_path": ".godotmaker/asset-generation/work/scar_gate_props.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference"]
+    },
+    {
+      "unit_id": "character_azen",
+      "plan_path": ".godotmaker/asset-generation/work/character_azen.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"]
+    },
+    {
+      "unit_id": "character_liqing",
+      "plan_path": ".godotmaker/asset-generation/work/character_liqing.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"]
+    },
+    {
+      "unit_id": "method_card_kit",
+      "plan_path": ".godotmaker/asset-generation/work/method_card_kit.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"]
+    },
+    {
+      "unit_id": "ui_navigation",
+      "plan_path": ".godotmaker/asset-generation/work/ui_navigation.plan.json",
+      "status": "done",
+      "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"]
+    },
+    {
+      "unit_id": "ui_surfaces",
+      "plan_path": ".godotmaker/asset-generation/work/ui_surfaces.plan.json",
+      "status": "done",
+      "dependencies": ["screen_refs_outcome", "foundation_judgment_reference"]
+    },
+    {
+      "unit_id": "font_cjk",
+      "plan_path": ".godotmaker/asset-generation/work/font_cjk.plan.json",
+      "status": "done",
+      "dependencies": []
+    }
+  ]
+}

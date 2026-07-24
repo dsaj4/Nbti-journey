@@ -1,0 +1,94 @@
+{
+  "asset_id": "ui_panel_kit",
+  "tag": "v0.1.0",
+  "family": "ui_component_sheet",
+  "production_shape": "grid_sheet",
+  "runtime_role": "reusable_interface_surfaces_and_states",
+  "source_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+  "final_path": "assets/ui/ui_panel_kit.png",
+  "target_size": "1024x1024",
+  "target_aspect": "1:1",
+  "derived_from": null,
+  "canonical_reference": "references/scene_PauseOverlay.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/ui_panel_kit.txt",
+  "runtime_artifact": "region_atlas",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "provider": {
+      "provider": "external:gpt-image-2-style-library",
+      "model": "gpt-image-2",
+      "metadata_path": ".godotmaker/asset-generation/sources/ui_panel_kit_source.png.json",
+      "generation_mode": "image_generated",
+      "requested_size": "1024x1024",
+      "returned_size": "1024x1024",
+      "crop_box": [0, 0, 1024, 1024],
+      "final_size": "1024x1024",
+      "stretching": false,
+      "reference_images": [
+        "references/scene_PauseOverlay.png",
+        "references/scene_JudgmentView.png",
+        "references/scene_TravelNoteView.png"
+      ],
+      "attempt_count": 1,
+      "accepted_attempt": 1,
+      "rejected_attempts": []
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "44D90889ED6FFA26187569D4EF0D6C1494249082D11B69EED24A2E715ECA4C40",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 7928,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "atlas_metadata": {
+      "metadata_path": "assets/ui/ui_panel_kit.json",
+      "region_count": 6
+    },
+    "packed_region_validation": {
+      "layout": "3x2",
+      "rect_policy": "measured_alpha_bounds_plus_4px_transparent_guard",
+      "all_regions_nonempty": true,
+      "names_in_order": [
+        "button_surface",
+        "panel_surface",
+        "focus_frame",
+        "selected_frame",
+        "disabled_surface",
+        "divider"
+      ],
+      "equal_thirds_used": false
+    },
+    "finalization": {
+      "source": ".godotmaker/asset-generation/processed/ui_panel_kit_keyed.png",
+      "fit": "none",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bounds": [24, 183, 1001, 839],
+      "crop": null,
+      "resize": null,
+      "stretching": false,
+      "sha256": "56F58B812FC3EA263C1C569070DC11B387AC3D4B126CF74D6FD4A3E62AED727B"
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "button_nine_slice": true,
+      "panel_nine_slice": true,
+      "focus_selected_disabled_shape_distinct": true,
+      "no_pseudo_text": true
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": "assets/ui/ui_panel_kit.png",
+  "notes": "Six transparent paper/mineral UI components in deliberate row-major order with explicit measured integer regions and per-side NinePatch margins; no equal-third approximation."
+}

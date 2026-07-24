@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-07-24T13:05:46+08:00",
+  "mode": "image_generated",
+  "name": "pause_audio_icons",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "Template: illustration-art-style. Reference cases: 346 and 6.\n\nCreate one production-ready atlas of six familiar pause and audio/navigation command icons for the fictional NBTI Journey interface. This is an isolated reusable icon sheet, not a pause menu or composite screen. The supplied PauseOverlay and JudgmentView screenshots are visual anchors only: preserve their matched deep-teal/charcoal hand-ink weight, restrained paper/mineral fills, clean slightly wavering contours, squared practical geometry, and calm non-glossy tone. Do not reproduce their panels, button frames, scenery, labels, or layout.\n\nCanvas and crop discipline:\n- Native canvas is exactly 1536x1024.\n- Background across every pixel is one flat, solid #FF00FF chroma color with no texture, variation, vignette, border, shadow, or ground plane.\n- The adapter will retain only the central crop rectangle x=0..1536, y=128..896 and resize it to 512x256. Keep every icon and every painted edge pixel comfortably inside that central crop.\n- Inside the central crop, arrange exactly three columns by two rows. Column centers are approximately x=256, 768, 1280; row centers are approximately y=320 and 704 on the native canvas. Keep broad magenta gutters between icons.\n- Each icon should occupy roughly 190-230 source pixels in its longest dimension so it remains clear at 48x48 after downscaling. Keep matching optical size and line weight.\n\nExact order, left to right:\nTop row:\n1. pause: two sturdy parallel vertical bars with subtly hand-inked squared ends.\n2. continue: one familiar right-pointing triangular play symbol with a paper-filled center and dark outline.\n3. restart: one counterclockwise circular arrow with a clearly separated arrowhead and open center.\nBottom row:\n4. return_title: one simple house/home silhouette with pitched roof, open doorway cutout, and stable square footprint.\n5. mute: one speaker silhouette crossed by a single firm diagonal slash, with no sound waves.\n6. unmute: the same speaker silhouette without a slash, accompanied by two clearly separated outward sound-wave arcs.\n\nVisual system:\n- Primary line and silhouette colors are deep teal #244C51 and charcoal #272D2B. Use paper white #F3F0E5 and a trace of cool mineral cyan #4F8990 only as internal fill accents.\n- Familiar geometry must read instantly without labels. Mute and unmute must differ by both slash/wave geometry, not color. All six icons use matched stroke weight and stable silhouette.\n- Slight dry-brush variation is acceptable inside strokes; outer edges must stay clean for chroma extraction and downscaling.\n\nStrict exclusions: no text, letters, pseudo-text, numbers, labels, captions, divider lines, cell borders, cards, modal, menu, button frame, pill control, composite UI screen, scenery, checkerboard, transparency preview, watermark, logo, gloss, bevel, glow, cast shadow, or decorative flourish. Exactly six isolated familiar icons in the stated order on solid #FF00FF.",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\pause_audio_icons.txt",
+  "refs": [
+    "E:\\Project\\nbti-journey\\references\\scene_PauseOverlay.png",
+    "E:\\Project\\nbti-journey\\references\\scene_JudgmentView.png"
+  ],
+  "requested_size": "1536x1024",
+  "returned_size": "1536x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    128,
+    1536,
+    896
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "512x256",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\pause_audio_icons_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 726,
+    "output_bytes": 124449
+  }
+}

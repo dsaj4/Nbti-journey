@@ -1,0 +1,27 @@
+{
+  "unit_id": "font_cjk",
+  "kind": "official_provided_font",
+  "input_rows": ["cjk_body_font"],
+  "dependencies": [],
+  "source": {
+    "project": "Google Fonts",
+    "family": "Noto Sans SC",
+    "font_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+    "license": "SIL Open Font License 1.1"
+  },
+  "outputs": {
+    "font_path": "assets/fonts/NotoSansSC-Regular.ttf",
+    "license_path": "assets/fonts/OFL.txt",
+    "provenance_path": ".godotmaker/asset-generation/reports/font_cjk.provenance.json",
+    "report_path": ".godotmaker/asset-generation/reports/font_cjk.json"
+  },
+  "validation": {
+    "container": "sfnt",
+    "expected_family": "Noto Sans SC",
+    "required_characters": "寻幽探迹思维奇旅缺刻关问隙验痕阿岑砾青",
+    "require_variable_regular_weight": true,
+    "require_license": true,
+    "sha256_recorded_in_provenance": true
+  }
+}

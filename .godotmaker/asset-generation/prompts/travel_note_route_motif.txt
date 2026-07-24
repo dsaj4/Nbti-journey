@@ -1,0 +1,27 @@
+Template: illustration-art-style (reference cases 346 and 6). Create exactly one compact reusable branched route motif for a travel-note summary, isolated as ink art rather than a map screen.
+
+REFERENCE IMAGE ROLES
+- Reference 1, scene_TravelNoteView: primary anchor for the compact lower-left branched-route idea, restrained scale, paper-compatible hand ink, and generous surrounding quiet space.
+- Reference 2, scene_JudgmentView: secondary anchor for the original mountain-world deep-teal/charcoal line character, restrained vermilion commitment language, and the recognizable narrow stone-gate destination.
+- Preserve only the wavering ink material, palette, branch-and-merge logic, and understated destination language. Simplify away every screenshot surface, landscape, text region, button, seal, evidence prop, and decorative object.
+
+CANVAS AND CROP SAFETY
+- Provider canvas is 1536x1024 and will be center-cropped to the exact central crop needed for a 600x280 final, then proportionally resized without stretching.
+- Entire background is one perfectly flat solid #FF00FF, including all canvas edges and every space between strokes.
+- Place exactly one wide compact route motif wholly inside the central horizontal crop-safe band, with generous magenta clearance on every side. Keep all strokes, both branches, the merge, and the gate complete after center crop.
+
+ROUTE COMPOSITION
+- A single quiet shared ink path enters from the left and reaches one clear fork.
+- Two visibly separate curved branches travel through the middle: one chosen branch is a restrained solid vermilion #B4493E brush line; one unchosen branch is a quieter hollow or double-line outline in fog-shadow/deep-teal ink.
+- The two branches merge clearly before the right side and continue together toward the same small abstract mountain gate made from two simple wavering stone-pillar ink silhouettes.
+- The chosen and unchosen paths must be distinguishable by both line construction and color: chosen is one confident solid stroke; unchosen is a lighter outlined path with small intentional breaks.
+- Use deep teal #244C51, charcoal #272D2B, fog shadow #667577, and restrained vermilion only. A tiny mineral-cyan #4F8990 wash may touch the gate, but the result must not become monochrome or beige.
+- Stroke widths and spacing must remain crisp and readable when the 600x280 asset is displayed at 300x140.
+- Hand-painted non-pixel 2D ink, controlled wavering contours, matte mineral pigment, simple silhouette, low detail, no cast shadow.
+
+STRICT NEGATIVE CONSTRAINTS
+- No readable text, pseudo-text, letters, numbers, labels, percentages, captions, legend, compass, logo, signature, or watermark.
+- No node labels, labeled circles, numbered stops, progress meter, completion bar, checkmark, trophy, medal, reward, prize, victory burst, destination banner, or diagnostic symbolism.
+- No background card, paper panel, parchment rectangle, enclosing border, composite screen, UI controls, tabs, nested panels, landscape scene, mountain panorama, road map, characters, guide portraits, props, footprints, ledger, book, warning sign, or seal.
+- No extra branches, disconnected strokes, arrows, glow, bloom, gradient orb, bokeh, drop shadow, cast shadow, glossy 3D, photorealism, pixel art, dirty sketch noise, heavy vignette, sepia-only palette, purple bias, or dark-blue monochrome.
+- Exactly one fork, exactly two branches, exactly one merge, exactly one shared gate, and nothing else.

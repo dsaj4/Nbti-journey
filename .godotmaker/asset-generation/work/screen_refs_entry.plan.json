@@ -1,0 +1,59 @@
+{
+  "unit_id": "screen_refs_entry",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/screen-reference.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": [],
+  "dependencies": ["foundation_judgment_reference"],
+  "reference_images": ["references/scene_JudgmentView.png"],
+  "items": [
+    {
+      "asset_id": "scene_TitleView",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_TitleView.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_TitleView_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_TitleView_source.png.json",
+      "final_path": "references/scene_TitleView.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_TitleView.json"
+    },
+    {
+      "asset_id": "scene_PrologueView",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_PrologueView.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_PrologueView_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_PrologueView_source.png.json",
+      "final_path": "references/scene_PrologueView.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_PrologueView.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/scene_TitleView_source.png",
+    ".godotmaker/asset-generation/sources/scene_PrologueView_source.png"
+  ],
+  "final_paths": [
+    "references/scene_TitleView.png",
+    "references/scene_PrologueView.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/scene_TitleView.txt",
+    ".godotmaker/asset-generation/prompts/scene_PrologueView.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/screen_refs_entry.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/scene_TitleView.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scene_PrologueView.json"
+  ],
+  "runtime_artifacts": ["reference", "reference"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/scene_TitleView_source.png.json",
+    ".godotmaker/asset-generation/sources/scene_PrologueView_source.png.json"
+  ]
+}

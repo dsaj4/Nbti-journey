@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "selection_source": "explicit_user_direction",
+  "provider": "external:gpt-image-2-style-library",
+  "model": "gpt-image-2",
+  "style_template": "illustration-art-style",
+  "style_example_cases": [346, 6],
+  "template_mapping": {
+    "screen_reference": "illustration-art-style",
+    "background": "scene-storytelling",
+    "character": "character-design-sheet",
+    "ui_and_card": "illustration-art-style",
+    "scene_prop": "illustration-art-style"
+  },
+  "external_script": "C:/Users/Administrator/.codex/skills/gpt-image-2-style-library/scripts/generate_image.py",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "adapter": ".godotmaker/asset-generation/tools/generate_landscape.py",
+  "source_size": "1536x1024",
+  "supported_source_sizes": [
+    "1536x1024",
+    "1024x1536",
+    "1024x1024"
+  ],
+  "final_size": "1280x720",
+  "crop_policy": {
+    "mode": "center_crop_then_lanczos_resize",
+    "safe_area": "central_1536x864",
+    "expected_crop_box": [0, 80, 1536, 944],
+    "stretching_allowed": false
+  },
+  "success_mode": "image_generated",
+  "reject_modes": ["prompt_only", "failed"]
+}

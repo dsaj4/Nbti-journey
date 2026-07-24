@@ -1,0 +1,84 @@
+{
+  "asset_id": "method_card_frame",
+  "tag": "v0.1.0",
+  "family": "card_frame_source",
+  "production_shape": "single_image",
+  "runtime_role": "shared_method_card_frame",
+  "source_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+  "final_path": "assets/ui/method_card_frame.png",
+  "target_size": "520x720",
+  "target_aspect": "13:18",
+  "derived_from": null,
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/method_card_frame.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "qc": {
+    "provider": {
+      "provider": "external:gpt-image-2-style-library",
+      "model": "gpt-image-2",
+      "metadata_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png.json",
+      "generation_mode": "image_generated",
+      "requested_size": "1024x1536",
+      "returned_size": "1024x1536",
+      "crop_box": [0, 59, 1024, 1477],
+      "final_size": "520x720",
+      "stretching": false,
+      "reference_images": [
+        "references/scene_JudgmentView.png",
+        "references/scene_TravelNoteView.png"
+      ],
+      "attempt_count": 2,
+      "accepted_attempt": 2,
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "reason": "Closed diamond emblem enclosure resembled a rarity gem and the enclosed lower compartment resembled a nested card."
+        }
+      ]
+    },
+    "processed_source": {
+      "report_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "E44F13D8D257D58A3A470EF09FA8C08122AED3426D8B1821518ECF474F48A94D",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 1873,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "finalization": {
+      "source": ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+      "fit": "none",
+      "width": 520,
+      "height": 720,
+      "mode": "RGBA",
+      "alpha_bounds": [36, 6, 484, 714],
+      "crop": null,
+      "resize": null,
+      "stretching": false,
+      "sha256": "1B8903B21BEA07C38D3B0DB6026691D241CDEABC792B697B3F8BDB7B5B688137",
+      "composite_path": ".godotmaker/asset-generation/curation/method_emblems/qa_frame_alpha_composite.png"
+    },
+    "runtime_legibility": {
+      "status": "pass",
+      "display_size": [260, 360],
+      "corner_radius_px_at_runtime": "0-6",
+      "single_open_emblem_region": true,
+      "title_action_status_regions_clear": true,
+      "nested_card": false,
+      "forbidden_card_game_symbols": false,
+      "preview_path": ".godotmaker/asset-generation/curation/method_emblems/qa_runtime_sizes.png"
+    }
+  },
+  "preview_path": "assets/ui/method_card_frame.png",
+  "notes": "Shared open-paper method frame finalized directly at 520x720 RGBA with no resize or crop; readable at 260x360 and free of baked text, cost, rarity, attack, or reward language."
+}

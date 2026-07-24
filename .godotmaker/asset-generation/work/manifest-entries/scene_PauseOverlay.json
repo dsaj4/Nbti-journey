@@ -1,0 +1,39 @@
+{
+  "asset_id": "scene_PauseOverlay",
+  "tag": "v0.1.0",
+  "family": "screen_reference",
+  "production_shape": "reference_only",
+  "runtime_role": "visual_reference",
+  "source_path": ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png",
+  "final_path": "references/scene_PauseOverlay.png",
+  "target_size": "1280x720",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scene_PauseOverlay.txt",
+  "runtime_artifact": "reference",
+  "processing_status": "ready",
+  "extraction_status": "not_required",
+  "qc": {
+    "provider": "external:gpt-image-2-style-library",
+    "provider_metadata_path": ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png.json",
+    "generation_mode": "image_generated",
+    "returned_dimensions": "1536x1024",
+    "crop_box": [
+      0,
+      80,
+      1536,
+      944
+    ],
+    "final_dimensions": "1280x720",
+    "stretching": false,
+    "visual_inspection_notes": "PASS (attempt 2): One centered compact paper modal over a coherent full-screen mountain journey and uniform neutral veil; exactly three blank command rows and one familiar speaker control; no text, pseudo-text, extra cards, copied judgment composition, overlap, or critical crop loss."
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "PauseOverlay composition contract: keep the active journey visible under one uniform input-blocking veil; center one 560x300 paper modal with three fixed 360x52 command rows and one 48x48 mute control; restart confirmation replaces the same modal content rather than nesting another card."
+}

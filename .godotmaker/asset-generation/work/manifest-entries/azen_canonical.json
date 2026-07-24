@@ -1,0 +1,53 @@
+{
+  "asset_id": "azen_canonical",
+  "tag": "v0.1.0",
+  "family": "character_canonical",
+  "production_shape": "single_image",
+  "runtime_role": "static_narrative_guide_identity",
+  "source_path": ".godotmaker/asset-generation/sources/azen_canonical_source.png",
+  "final_path": "references/characters/azen_canonical.png",
+  "target_size": "1024x1536",
+  "target_aspect": "2:3",
+  "derived_from": null,
+  "canonical_reference": null,
+  "prompt_path": ".godotmaker/asset-generation/prompts/azen_canonical.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "generation_metadata": {
+      "metadata_path": ".godotmaker/asset-generation/sources/azen_canonical_source.png.json",
+      "mode": "image_generated",
+      "model": "gpt-image-2",
+      "requested_size": "1024x1536",
+      "returned_size": "1024x1536",
+      "crop_box": [0, 0, 1024, 1536],
+      "final_size": "1024x1536",
+      "stretching": false
+    },
+    "chroma_key": {
+      "report_path": ".godotmaker/asset-generation/processed/azen_canonical_keyed.json",
+      "ok": true,
+      "residual_magenta_pixels": 0
+    },
+    "final": {
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "stretching": false
+    },
+    "visual_inspection": {
+      "status": "pass",
+      "identity": "pass",
+      "silhouette": "pass",
+      "transparent_edges": "pass"
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Accepted on the first provider attempt; full-body identity reference with stitched paper mantle, joined missing-section map, and one notched brass survey tool."
+}

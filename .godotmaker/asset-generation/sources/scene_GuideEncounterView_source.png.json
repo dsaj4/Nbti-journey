@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-07-24T11:18:42+08:00",
+  "mode": "image_generated",
+  "name": "scene_GuideEncounterView",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "模板：`illustration-art-style`（case 346、6）。全新生成，不沿用任何参考图构图。制作原创虚构山地旅行游戏 GuideEncounterView 的完整屏幕参考，以“阿岑获得问隙”作为代表状态，不是人物海报、抽卡页或产品展示。\n\n原生画布 1536x1024；中央 [0,80,1536,944] 是完整 16:9 安全画面，再等比缩小到 1280x720，禁止拉伸。顶部和底部各 80px 只延续风景。所有人物、方法牌、工具和命令必须位于中央安全画面，并与四边保留约 7% 明显空隙。\n\n背景是明亮清楚的手绘山地旅图近景：雾蓝远山、矿物青岩坡、苔藓绿道路、修补地图小棚与一处灯金暖光，路线有少量朱红。只出现一名原创成年山地修图匠阿岑，位于中左，完整可见，高度不超过最终画面约 43%；深青短外套、苔绿围巾、纸白内层、卷图筒和木柄压纸工具，平静站立，一手扶完全空白折叠路线纸，另一手指向纸上两个空白区域。无武器、法术或夸张姿势。\n\n左上与左下各有一块无框、低频、完全空白的身份/叙事文字安全区，人物、地标和路线不得穿过。右侧只有一张完整竖向方法牌，约占画面宽 20%、高 50%，明显小于人物海报；只有一层细深青矩形外框、纸白底、一个无字开口圆环图记和大面积开放空白，不得出现内部输入框或卡中卡。牌下方只有一个完整空白继续矩形控件，离底边至少一个按钮高度。右上正好两个完整、向内缩进的暂停与扬声器工具。\n\n组件计数严格：一名人物、一张牌、一个继续控件、两个工具；没有第二人物、第二牌、卡组、头像框、奖励徽章或额外按钮。全画面禁止汉字、字母、数字、Logo、伪文字、段落横线、签名和水印；路线纸、牌面、路牌和安全区完全无字。\n\n使用细深青手绘墨线、半干水粉平涂和低对比纸纹；配色 #A8C3C7、#244C51、#5F7651、#4F8990、#F3F0E5、#272D2B，少量 #B4493E 与 #D6A648。无紫色、棕橙主导、像素画、写实摄影、亮面 3D、动漫主视觉、霓虹、散景、光球、重暗角、战斗、稀有度、费用、分数、胜利、失败、诊断或人格符号。\n\n验收优先级：全部组件完整不裁切 > 数量准确 > 人物/牌/留白层级 > 近似尺寸。尺寸允许约 15% 视觉误差，但人物与牌不得过大、触边、互相重叠或遮挡空白区。",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\scene_GuideEncounterView.txt",
+  "refs": [],
+  "requested_size": "1536x1024",
+  "returned_size": "1536x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    80,
+    1536,
+    944
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "1280x720",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\scene_GuideEncounterView_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 737,
+    "output_bytes": 1556788
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "asset_id": "scar_gate_stele",
+  "tag": "v0.1.0",
+  "family": "scene_prop_set",
+  "production_shape": "curation_required",
+  "runtime_role": "wenxi_warning_stele_evidence",
+  "source_path": ".godotmaker/asset-generation/sources/scar_gate_props_sheet_source.png",
+  "final_path": "assets/props/scar_gate_stele.png",
+  "target_size": "512x512",
+  "target_aspect": "1:1",
+  "derived_from": "scar_gate_props_sheet",
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_props_sheet.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "curation": {
+    "status": "selected",
+    "strategy": "transparent_autoslice",
+    "report_path": ".godotmaker/asset-generation/curation/scar_gate_props/curation.json",
+    "selected_count": 4,
+    "rejected_count": 0,
+    "selected_candidate_ids": [
+      "scar_gate_props_sheet.scar_gate_stele",
+      "scar_gate_props_sheet.scar_gate_ledger",
+      "scar_gate_props_sheet.scar_gate_footprints",
+      "scar_gate_props_sheet.scar_gate_recarving"
+    ]
+  },
+  "qc": {
+    "curation_candidate": {
+      "candidate_id": "scar_gate_props_sheet.scar_gate_stele",
+      "name": "scar_gate_stele",
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "crop_bbox": [
+        131,
+        65,
+        370,
+        466
+      ],
+      "component_count": 1,
+      "selected_component_bbox": [
+        131,
+        65,
+        370,
+        466
+      ],
+      "selected_component_area": 95839
+    },
+    "processed_source": {
+      "processed_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/scar_gate_props_sheet_keyed.json",
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "source_sha256": "3C6326683030064D916659A781DD61E2A54F16394762115C28F07E6EB445F091",
+      "soft_threshold": 0.45,
+      "hard_threshold": 0.7,
+      "spill_threshold": 0.18,
+      "edge_color_propagated_pixels": 4085,
+      "source_spill_pixels": 4085,
+      "unresolved_partial_pixels": 0,
+      "residual_magenta_pixels": 0
+    },
+    "finalization": {
+      "fit": "contain",
+      "target_size": [512, 512],
+      "padding": "transparent_centered",
+      "stretching": false,
+      "mode": "RGBA",
+      "visual_qa": "pass",
+      "composite_path": ".godotmaker/asset-generation/curation/scar_gate_props/qa_processed_composite.png"
+    }
+  },
+  "preview_path": "assets/props/scar_gate_stele.png",
+  "notes": "Blank broken warning stele selected from the latest corrected transparent scar-gate prop sheet; 512x512 RGBA runtime evidence prop."
+}

@@ -1,0 +1,11 @@
+{
+  "asset_id": "method_emblems_sheet",
+  "tag": "v0.1.0",
+  "family": "card_component_sheet",
+  "production_shape": "curation_required",
+  "runtime_role": "method_emblem_source",
+  "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+  "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt"
+}

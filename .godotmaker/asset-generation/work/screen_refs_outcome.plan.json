@@ -1,0 +1,59 @@
+{
+  "unit_id": "screen_refs_outcome",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/screen-reference.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": [],
+  "dependencies": ["foundation_judgment_reference"],
+  "reference_images": ["references/scene_JudgmentView.png"],
+  "items": [
+    {
+      "asset_id": "scene_TravelNoteView",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_TravelNoteView.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png.json",
+      "final_path": "references/scene_TravelNoteView.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_TravelNoteView.json"
+    },
+    {
+      "asset_id": "scene_PauseOverlay",
+      "family": "screen_reference",
+      "production_shape": "reference_only",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/scene_PauseOverlay.txt",
+      "source_path": ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png.json",
+      "final_path": "references/scene_PauseOverlay.png",
+      "runtime_artifact": "reference",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/scene_PauseOverlay.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png",
+    ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png"
+  ],
+  "final_paths": [
+    "references/scene_TravelNoteView.png",
+    "references/scene_PauseOverlay.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/scene_TravelNoteView.txt",
+    ".godotmaker/asset-generation/prompts/scene_PauseOverlay.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/screen_refs_outcome.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/scene_TravelNoteView.json",
+    ".godotmaker/asset-generation/work/manifest-entries/scene_PauseOverlay.json"
+  ],
+  "runtime_artifacts": ["reference", "reference"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/scene_TravelNoteView_source.png.json",
+    ".godotmaker/asset-generation/sources/scene_PauseOverlay_source.png.json"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "asset_id": "ui_panel_kit",
+  "tag": "v0.1.0",
+  "runtime_artifact": "region_atlas",
+  "atlas_path": "assets/ui/ui_panel_kit.png",
+  "regions": [
+    {
+      "name": "button_surface",
+      "rect": [20, 276, 325, 145],
+      "pivot": [0.5, 0.5],
+      "nine_slice": {
+        "left": 24,
+        "top": 24,
+        "right": 24,
+        "bottom": 24
+      }
+    },
+    {
+      "name": "panel_surface",
+      "rect": [368, 179, 314, 319],
+      "pivot": [0.5, 0.5],
+      "nine_slice": {
+        "left": 28,
+        "top": 28,
+        "right": 28,
+        "bottom": 28
+      }
+    },
+    {
+      "name": "focus_frame",
+      "rect": [709, 188, 296, 300],
+      "pivot": [0.5, 0.5],
+      "nine_slice": {
+        "left": 40,
+        "top": 40,
+        "right": 40,
+        "bottom": 40
+      }
+    },
+    {
+      "name": "selected_frame",
+      "rect": [39, 542, 259, 301],
+      "pivot": [0.5, 0.5],
+      "nine_slice": {
+        "left": 34,
+        "top": 26,
+        "right": 34,
+        "bottom": 38
+      }
+    },
+    {
+      "name": "disabled_surface",
+      "rect": [333, 614, 319, 202],
+      "pivot": [0.5, 0.5],
+      "nine_slice": {
+        "left": 28,
+        "top": 28,
+        "right": 48,
+        "bottom": 42
+      }
+    },
+    {
+      "name": "divider",
+      "rect": [675, 702, 330, 18],
+      "pivot": [0.5, 0.5],
+      "nine_slice": null
+    }
+  ]
+}

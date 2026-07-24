@@ -1,0 +1,73 @@
+{
+  "asset_id": "scar_gate_foreground",
+  "tag": "v0.1.0",
+  "family": "background",
+  "production_shape": "single_image",
+  "runtime_role": "scar_gate_foreground_background",
+  "source_path": ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png",
+  "final_path": "assets/backgrounds/scar_gate_foreground.png",
+  "target_size": "1280x720",
+  "target_aspect": "16:9",
+  "derived_from": null,
+  "canonical_reference": "references/scene_JudgmentView.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/scar_gate_foreground.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "provider": "external:gpt-image-2-style-library",
+    "provider_metadata_path": ".godotmaker/asset-generation/sources/scar_gate_foreground_source.png.json",
+    "generation_mode": "image_generated",
+    "requested_dimensions": "1536x1024",
+    "returned_dimensions": "1536x1024",
+    "crop_mode": "center_crop",
+    "crop_box": [
+      0,
+      80,
+      1536,
+      944
+    ],
+    "final_dimensions": "1280x720",
+    "stretching": false,
+    "generation_attempts": 2,
+    "source_sha256": "77357731c46d65505aaed3dd675c924cb24f5ccbfe7b09e9122b4c6eb64188f8",
+    "processed_sha256": "026fa222af7f03e3b020030bed0793eff16740e9ca36a2a2b79ab502d8a933b4",
+    "final_sha256": "026fa222af7f03e3b020030bed0793eff16740e9ca36a2a2b79ab502d8a933b4",
+    "chroma_processing": {
+      "tool": ".godotmaker/asset-generation/tools/normalize_chroma_key.py",
+      "processed_path": ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/scar_gate_foreground_keyed.json",
+      "soft_threshold": 0.25,
+      "hard_threshold": 0.5,
+      "spill_threshold": 0.18,
+      "fade_start_x": 650,
+      "max_visible_x": 704,
+      "right_fade_pixels": 4502,
+      "source_spill_pixels": 2334,
+      "edge_color_propagated_pixels": 2288,
+      "unresolved_partial_pixels": 0,
+      "discarded_unresolved_pixels": 46,
+      "discarded_residual_pixels": 2,
+      "unresolved_discard_limit": 460,
+      "residual_magenta_pixels": 0,
+      "nonzero_alpha_x_gte_704": 0,
+      "ok": true
+    },
+    "finalization": {
+      "tool": "tools/asset_image_finalize.py",
+      "required_aspect": "16:9",
+      "aspect_delta": 0.0,
+      "resize_applied": false,
+      "no_origin": true,
+      "output_mode": "RGBA"
+    },
+    "visual_inspection_notes": "PASS: Native RGBA inspection and one far+mid+foreground composite show that the remaining muted purple leaf colors are coherent intentional foliage shading, not key fringe or contamination. No bright magenta edge or green/cyan cleanup halo is visible; the ledge silhouette is intact, the x=650-703 fade is natural, and alpha is zero at x>=704 for a clean 55/45 boundary."
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Accepted transparent foreground layer for the scar-gate landscape; combines over scar_gate_far and scar_gate_mid while preserving the right-side 45 percent text-safe field."
+}

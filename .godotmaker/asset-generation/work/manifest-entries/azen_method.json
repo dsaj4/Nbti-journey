@@ -1,0 +1,57 @@
+{
+  "asset_id": "azen_method",
+  "tag": "v0.1.0",
+  "family": "character_portrait",
+  "production_shape": "single_image",
+  "runtime_role": "narrative_display_method_intervention",
+  "source_path": ".godotmaker/asset-generation/sources/azen_method_source.png",
+  "final_path": "assets/characters/azen_method.png",
+  "target_size": "720x900",
+  "target_aspect": "4:5",
+  "derived_from": "azen_canonical",
+  "canonical_reference": "references/characters/azen_canonical.png",
+  "prompt_path": ".godotmaker/asset-generation/prompts/azen_method.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "generation_metadata": {
+      "metadata_path": ".godotmaker/asset-generation/sources/azen_method_source.png.json",
+      "mode": "image_generated",
+      "model": "gpt-image-2",
+      "requested_size": "1024x1536",
+      "returned_size": "1024x1536",
+      "crop_box": [0, 128, 1024, 1408],
+      "final_size": "720x900",
+      "stretching": false
+    },
+    "chroma_key": {
+      "report_path": ".godotmaker/asset-generation/processed/azen_method_keyed.json",
+      "ok": true,
+      "soft_threshold": 0.35,
+      "hard_threshold": 0.58,
+      "residual_magenta_pixels": 0
+    },
+    "final": {
+      "width": 720,
+      "height": 900,
+      "mode": "RGBA",
+      "stretching": false
+    },
+    "visual_inspection": {
+      "status": "pass",
+      "identity": "pass",
+      "silhouette": "pass",
+      "pose_semantics": "pass",
+      "runtime_readability_324px": "pass",
+      "transparent_edges": "pass"
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Accepted on the second provider attempt after increasing crop-safe margins; attentive pose indicates the map gap with the single notched brass tool."
+}

@@ -1,0 +1,113 @@
+{
+  "unit_id": "method_card_kit",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/card-kit.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": ["method_card_frame", "wenxi_emblem", "yanhen_emblem"],
+  "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"],
+  "reference_images": [
+    "references/scene_JudgmentView.png",
+    "references/scene_TravelNoteView.png"
+  ],
+  "sources": [
+    {
+      "source_id": "method_card_frame",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_card_frame.txt",
+      "source_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.json",
+      "source_size": "1024x1536",
+      "final_size": "520x720",
+      "background": "#FF00FF"
+    },
+    {
+      "source_id": "method_emblems_sheet",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json",
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "processing_report_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json",
+      "source_size": "1536x1024",
+      "final_size": "1024x512",
+      "layout": "2x1_equal_cells",
+      "background": "#FF00FF"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "method_card_frame",
+      "family": "card_frame_source",
+      "production_shape": "single_image",
+      "target_size": "520x720",
+      "target_aspect": "13:18",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_card_frame.txt",
+      "source_path": ".godotmaker/asset-generation/sources/method_card_frame_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+      "final_path": "assets/ui/method_card_frame.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/method_card_frame.json"
+    },
+    {
+      "asset_id": "wenxi_emblem",
+      "family": "card_component_sheet",
+      "production_shape": "curation_required",
+      "target_size": "256x256",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "final_path": "assets/cards/wenxi_emblem.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/wenxi_emblem.json"
+    },
+    {
+      "asset_id": "yanhen_emblem",
+      "family": "card_component_sheet",
+      "production_shape": "curation_required",
+      "target_size": "256x256",
+      "target_aspect": "1:1",
+      "prompt_path": ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt",
+      "source_path": ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png",
+      "processed_path": ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png",
+      "final_path": "assets/cards/yanhen_emblem.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/yanhen_emblem.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/method_card_frame_source.png",
+    ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png"
+  ],
+  "final_paths": [
+    "assets/ui/method_card_frame.png",
+    "assets/cards/wenxi_emblem.png",
+    "assets/cards/yanhen_emblem.png"
+  ],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/method_card_frame.txt",
+    ".godotmaker/asset-generation/prompts/method_emblems_sheet.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/method_card_kit.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/method_card_frame.json",
+    ".godotmaker/asset-generation/work/manifest-entries/wenxi_emblem.json",
+    ".godotmaker/asset-generation/work/manifest-entries/yanhen_emblem.json"
+  ],
+  "runtime_artifacts": ["single", "single", "single"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/method_card_frame_source.png.json",
+    ".godotmaker/asset-generation/sources/method_emblems_sheet_source.png.json"
+  ],
+  "processed_paths": [
+    ".godotmaker/asset-generation/processed/method_card_frame_keyed.png",
+    ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.png"
+  ],
+  "processing_report_paths": [
+    ".godotmaker/asset-generation/processed/method_card_frame_keyed.json",
+    ".godotmaker/asset-generation/processed/method_emblems_sheet_keyed.json"
+  ],
+  "curation_paths": [
+    ".godotmaker/asset-generation/curation/method_emblems/"
+  ]
+}

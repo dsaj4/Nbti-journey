@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "source": ".godotmaker\\asset-generation\\sources\\scar_gate_props_sheet_source.png",
+  "path": ".godotmaker\\asset-generation\\processed\\scar_gate_props_sheet_keyed.png",
+  "width": 1024,
+  "height": 1024,
+  "estimated_key_rgb": [
+    247,
+    3,
+    231
+  ],
+  "border_key_samples": 99900,
+  "soft_threshold": 0.45,
+  "hard_threshold": 0.7,
+  "spill_threshold": 0.18,
+  "transparent_pixels": 683867,
+  "partial_alpha_pixels": 1514,
+  "opaque_pixels": 363195,
+  "right_fade_pixels": 0,
+  "edge_color_propagated_pixels": 4085,
+  "source_spill_pixels": 4085,
+  "unresolved_partial_pixels": 0,
+  "fade_start_x": null,
+  "max_visible_x": null,
+  "residual_magenta_pixels": 0,
+  "bytes": 810850
+}

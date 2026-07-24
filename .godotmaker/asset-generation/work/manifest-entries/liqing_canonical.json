@@ -1,0 +1,53 @@
+{
+  "asset_id": "liqing_canonical",
+  "tag": "v0.1.0",
+  "family": "character_canonical",
+  "production_shape": "single_image",
+  "runtime_role": "static_narrative_guide_identity_reference",
+  "source_path": ".godotmaker/asset-generation/sources/liqing_canonical_source.png",
+  "final_path": "references/characters/liqing_canonical.png",
+  "target_size": "1024x1536",
+  "target_aspect": "2:3",
+  "derived_from": null,
+  "canonical_reference": null,
+  "prompt_path": ".godotmaker/asset-generation/prompts/liqing_canonical.txt",
+  "runtime_artifact": "single",
+  "processing_status": "ready",
+  "extraction_status": "processed",
+  "qc": {
+    "source_generation": {
+      "status": "pass",
+      "metadata_path": ".godotmaker/asset-generation/sources/liqing_canonical_source.png.json",
+      "mode": "image_generated",
+      "model": "gpt-image-2",
+      "requested_size": "1024x1536",
+      "returned_size": "1024x1536",
+      "crop_box": [0, 0, 1024, 1536],
+      "final_size": "1024x1536",
+      "stretching": false,
+      "attempts": 1
+    },
+    "chroma_key": {
+      "status": "pass",
+      "processed_path": ".godotmaker/asset-generation/processed/liqing_canonical_keyed.png",
+      "report_path": ".godotmaker/asset-generation/processed/liqing_canonical_keyed.json",
+      "ok": true,
+      "residual_magenta_pixels": 0,
+      "unresolved_partial_pixels": 0
+    },
+    "visual": {
+      "status": "pass",
+      "composition": "full_body_centered_with_crop_clearance",
+      "identity": "canonical_locked",
+      "alpha_edges": "clean",
+      "forbidden_content": "none"
+    }
+  },
+  "curation": {
+    "status": "not_required",
+    "strategy": "none",
+    "report_path": null
+  },
+  "preview_path": null,
+  "notes": "Original Liqing identity reference with locked face, hair, proportions, strata clothing, compact rubbing ledger, charcoal fingertips, palette, and finish."
+}

@@ -1,0 +1,17 @@
+Template: illustration-art-style. Reference cases: 346 and 6.
+
+Create one original restrained abstract route-commitment seal for the fictional NBTI Journey interface. This is a single isolated runtime symbol, not a badge, reward, logo, or screen mockup. The supplied project screenshots are visual anchors only: preserve their clean slightly wavering charcoal/deep-teal ink, dry hand-painted vermilion, quiet paper/mineral material, subtle handmade asymmetry, and calm reflective tone. Do not copy their page layouts, panels, scenery, or existing circular placeholder.
+
+Canvas:
+- Exactly 1024x1024, later proportionally resized to 256x256 without cropping.
+- One flat, solid #FF00FF chroma background over the entire canvas, with no texture, variation, border, vignette, ground plane, or shadow.
+- Place exactly one centered seal. Keep a generous clean magenta margin on all sides. The painted mark should occupy about 55-62 percent of the canvas and must not touch an edge.
+
+Seal design:
+- An abstract hand-impressed vermilion route seal: an incomplete, softly squared circular brush enclosure with two quiet route strokes entering from below, converging into one committed path, and ending at a small offset mineral-paper void.
+- Build recognition through the converging-path geometry and the restrained broken enclosure, not through any written character or familiar reward symbol.
+- Use vermilion #B4493E as the main dry-brush impression, with a very small deep-teal #244C51 counter-stroke and limited paper-white #F3F0E5 interior fill.
+- Bold enough to remain legible at 96x96 and 72x72, with clean negative spaces and no hairline detail.
+- Uneven ink density may be subtle and organic, but the outer silhouette and route junction must remain crisp.
+
+Strict exclusions: no glyph, letter, monogram, pseudo-text, number, checkmark, star, trophy, medal, laurel, ribbon, crown, sparkle, score, achievement badge, approval badge, target, location pin, face, hand, celebratory burst, glow, shadow, ring of text, logo, watermark, frame, card, button, pill, or additional object. Exactly one quiet abstract commitment seal on solid #FF00FF.

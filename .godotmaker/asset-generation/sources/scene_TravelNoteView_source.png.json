@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-07-24T11:17:41+08:00",
+  "mode": "image_generated",
+  "name": "scene_TravelNoteView",
+  "provider": "external:gpt-image-2-style-library",
+  "upstream_provider": "relay",
+  "model": "gpt-image-2",
+  "external_script": "C:\\Users\\Administrator\\.codex\\skills\\gpt-image-2-style-library\\scripts\\generate_image.py",
+  "prompt": "模板：`illustration-art-style`（case 346、6）。全新生成，不沿用任何参考图构图。制作原创虚构山地旅行游戏 TravelNoteView 的完整结果屏幕参考，不是成绩单、报告卡、胜利页或海报。\n\n原生画布 1536x1024；中央 [0,80,1536,944] 是完整 16:9 安全画面，再等比缩小到 1280x720，禁止拉伸。顶部和底部各 80px 只延续风景。所有纸面边缘与内部组件必须完整位于中央安全画面，并与最终四边保留约 6% 清楚空隙，尤其纸面底边绝不能触及或越过裁切边缘。\n\n背景是明亮清楚的山地关隘延续景观：雾蓝群岭、矿物青岩坡、苔藓绿植被、深青近景和一处小型灯金暖光，只从纸面四周露出。中央只有一张明显横向、宽阔而不过高的连续纸白旅途留笺，约占画面宽 86%、高 82%，四边完整，细深青手绘边线，方角 0-6px；不是多页书、卷轴、弹窗叠层或卡片网格。\n\n同一纸面内部：顶部是一块宽阔空白页眉与一个小型无字朱红印迹；中部只用一条细竖线形成左右两个无框、低频、完全空白的证据/判断栏；左下是一个小型双分支路线墨纹；底部中左是一条明显宽于按钮的无框空白安全声明区；底部右侧正好两个等宽空白矩形命令控件。路线不得侵入安全声明区。纸面内部没有水平页眉线、卡片、输入框、表格、滚动条或第二张纸。\n\n全画面禁止汉字、字母、数字、Logo、伪文字、段落横线、标签、印章字、签名和水印；页眉、双栏、安全声明与按钮内部完全干净。无人物、动物、工具按钮、第三个命令、评分、百分比、进度条、勾选、奖杯、庆祝、诊断或人格标签。\n\n使用细深青手绘墨线、半干水粉平涂和低对比纸纹；配色 #A8C3C7、#244C51、#5F7651、#4F8990、#F3F0E5、#272D2B，少量 #B4493E 与 #D6A648。无紫色、棕橙主导、单调米色、像素画、写实摄影、亮面 3D、动漫主视觉、厚涂模糊、霓虹、散景、装饰光球、重暗角、嵌套卡片或胶囊按钮。\n\n验收优先级：整张纸四边完整不裁切 > 一纸双栏与底部结构准确 > 组件计数 > 近似尺寸。尺寸允许约 12% 视觉误差，但纸面必须明显宽阔、底边可见、安全声明区足够长、两个命令等宽且全部在纸内。",
+  "prompt_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\prompts\\scene_TravelNoteView.txt",
+  "refs": [],
+  "requested_size": "1536x1024",
+  "returned_size": "1536x1024",
+  "crop_mode": "center_crop",
+  "crop_box": [
+    0,
+    80,
+    1536,
+    944
+  ],
+  "resize_filter": "LANCZOS",
+  "final_size": "1280x720",
+  "stretching": false,
+  "output_path": "E:\\Project\\nbti-journey\\.godotmaker\\asset-generation\\sources\\scene_TravelNoteView_source.png",
+  "response_text": "",
+  "pixel_check": {
+    "channel_range": 757,
+    "output_bytes": 1240734
+  }
+}

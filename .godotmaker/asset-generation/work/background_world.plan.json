@@ -1,0 +1,42 @@
+{
+  "unit_id": "background_world",
+  "unit_doc": ".agents/skills/gm-asset/references/production-units/background-map.md",
+  "provider_doc": ".godotmaker/asset-generation/providers/gpt-image-2-style-library.md",
+  "provider": "external:gpt-image-2-style-library",
+  "input_rows": ["journey_map_first_segment"],
+  "dependencies": ["foundation_judgment_reference", "screen_refs_outcome"],
+  "reference_images": [
+    "references/scene_JudgmentView.png",
+    "references/scene_TravelNoteView.png"
+  ],
+  "items": [
+    {
+      "asset_id": "journey_map_first_segment",
+      "family": "background",
+      "production_shape": "single_image",
+      "target_size": "1280x720",
+      "target_aspect": "16:9",
+      "prompt_path": ".godotmaker/asset-generation/prompts/journey_map_first_segment.txt",
+      "source_path": ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png",
+      "metadata_path": ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png.json",
+      "final_path": "assets/backgrounds/journey_map_first_segment.png",
+      "runtime_artifact": "single",
+      "manifest_entry_path": ".godotmaker/asset-generation/work/manifest-entries/journey_map_first_segment.json"
+    }
+  ],
+  "source_paths": [
+    ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png"
+  ],
+  "final_paths": ["assets/backgrounds/journey_map_first_segment.png"],
+  "prompt_paths": [
+    ".godotmaker/asset-generation/prompts/journey_map_first_segment.txt"
+  ],
+  "report_path": ".godotmaker/asset-generation/reports/background_world.json",
+  "manifest_entry_paths": [
+    ".godotmaker/asset-generation/work/manifest-entries/journey_map_first_segment.json"
+  ],
+  "runtime_artifacts": ["single"],
+  "metadata_paths": [
+    ".godotmaker/asset-generation/sources/journey_map_first_segment_source.png.json"
+  ]
+}

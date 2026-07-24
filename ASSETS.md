@@ -22,30 +22,30 @@ Their concrete runtime height is `45% viewport height / 324px`.
 
 | # | Tag | Name | Type | Size | Generation Params | File Path | Status |
 |---|-----|------|------|------|-------------------|-----------|--------|
-| 1 | v0.1.0 | journey_map_first_segment | background | 1280x720 | family=background; shape=single_image; scene=journey_map; text_safe=true | assets/backgrounds/journey_map_first_segment.png | MISSING |
-| 2 | v0.1.0 | scar_gate_far | background | 1280x720 | family=background; shape=single_image; scene=scar_gate; layer=far | assets/backgrounds/scar_gate_far.png | MISSING |
-| 3 | v0.1.0 | scar_gate_mid | background | 1280x720 RGBA | family=background; shape=single_image; scene=scar_gate; layer=middle; transparent=true | assets/backgrounds/scar_gate_mid.png | MISSING |
-| 4 | v0.1.0 | scar_gate_foreground | background | 1280x720 RGBA | family=background; shape=single_image; scene=scar_gate; layer=foreground; transparent=true | assets/backgrounds/scar_gate_foreground.png | MISSING |
-| 5 | v0.1.0 | azen_canonical | reference | full body, 1024x1536 | family=character_canonical; role=azen; use=static_narrative_guide | references/characters/azen_canonical.png | MISSING |
-| 6 | v0.1.0 | azen_neutral | portrait | 720x900 RGBA | family=character_portrait; role=azen; pose=neutral; derived_from=azen_canonical; use=narrative_display | assets/characters/azen_neutral.png | MISSING |
-| 7 | v0.1.0 | azen_method | portrait | 720x900 RGBA | family=character_portrait; role=azen; pose=method_intervention; derived_from=azen_canonical; use=narrative_display | assets/characters/azen_method.png | MISSING |
-| 8 | v0.1.0 | liqing_canonical | reference | full body, 1024x1536 | family=character_canonical; role=liqing; use=static_narrative_guide | references/characters/liqing_canonical.png | MISSING |
-| 9 | v0.1.0 | liqing_neutral | portrait | 720x900 RGBA | family=character_portrait; role=liqing; pose=neutral; derived_from=liqing_canonical; use=narrative_display | assets/characters/liqing_neutral.png | MISSING |
-| 10 | v0.1.0 | liqing_method | portrait | 720x900 RGBA | family=character_portrait; role=liqing; pose=method_intervention; derived_from=liqing_canonical; use=narrative_display | assets/characters/liqing_method.png | MISSING |
-| 11 | v0.1.0 | method_card_frame | ui | 520x720 RGBA | family=card_frame_source; component=shared_method_frame; direct_single=true | assets/ui/method_card_frame.png | MISSING |
-| 12 | v0.1.0 | wenxi_emblem | icon | 256x256 RGBA | family=card_component_sheet; component=wenxi_emblem; card=method | assets/cards/wenxi_emblem.png | MISSING |
-| 13 | v0.1.0 | yanhen_emblem | icon | 256x256 RGBA | family=card_component_sheet; component=yanhen_emblem; card=method | assets/cards/yanhen_emblem.png | MISSING |
-| 14 | v0.1.0 | scar_gate_stele | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=broken_warning_stele | assets/props/scar_gate_stele.png | MISSING |
-| 15 | v0.1.0 | scar_gate_ledger | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=old_route_ledger | assets/props/scar_gate_ledger.png | MISSING |
-| 16 | v0.1.0 | scar_gate_footprints | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=recent_footprints | assets/props/scar_gate_footprints.png | MISSING |
-| 17 | v0.1.0 | scar_gate_recarving | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=recarving_texture | assets/props/scar_gate_recarving.png | MISSING |
-| 18 | v0.1.0 | map_ui_atlas | ui | 1024x512 RGBA atlas | family=icon_pack; components=guide_nodes,scar_gate_node,current_marker,route_states; text_baked=false | assets/ui/map_ui_atlas.png | MISSING |
-| 19 | v0.1.0 | ui_panel_kit | ui | 1024x1024 RGBA atlas | family=ui_component_sheet; components=button,panel,focus,selected,disabled,divider; text_baked=false | assets/ui/ui_panel_kit.png | MISSING |
-| 20 | v0.1.0 | decision_stamp | icon | 256x256 RGBA | family=icon_pack; component=decision_stamp; no_reward_symbol=true | assets/ui/decision_stamp.png | MISSING |
-| 21 | v0.1.0 | travel_note_frame | ui | 1120x630 RGBA | family=panel_source; component=travel_note_frame; direct_single=true; text_baked=false | assets/ui/travel_note_frame.png | MISSING |
-| 22 | v0.1.0 | travel_note_route_motif | icon | 600x280 RGBA | family=icon_pack; component=route_motif; scene=scar_gate | assets/ui/travel_note_route_motif.png | MISSING |
-| 23 | v0.1.0 | pause_audio_icons | ui | 512x256 RGBA atlas | family=icon_pack; components=pause,continue,restart,title,mute,unmute; text_baked=false | assets/ui/pause_audio_icons.png | MISSING |
-| 24 | v0.1.0 | cjk_body_font | font | Simplified Chinese OTF/TTF | source=official_OFL_distribution; family=font; generated_image=false | assets/fonts/NotoSansSC-Regular.ttf | MISSING |
+| 1 | v0.1.0 | journey_map_first_segment | background | 1280x720 | family=background; shape=single_image; scene=journey_map; text_safe=true; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/journey_map_first_segment.json | assets/backgrounds/journey_map_first_segment.png | generated |
+| 2 | v0.1.0 | scar_gate_far | background | 1280x720 | family=background; shape=single_image; scene=scar_gate; layer=far; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_far.json | assets/backgrounds/scar_gate_far.png | generated |
+| 3 | v0.1.0 | scar_gate_mid | background | 1280x720 RGBA | family=background; shape=single_image; scene=scar_gate; layer=middle; transparent=true; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_mid.json | assets/backgrounds/scar_gate_mid.png | generated |
+| 4 | v0.1.0 | scar_gate_foreground | background | 1280x720 RGBA | family=background; shape=single_image; scene=scar_gate; layer=foreground; transparent=true; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_foreground.json | assets/backgrounds/scar_gate_foreground.png | generated |
+| 5 | v0.1.0 | azen_canonical | reference | full body, 1024x1536 | family=character_canonical; role=azen; use=static_narrative_guide; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/azen_canonical.json | references/characters/azen_canonical.png | generated |
+| 6 | v0.1.0 | azen_neutral | portrait | 720x900 RGBA | family=character_portrait; role=azen; pose=neutral; derived_from=azen_canonical; use=narrative_display; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/azen_neutral.json | assets/characters/azen_neutral.png | generated |
+| 7 | v0.1.0 | azen_method | portrait | 720x900 RGBA | family=character_portrait; role=azen; pose=method_intervention; derived_from=azen_canonical; use=narrative_display; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/azen_method.json | assets/characters/azen_method.png | generated |
+| 8 | v0.1.0 | liqing_canonical | reference | full body, 1024x1536 | family=character_canonical; role=liqing; use=static_narrative_guide; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/liqing_canonical.json | references/characters/liqing_canonical.png | generated |
+| 9 | v0.1.0 | liqing_neutral | portrait | 720x900 RGBA | family=character_portrait; role=liqing; pose=neutral; derived_from=liqing_canonical; use=narrative_display; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/liqing_neutral.json | assets/characters/liqing_neutral.png | generated |
+| 10 | v0.1.0 | liqing_method | portrait | 720x900 RGBA | family=character_portrait; role=liqing; pose=method_intervention; derived_from=liqing_canonical; use=narrative_display; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/liqing_method.json | assets/characters/liqing_method.png | generated |
+| 11 | v0.1.0 | method_card_frame | ui | 520x720 RGBA | family=card_frame_source; component=shared_method_frame; direct_single=true; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/method_card_frame.json | assets/ui/method_card_frame.png | generated |
+| 12 | v0.1.0 | wenxi_emblem | icon | 256x256 RGBA | family=card_component_sheet; component=wenxi_emblem; card=method; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/wenxi_emblem.json | assets/cards/wenxi_emblem.png | generated |
+| 13 | v0.1.0 | yanhen_emblem | icon | 256x256 RGBA | family=card_component_sheet; component=yanhen_emblem; card=method; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/yanhen_emblem.json | assets/cards/yanhen_emblem.png | generated |
+| 14 | v0.1.0 | scar_gate_stele | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=broken_warning_stele; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_stele.json | assets/props/scar_gate_stele.png | generated |
+| 15 | v0.1.0 | scar_gate_ledger | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=old_route_ledger; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_ledger.json | assets/props/scar_gate_ledger.png | generated |
+| 16 | v0.1.0 | scar_gate_footprints | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=recent_footprints; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_footprints.json | assets/props/scar_gate_footprints.png | generated |
+| 17 | v0.1.0 | scar_gate_recarving | prop | 512x512 RGBA | family=scene_prop_set; scene=scar_gate; component=recarving_texture; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/scar_gate_recarving.json | assets/props/scar_gate_recarving.png | generated |
+| 18 | v0.1.0 | map_ui_atlas | ui | 1024x512 RGBA atlas | family=icon_pack; components=guide_nodes,scar_gate_node,current_marker,route_states; text_baked=false; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/map_ui_atlas.json | assets/ui/map_ui_atlas.png | generated |
+| 19 | v0.1.0 | ui_panel_kit | ui | 1024x1024 RGBA atlas | family=ui_component_sheet; components=button,panel,focus,selected,disabled,divider; text_baked=false; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/ui_panel_kit.json | assets/ui/ui_panel_kit.png | generated |
+| 20 | v0.1.0 | decision_stamp | icon | 256x256 RGBA | family=icon_pack; component=decision_stamp; no_reward_symbol=true; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/decision_stamp.json | assets/ui/decision_stamp.png | generated |
+| 21 | v0.1.0 | travel_note_frame | ui | 1120x630 RGBA | family=panel_source; component=travel_note_frame; direct_single=true; text_baked=false; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/travel_note_frame.json | assets/ui/travel_note_frame.png | generated |
+| 22 | v0.1.0 | travel_note_route_motif | icon | 600x280 RGBA | family=icon_pack; component=route_motif; scene=scar_gate; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/travel_note_route_motif.json | assets/ui/travel_note_route_motif.png | generated |
+| 23 | v0.1.0 | pause_audio_icons | ui | 512x256 RGBA atlas | family=icon_pack; components=pause,continue,restart,title,mute,unmute; text_baked=false; manifest_entry=.godotmaker/asset-generation/work/manifest-entries/pause_audio_icons.json | assets/ui/pause_audio_icons.png | generated |
+| 24 | v0.1.0 | cjk_body_font | font | Simplified Chinese OTF/TTF | source=official_OFL_distribution; family=font; generated_image=false; provenance=.godotmaker/asset-generation/reports/font_cjk.provenance.json | assets/fonts/NotoSansSC-Regular.ttf | provided |
 
 ## Visual Asset Contract
 
@@ -92,13 +92,13 @@ selected runtime artifact and its manifest entry pass validation.
 
 | # | Tag | Name | Type | Duration | File Path | Status |
 |---|-----|------|----------|-----------|-----------|--------|
-| 1 | v0.1.0 | mountain_ambience_loop | music/ambience | 60-90s seamless loop | assets/audio/mountain_ambience_loop.ogg | MISSING |
-| 2 | v0.1.0 | node_select_sfx | sfx | 0.2-0.5s | assets/audio/node_select_sfx.wav | MISSING |
-| 3 | v0.1.0 | route_ink_sfx | sfx | 0.5-1.2s | assets/audio/route_ink_sfx.wav | MISSING |
-| 4 | v0.1.0 | method_reveal_sfx | sfx | 0.4-0.9s | assets/audio/method_reveal_sfx.wav | MISSING |
-| 5 | v0.1.0 | evidence_reveal_sfx | sfx | 0.3-0.8s | assets/audio/evidence_reveal_sfx.wav | MISSING |
-| 6 | v0.1.0 | decision_stamp_sfx | sfx | 0.2-0.5s | assets/audio/decision_stamp_sfx.wav | MISSING |
-| 7 | v0.1.0 | note_reveal_sfx | sfx | 0.4-1.0s | assets/audio/note_reveal_sfx.wav | MISSING |
+| 1 | v0.1.0 | mountain_ambience_loop | music/ambience | 60-90s seamless loop | assets/audio/mountain_ambience_loop.ogg | deferred |
+| 2 | v0.1.0 | node_select_sfx | sfx | 0.2-0.5s | assets/audio/node_select_sfx.wav | deferred |
+| 3 | v0.1.0 | route_ink_sfx | sfx | 0.5-1.2s | assets/audio/route_ink_sfx.wav | deferred |
+| 4 | v0.1.0 | method_reveal_sfx | sfx | 0.4-0.9s | assets/audio/method_reveal_sfx.wav | deferred |
+| 5 | v0.1.0 | evidence_reveal_sfx | sfx | 0.3-0.8s | assets/audio/evidence_reveal_sfx.wav | deferred |
+| 6 | v0.1.0 | decision_stamp_sfx | sfx | 0.2-0.5s | assets/audio/decision_stamp_sfx.wav | deferred |
+| 7 | v0.1.0 | note_reveal_sfx | sfx | 0.4-1.0s | assets/audio/note_reveal_sfx.wav | deferred |
 
 Audio should be original and programmatically authored where possible. It has
 no visual generation unit; `/gm-asset` may only mark a row `provided` when the
