@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "scenes": [
+    {
+      "scene_id": "scar_gate",
+      "title_key": "scene.scar_gate.title",
+      "title": "缺刻关",
+      "common_fact_key": "scene.scar_gate.common_fact",
+      "common_fact": "石碑残留警示，中段文字缺失；旧路簿记有一次失踪，但记录年份与碑体补刻痕并不完全一致。",
+      "conflict_key": "scene.scar_gate.conflict",
+      "conflict": "是否继续遵从一条来源与适用条件都不完整的旧警示。",
+      "action_labels": {
+        "obey_stop": "遵从止步",
+        "cross_carefully": "谨慎越关",
+        "defer_judgment": "暂不判断"
+      },
+      "acceptable_requirements": [
+        [
+          "inspect_assumption",
+          "test_scope_condition"
+        ],
+        [
+          "verify_trace",
+          "cross_check_sources"
+        ]
+      ]
+    }
+  ]
+}

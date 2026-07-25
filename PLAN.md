@@ -159,14 +159,15 @@ failure state, diagnosis, or correct answer.
 
 | # | Task | Status | Notes |
 |---|------|--------|-------|
-| R1 | 旅图路线墨迹的程序化显现 | pending | |
-| M01 | 方法/场景内容契约与能力覆盖匹配 | pending | |
-| M02 | ECS 旅程状态机与意图队列 | pending | |
-| M03 | 标题、序幕、旅图、引路人与获牌流程 | pending | |
-| M04 | 缺刻关共同事实与初始判断 | pending | |
-| M05 | 统一方法视角与两组固定内容 | pending | |
-| M06 | 再次判断、路线结果与落印反馈 | pending | |
-| M07 | 确定性单屏旅途留笺 | pending | |
-| M08 | 输入、焦点、暂停、重启与主静音 | pending | |
-| M09 | 视觉资产、中文排版与克制动效整合 | pending | |
-| M10 | 原创音频整合与 4 分钟内容预算 | pending | |
+| R1 | 旅图路线墨迹的程序化显现 | verified | 30/30 cumulative tests pass; normalized two-route geometry, monotonic reveal, one-shot completion, and reset-stable one-Line2D projection confirmed. |
+| M01 | 方法/场景内容契约与能力覆盖匹配 | verified | 12 unit tests pass; independent single-card coverage and no capability pooling confirmed. |
+| M02 | ECS 旅程状态机与意图队列 | verified | 24 unit tests pass; both routes reach travel_note, illegal transitions reject, and reset keeps one session/system. |
+| M03 | 标题、序幕、旅图、引路人与获牌流程 | verified | 153/153 cumulative tests pass; title-to-scar-gate entry, both guide routes, non-committing preselection, authoritative rewards, audio gesture unlock, and route checkpoint handoff confirmed. |
+| M04 | 缺刻关共同事实与初始判断 | verified | 52/52 cumulative tests pass; judgment intent ownership, replaceable preselection, immutable initial commit, next-step checkpoint handoff, and stable 720p projection confirmed. |
+| M05 | 统一方法视角与两组固定内容 | verified | 89/89 cumulative tests pass; exact authored copy, two-step activation/reveal, snapshot-only UI projection, and shared fixed method/evidence geometry confirmed for 问隙 and 验痕. |
+| M06 | 再次判断、路线结果与落印反馈 | verified | 115/115 cumulative tests pass; all 3x3 judgment combinations, immutable final commit, final-action-only routing, persistent neutral feedback, and fixed non-overlapping final layout confirmed. |
+| M07 | 确定性单屏旅途留笺 | verified | 132/132 cumulative tests pass; deterministic route snapshots, authoritative unchosen-guide resolution, fixed 1280x720 no-scroll projection, stable command focus, and restart/title intent handoff confirmed. |
+| M08 | 输入、焦点、暂停、重启与主静音 | verified | 174/174 cumulative tests pass in the integrated target; unified routing, paused-input isolation, confirmed resets, focus restoration, session mute, Godot import, and two-frame startup independently confirmed. |
+| M09 | 视觉资产、中文排版与克制动效整合 | verified | 79/79 focused and 185/185 cumulative tests pass; all seven views use final manifest assets, fixed Chinese typography, restrained state-driven motion, runtime screenshot VQA, and non-16:9 content-rect layout assertions. |
+| M10 | 原创音频整合与 4 分钟内容预算 | verified | 24/24 focused and 197/197 cumulative tests pass; gesture-gated procedural ambience, six semantic cue classes, repeated-snapshot/session deduplication, pause ducking, master mute, and a strict record-only `<240000 ms` active-time probe are integrated through the real main path. |
+| M11 | 修复完成态同实体返回标题时的计时重置 | verified | 8/8 timing, 26/26 focused, and 199/199 cumulative tests pass; `title` resets a finished probe before terminal-state guards, and the same entity can start a fresh run with cleared records and one completion signal per run. |

@@ -110,7 +110,7 @@ accepted.
 
 | Asset / unit | Tag | Tool | Cost | Notes |
 |--------------|-----|------|------|-------|
-| All v0.1.0 visual units | v0.1.0 | native Codex image generation | $0.00 | Local project originals; actual claim reports are authoritative |
+| All v0.1.0 visual units | v0.1.0 | external:gpt-image-2-style-library / gpt-image-2 | $0.00 | Generated through `.godotmaker/asset-generation/tools/generate_landscape.py`; provider metadata and claim reports are authoritative |
 | Font | v0.1.0 | official OFL distribution | $0.00 | Preserve license text with the file |
 | Audio | v0.1.0 | programmatic/original | $0.00 | No external stock dependency planned |
 | **Total** | - | | **$0.00** | |

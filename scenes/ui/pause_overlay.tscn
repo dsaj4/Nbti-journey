@@ -1,0 +1,244 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/pause_overlay.gd" id="1_overlay"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui_panel_kit.png" id="2_panel_atlas"]
+[ext_resource type="Texture2D" path="res://assets/ui/pause_audio_icons.png" id="3_icon_atlas"]
+[ext_resource type="FontFile" path="res://assets/fonts/NotoSansSC-Regular.ttf" id="4_font"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_panel_surface"]
+atlas = ExtResource("2_panel_atlas")
+region = Rect2(368, 179, 314, 319)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_button_surface"]
+atlas = ExtResource("2_panel_atlas")
+region = Rect2(20, 276, 325, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_focus_frame"]
+atlas = ExtResource("2_panel_atlas")
+region = Rect2(709, 188, 296, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_disabled_surface"]
+atlas = ExtResource("2_panel_atlas")
+region = Rect2(333, 614, 319, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_continue"]
+atlas = ExtResource("3_icon_atlas")
+region = Rect2(215, 12, 84, 99)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_restart"]
+atlas = ExtResource("3_icon_atlas")
+region = Rect2(353, 6, 96, 109)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_return_title"]
+atlas = ExtResource("3_icon_atlas")
+region = Rect2(59, 140, 103, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mute"]
+atlas = ExtResource("3_icon_atlas")
+region = Rect2(209, 142, 93, 102)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_button"]
+texture = SubResource("AtlasTexture_button_surface")
+texture_margin_left = 24.0
+texture_margin_top = 24.0
+texture_margin_right = 24.0
+texture_margin_bottom = 24.0
+content_margin_left = 18.0
+content_margin_top = 8.0
+content_margin_right = 18.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_focus"]
+texture = SubResource("AtlasTexture_focus_frame")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+draw_center = false
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_disabled"]
+texture = SubResource("AtlasTexture_disabled_surface")
+texture_margin_left = 28.0
+texture_margin_top = 28.0
+texture_margin_right = 48.0
+texture_margin_bottom = 42.0
+
+[sub_resource type="Theme" id="Theme_pause"]
+default_font = ExtResource("4_font")
+default_font_size = 20
+Button/colors/font_color = Color(0.105882, 0.172549, 0.164706, 1)
+Button/colors/font_focus_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/colors/font_hover_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/colors/font_pressed_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/font_sizes/font_size = 20
+Button/styles/disabled = SubResource("StyleBoxTexture_disabled")
+Button/styles/focus = SubResource("StyleBoxTexture_focus")
+Button/styles/hover = SubResource("StyleBoxTexture_button")
+Button/styles/normal = SubResource("StyleBoxTexture_button")
+Button/styles/pressed = SubResource("StyleBoxTexture_button")
+
+[node name="PauseOverlay" type="Control"]
+visible = false
+custom_minimum_size = Vector2(1280, 720)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 0
+script = ExtResource("1_overlay")
+
+[node name="Veil" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(1280, 720)
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 0
+color = Color(0.0470588, 0.0588235, 0.054902, 0.76)
+
+[node name="PauseModal" type="Control" parent="."]
+custom_minimum_size = Vector2(560, 300)
+layout_mode = 0
+offset_left = 360.0
+offset_top = 210.0
+offset_right = 920.0
+offset_bottom = 510.0
+mouse_filter = 0
+theme = SubResource("Theme_pause")
+
+[node name="ModalSurface" type="NinePatchRect" parent="PauseModal"]
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 300.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_panel_surface")
+patch_margin_left = 28
+patch_margin_top = 28
+patch_margin_right = 28
+patch_margin_bottom = 28
+
+[node name="NormalContent" type="Control" parent="PauseModal"]
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 220.0
+mouse_filter = 2
+
+[node name="ContinueButton" type="Button" parent="PauseModal/NormalContent"]
+custom_minimum_size = Vector2(360, 52)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 20.0
+offset_right = 460.0
+offset_bottom = 72.0
+tooltip_text = "继续旅途"
+accessibility_name = "继续旅途"
+icon = SubResource("AtlasTexture_continue")
+expand_icon = true
+icon_max_width = 32
+text = "继续旅途"
+
+[node name="RestartButton" type="Button" parent="PauseModal/NormalContent"]
+custom_minimum_size = Vector2(360, 52)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 84.0
+offset_right = 460.0
+offset_bottom = 136.0
+tooltip_text = "重新开始"
+accessibility_name = "重新开始"
+icon = SubResource("AtlasTexture_restart")
+expand_icon = true
+icon_max_width = 32
+text = "重新开始"
+
+[node name="ReturnTitleButton" type="Button" parent="PauseModal/NormalContent"]
+custom_minimum_size = Vector2(360, 52)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 148.0
+offset_right = 460.0
+offset_bottom = 200.0
+tooltip_text = "返回标题"
+accessibility_name = "返回标题"
+icon = SubResource("AtlasTexture_return_title")
+expand_icon = true
+icon_max_width = 32
+text = "返回标题"
+
+[node name="ConfirmationContent" type="Control" parent="PauseModal"]
+visible = false
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 220.0
+mouse_filter = 2
+
+[node name="ConfirmationRegion" type="Control" parent="PauseModal/ConfirmationContent"]
+custom_minimum_size = Vector2(480, 180)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 28.0
+offset_right = 520.0
+offset_bottom = 208.0
+mouse_filter = 2
+
+[node name="WarningLabel" type="Label" parent="PauseModal/ConfirmationContent/ConfirmationRegion"]
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 84.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.105882, 0.172549, 0.164706, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 20
+text = "重新开始会清除本次路线与判断。是否继续？"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CancelButton" type="Button" parent="PauseModal/ConfirmationContent/ConfirmationRegion"]
+custom_minimum_size = Vector2(180, 52)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 112.0
+offset_right = 200.0
+offset_bottom = 164.0
+tooltip_text = "取消重新开始"
+accessibility_name = "取消重新开始"
+text = "取消"
+
+[node name="ConfirmRestartButton" type="Button" parent="PauseModal/ConfirmationContent/ConfirmationRegion"]
+custom_minimum_size = Vector2(240, 52)
+layout_mode = 0
+offset_left = 220.0
+offset_top = 112.0
+offset_right = 460.0
+offset_bottom = 164.0
+tooltip_text = "确认重新开始"
+accessibility_name = "确认重新开始"
+icon = SubResource("AtlasTexture_restart")
+expand_icon = true
+icon_max_width = 30
+text = "确认重新开始"
+
+[node name="MuteButton" type="Button" parent="PauseModal"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 232.0
+offset_right = 148.0
+offset_bottom = 280.0
+tooltip_text = "静音"
+accessibility_name = "静音"
+icon = SubResource("AtlasTexture_mute")
+expand_icon = true
+
+[node name="MuteLabel" type="Label" parent="PauseModal"]
+layout_mode = 0
+offset_left = 162.0
+offset_top = 232.0
+offset_right = 460.0
+offset_bottom = 280.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.105882, 0.172549, 0.164706, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 20
+text = "有声"
+vertical_alignment = 1

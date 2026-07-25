@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "method_scene_copy": [
+    {
+      "copy_key": "method_scene.scar_gate.wenxi",
+      "method_id": "wenxi",
+      "scene_id": "scar_gate",
+      "reason_key": "method_scene.scar_gate.wenxi.reason",
+      "reason": "问隙可以处理缺刻关，因为它能检查这条残缺警示依赖的前提，以及警示是否仍适用于现在。",
+      "observation_key": "method_scene.scar_gate.wenxi.observation",
+      "observation": "残文没有说明警示针对哪些旅人、什么季节以及持续多久；把它解释为“所有人始终不得通行”包含了尚未验证的扩展。",
+      "question_key": "method_scene.scar_gate.wenxi.question",
+      "question": "“这条警示若要适用于今天，哪些条件必须仍然成立？”"
+    },
+    {
+      "copy_key": "method_scene.scar_gate.yanhen",
+      "method_id": "yanhen",
+      "scene_id": "scar_gate",
+      "reason_key": "method_scene.scar_gate.yanhen.reason",
+      "reason": "验痕可以处理缺刻关，因为它能核对碑文、路簿与路面留下的痕迹，找出记录之间的一致与缺口。",
+      "observation_key": "method_scene.scar_gate.yanhen.observation",
+      "observation": "碑文存在不同时期补刻；路簿只记录失踪结果，没有记录原因；近期路面仍有人通过，但没有留下安全结果。",
+      "question_key": "method_scene.scar_gate.yanhen.question",
+      "question": "“哪些现场痕迹真正支持或削弱了这条警示？”"
+    }
+  ]
+}

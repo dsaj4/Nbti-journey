@@ -1,0 +1,185 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/choice_commit_control.gd" id="1_choice"]
+[ext_resource type="FontFile" path="res://assets/fonts/NotoSansSC-Regular.ttf" id="2_font"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui_panel_kit.png" id="3_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_button_surface"]
+atlas = ExtResource("3_atlas")
+region = Rect2(20, 276, 325, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_focus_frame"]
+atlas = ExtResource("3_atlas")
+region = Rect2(709, 188, 296, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_selected_frame"]
+atlas = ExtResource("3_atlas")
+region = Rect2(39, 542, 259, 301)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_disabled_surface"]
+atlas = ExtResource("3_atlas")
+region = Rect2(333, 614, 319, 202)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_button_surface"]
+texture = SubResource("AtlasTexture_button_surface")
+texture_margin_left = 24.0
+texture_margin_top = 24.0
+texture_margin_right = 24.0
+texture_margin_bottom = 24.0
+content_margin_left = 24.0
+content_margin_top = 8.0
+content_margin_right = 24.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_focus_frame"]
+texture = SubResource("AtlasTexture_focus_frame")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+draw_center = false
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_disabled_surface"]
+texture = SubResource("AtlasTexture_disabled_surface")
+texture_margin_left = 28.0
+texture_margin_top = 28.0
+texture_margin_right = 48.0
+texture_margin_bottom = 42.0
+content_margin_left = 24.0
+content_margin_top = 8.0
+content_margin_right = 24.0
+content_margin_bottom = 8.0
+
+[sub_resource type="Theme" id="Theme_choice"]
+default_font = ExtResource("2_font")
+default_font_size = 22
+Button/colors/font_color = Color(0.105882, 0.172549, 0.164706, 1)
+Button/colors/font_disabled_color = Color(0.180392, 0.219608, 0.211765, 0.72)
+Button/colors/font_focus_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/colors/font_hover_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/colors/font_outline_color = Color(0.941176, 0.917647, 0.835294, 0.9)
+Button/colors/font_pressed_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/constants/outline_size = 1
+Button/font_sizes/font_size = 22
+Button/styles/disabled = SubResource("StyleBoxTexture_disabled_surface")
+Button/styles/focus = SubResource("StyleBoxTexture_focus_frame")
+Button/styles/hover = SubResource("StyleBoxTexture_button_surface")
+Button/styles/normal = SubResource("StyleBoxTexture_button_surface")
+Button/styles/pressed = SubResource("StyleBoxTexture_button_surface")
+
+[node name="ChoiceCommitControl" type="Control"]
+custom_minimum_size = Vector2(500, 260)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 500.0
+offset_bottom = 260.0
+theme = SubResource("Theme_choice")
+script = ExtResource("1_choice")
+
+[node name="ChoiceGroup" type="Control" parent="."]
+custom_minimum_size = Vector2(500, 188)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 188.0
+mouse_filter = 2
+
+[node name="ObeyStopButton" type="Button" parent="ChoiceGroup"]
+custom_minimum_size = Vector2(500, 52)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 52.0
+focus_neighbor_top = NodePath("../../CommitButton")
+focus_neighbor_bottom = NodePath("../CrossCarefullyButton")
+focus_next = NodePath("../CrossCarefullyButton")
+focus_previous = NodePath("../../CommitButton")
+focus_mode = 2
+alignment = 0
+
+[node name="SelectedFrame" type="NinePatchRect" parent="ChoiceGroup/ObeyStopButton"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_selected_frame")
+patch_margin_left = 34
+patch_margin_top = 26
+patch_margin_right = 34
+patch_margin_bottom = 38
+draw_center = false
+
+[node name="CrossCarefullyButton" type="Button" parent="ChoiceGroup"]
+custom_minimum_size = Vector2(500, 52)
+layout_mode = 0
+offset_top = 68.0
+offset_right = 500.0
+offset_bottom = 120.0
+focus_neighbor_top = NodePath("../ObeyStopButton")
+focus_neighbor_bottom = NodePath("../DeferJudgmentButton")
+focus_next = NodePath("../DeferJudgmentButton")
+focus_previous = NodePath("../ObeyStopButton")
+focus_mode = 2
+alignment = 0
+
+[node name="SelectedFrame" type="NinePatchRect" parent="ChoiceGroup/CrossCarefullyButton"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_selected_frame")
+patch_margin_left = 34
+patch_margin_top = 26
+patch_margin_right = 34
+patch_margin_bottom = 38
+draw_center = false
+
+[node name="DeferJudgmentButton" type="Button" parent="ChoiceGroup"]
+custom_minimum_size = Vector2(500, 52)
+layout_mode = 0
+offset_top = 136.0
+offset_right = 500.0
+offset_bottom = 188.0
+focus_neighbor_top = NodePath("../CrossCarefullyButton")
+focus_neighbor_bottom = NodePath("../../CommitButton")
+focus_next = NodePath("../../CommitButton")
+focus_previous = NodePath("../CrossCarefullyButton")
+focus_mode = 2
+alignment = 0
+
+[node name="SelectedFrame" type="NinePatchRect" parent="ChoiceGroup/DeferJudgmentButton"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_selected_frame")
+patch_margin_left = 34
+patch_margin_top = 26
+patch_margin_right = 34
+patch_margin_bottom = 38
+draw_center = false
+
+[node name="CommitButton" type="Button" parent="."]
+custom_minimum_size = Vector2(220, 52)
+layout_mode = 0
+offset_left = 140.0
+offset_top = 208.0
+offset_right = 360.0
+offset_bottom = 260.0
+focus_neighbor_top = NodePath("ChoiceGroup/DeferJudgmentButton")
+focus_neighbor_bottom = NodePath("ChoiceGroup/ObeyStopButton")
+focus_next = NodePath("ChoiceGroup/ObeyStopButton")
+focus_previous = NodePath("ChoiceGroup/DeferJudgmentButton")
+focus_mode = 2
+disabled = true
+text = "落印"

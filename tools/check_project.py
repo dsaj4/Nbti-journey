@@ -452,7 +452,7 @@ def check_plan(project_dir: Path, result: CheckResult):
         if "Task Status" in content or "Status" in content:
             # Count tasks with status markers
             status_markers = re.findall(
-                r"\|\s*(?:pending|in_progress|completed|failed|done|skip)\s*\|",
+                r"\|\s*(?:pending|in_progress|completed|verified|failed|done|skip)\s*\|",
                 content, re.IGNORECASE
             )
             if status_markers:

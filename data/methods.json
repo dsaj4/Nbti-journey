@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "methods": [
+    {
+      "method_id": "wenxi",
+      "title_key": "method.wenxi.title",
+      "title": "问隙",
+      "guide_id": "azen",
+      "guide_name_key": "guide.azen.name",
+      "guide_name": "阿岑",
+      "prompt_key": "method.wenxi.prompt",
+      "prompt": "“这个判断要成立，哪件事必须先是真的？”",
+      "blind_spot_key": "method.wenxi.blind_spot",
+      "blind_spot": "能发现前提缺口，但不能单独证明事实真伪，也不自动比较各方代价",
+      "capabilities": [
+        "inspect_assumption",
+        "test_scope_condition"
+      ]
+    },
+    {
+      "method_id": "yanhen",
+      "title_key": "method.yanhen.title",
+      "title": "验痕",
+      "guide_id": "liqing",
+      "guide_name_key": "guide.liqing.name",
+      "guide_name": "砾青",
+      "prompt_key": "method.yanhen.prompt",
+      "prompt": "“现场留下了什么可以被再次核对的痕迹？”",
+      "blind_spot_key": "method.yanhen.blind_spot",
+      "blind_spot": "能提高事实可信度，但事实本身不替玩家决定价值取舍",
+      "capabilities": [
+        "verify_trace",
+        "cross_check_sources"
+      ]
+    }
+  ]
+}

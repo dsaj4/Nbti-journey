@@ -1,5 +1,6 @@
-[gd_scene format=3]
+[gd_scene load_steps=2 format=3]
 
-[node name="GameWorld" type="Node2D"]
+[ext_resource type="Script" path="res://scripts/ecs/game_world.gd" id="1_game_world"]
 
-[node name="Camera" type="Camera2D" parent="."]
+[node name="GameWorld" type="Node"]
+script = ExtResource("1_game_world")

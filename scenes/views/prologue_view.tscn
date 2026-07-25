@@ -1,0 +1,162 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/prologue_view.gd" id="1_view"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/journey_map_first_segment.png" id="2_background"]
+[ext_resource type="Texture2D" path="res://assets/ui/travel_note_frame.png" id="3_frame"]
+[ext_resource type="FontFile" path="res://assets/fonts/NotoSansSC-Regular.ttf" id="4_font"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui_panel_kit.png" id="5_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_button_surface"]
+atlas = ExtResource("5_atlas")
+region = Rect2(20, 276, 325, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_focus_frame"]
+atlas = ExtResource("5_atlas")
+region = Rect2(709, 188, 296, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_disabled_surface"]
+atlas = ExtResource("5_atlas")
+region = Rect2(333, 614, 319, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_divider"]
+atlas = ExtResource("5_atlas")
+region = Rect2(675, 702, 330, 18)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_button_surface"]
+texture = SubResource("AtlasTexture_button_surface")
+texture_margin_left = 24.0
+texture_margin_top = 24.0
+texture_margin_right = 24.0
+texture_margin_bottom = 24.0
+content_margin_left = 20.0
+content_margin_top = 8.0
+content_margin_right = 20.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_focus_frame"]
+texture = SubResource("AtlasTexture_focus_frame")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+draw_center = false
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_disabled_surface"]
+texture = SubResource("AtlasTexture_disabled_surface")
+texture_margin_left = 28.0
+texture_margin_top = 28.0
+texture_margin_right = 48.0
+texture_margin_bottom = 42.0
+content_margin_left = 20.0
+content_margin_top = 8.0
+content_margin_right = 20.0
+content_margin_bottom = 8.0
+
+[sub_resource type="Theme" id="Theme_prologue"]
+default_font = ExtResource("4_font")
+default_font_size = 20
+Label/colors/font_color = Color(0.0862745, 0.14902, 0.141176, 1)
+Button/colors/font_color = Color(0.105882, 0.172549, 0.164706, 1)
+Button/colors/font_disabled_color = Color(0.180392, 0.219608, 0.211765, 0.72)
+Button/colors/font_focus_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/colors/font_hover_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/colors/font_pressed_color = Color(0.0627451, 0.14902, 0.14902, 1)
+Button/font_sizes/font_size = 22
+Button/styles/normal = SubResource("StyleBoxTexture_button_surface")
+Button/styles/hover = SubResource("StyleBoxTexture_button_surface")
+Button/styles/pressed = SubResource("StyleBoxTexture_button_surface")
+Button/styles/focus = SubResource("StyleBoxTexture_focus_frame")
+Button/styles/disabled = SubResource("StyleBoxTexture_disabled_surface")
+
+[node name="PrologueView" type="Control"]
+visible = false
+custom_minimum_size = Vector2(1280, 720)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+theme = SubResource("Theme_prologue")
+script = ExtResource("1_view")
+
+[node name="Landscape" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("2_background")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Veil" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0.835294, 0.847059, 0.768627, 0.24)
+
+[node name="NoteFrame" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(720, 430)
+layout_mode = 0
+offset_left = 280.0
+offset_top = 72.0
+offset_right = 1000.0
+offset_bottom = 502.0
+mouse_filter = 2
+texture = ExtResource("3_frame")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NarrativeBody" type="Label" parent="."]
+custom_minimum_size = Vector2(260, 270)
+layout_mode = 0
+offset_left = 350.0
+offset_top = 128.0
+offset_right = 610.0
+offset_bottom = 398.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressMarks" type="Control" parent="."]
+custom_minimum_size = Vector2(72, 12)
+layout_mode = 0
+offset_left = 604.0
+offset_top = 522.0
+offset_right = 676.0
+offset_bottom = 534.0
+mouse_filter = 2
+
+[node name="MarkOne" type="TextureRect" parent="ProgressMarks"]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 12.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_divider")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MarkTwo" type="TextureRect" parent="ProgressMarks"]
+layout_mode = 0
+offset_left = 40.0
+offset_right = 72.0
+offset_bottom = 12.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_divider")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ContinueButton" type="Button" parent="."]
+custom_minimum_size = Vector2(220, 52)
+layout_mode = 0
+offset_left = 530.0
+offset_top = 566.0
+offset_right = 750.0
+offset_bottom = 618.0
+focus_neighbor_top = NodePath(".")
+focus_neighbor_bottom = NodePath(".")
+focus_next = NodePath(".")
+focus_previous = NodePath(".")
+mouse_default_cursor_shape = 2
+text = "继续"

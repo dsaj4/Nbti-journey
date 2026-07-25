@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/evidence_reveal_layer.gd" id="1_evidence"]
+
+[node name="EvidenceRevealLayer" type="Control"]
+visible = false
+custom_minimum_size = Vector2(420, 260)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 420.0
+offset_bottom = 260.0
+mouse_filter = 2
+script = ExtResource("1_evidence")
+
+[node name="PrimaryEvidence" type="TextureRect" parent="."]
+layout_mode = 0
+offset_top = 20.0
+offset_right = 200.0
+offset_bottom = 240.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SecondaryEvidence" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 20.0
+offset_right = 420.0
+offset_bottom = 240.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
