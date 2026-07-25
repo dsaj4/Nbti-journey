@@ -1,0 +1,420 @@
+{
+  "tag": "v0.1.0",
+  "result": "reject",
+  "playable_closed_loop": {
+    "builds_clean": true,
+    "boots_main_scene": true,
+    "playable_unit_coverage": false,
+    "completion_fail_or_exit_reached": true
+  },
+  "playable_unit": {
+    "result": "fail",
+    "rows": {
+      "v0.1.0-M1": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M1_route_and_method.py",
+        "evidence": [
+          "Both Azen/Wenxi and Liqing/Yanhen routes independently reach scar_gate_initial with exactly one route-correct method.",
+          "e2e/screenshots/scene_JourneyMapView_route/frame_002.png",
+          "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_002.png"
+        ]
+      },
+      "v0.1.0-M2": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M2_eligibility_coverage.py",
+        "evidence": [
+          "Each single method independently opens the shared Scar Gate through capability coverage and preserves the route-specific reason."
+        ]
+      },
+      "v0.1.0-M3": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M3_initial_judgment.py",
+        "evidence": [
+          "Commit is disabled before preselection; explicit commit freezes the authored initial action and advances through normal play.",
+          "e2e/screenshots/scene_JudgmentView.png"
+        ]
+      },
+      "v0.1.0-M4": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M4_method_lens.py",
+        "evidence": [
+          "Both methods use the same interaction template while revealing distinct authored reasons, observations, questions, and evidence props.",
+          "e2e/screenshots/scene_JudgmentView_evidence/frame_001.png",
+          "e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_001.png"
+        ]
+      },
+      "v0.1.0-M5": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M5_final_judgment.py",
+        "evidence": [
+          "Keep and change paths both generate neutral natural-language feedback and reach the note without score or failure state.",
+          "e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
+        ]
+      },
+      "v0.1.0-M6": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M6_travel_note.py",
+        "evidence": [
+          "The note fields match each played route and both restart and return-title commands clear the session through normal UI actions.",
+          "e2e/screenshots/scene_TravelNoteView.png",
+          "The 1024x768 host request produced e2e/screenshots/scene_TravelNoteView_1024x768.png as a 1024x576 Godot content-area PNG; all note content remains complete and unclipped."
+        ]
+      },
+      "v0.1.0-M7": {
+        "result": "fail",
+        "test": "e2e/test_v0_1_0_M7_input_lifecycle.py",
+        "evidence": [
+          "Keyboard focus, Escape lifecycle, pointer controls, pause isolation, restart confirmation, mute, refresh reset, and 44px targets pass.",
+          "observed_gap: godot-e2e 1.3.0 exposes key/action/mouse commands only, so a real InputEventScreenTouch full journey is not proven.",
+          "requested_test_interface: add a bounded debug-safe simulate_screen_touch(x, y, pressed, index=0) interface that constructs InputEventScreenTouch and routes it through normal Godot input handling."
+        ]
+      },
+      "v0.1.0-M8": {
+        "result": "pass",
+        "test": "e2e/test_v0_1_0_M8_feedback_and_timing.py",
+        "evidence": [
+          "The complete feedback chain reaches the travel note in under 240 seconds and records every required audio cue after the first gesture.",
+          "Dynamic frame hashes differ for route ink, node breathing, fog/light, evidence reveal, seal feedback, and note reveal.",
+          "e2e/screenshots/scene_JourneyMapView_route/frame_002.png",
+          "e2e/screenshots/scene_TravelNoteView/frame_002.png"
+        ]
+      }
+    }
+  },
+  "tag_mechanics": {
+    "v0.1.0-M1": "pass",
+    "v0.1.0-M2": "pass",
+    "v0.1.0-M3": "pass",
+    "v0.1.0-M4": "pass",
+    "v0.1.0-M5": "pass",
+    "v0.1.0-M6": "pass",
+    "v0.1.0-M7": "fail",
+    "v0.1.0-M8": "pass"
+  },
+  "inherited_mechanics": {},
+  "visual_checks": {
+    "Main": {
+      "screenshot": "e2e/screenshots/scene_Main.png",
+      "captures": ["e2e/screenshots/scene_Main.png"],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "Visual binding preflight passed; the active TitleView is the only visible primary view.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T18:58:37Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": ["e2e/screenshots/scene_Main.png"],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify exactly one coherent primary view inside the complete SafeCanvas with no crop, blank area, debug layer, or unrelated visual system.",
+          "verdict": "pass",
+          "output_summary": "One complete TitleView occupies the 1280x720 SafeCanvas without blocking visual defects."
+        }
+      ]
+    },
+    "GameWorld": {
+      "screenshot": "e2e/screenshots/scene_GameWorld.png",
+      "captures": ["e2e/screenshots/scene_GameWorld.png"],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "GameWorld correctly contributes no independent visual layer.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T18:58:37Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": ["e2e/screenshots/scene_GameWorld.png"],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify the non-visual ECS host adds no duplicate layer, debug artifact, placeholder, or unintended asset.",
+          "verdict": "pass",
+          "output_summary": "GameWorld contributes no distinguishable visual layer or artifact."
+        }
+      ]
+    },
+    "TitleView": {
+      "screenshot": "e2e/screenshots/scene_TitleView.png",
+      "captures": ["e2e/screenshots/scene_TitleView.png"],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "Binding preflight passed; title, Slogan, landscape, command, tools, and version are complete with isolated atlas regions.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T18:58:37Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": ["e2e/screenshots/scene_TitleView.png"],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify game identity, exact Slogan, mountain route, start command, persistent tools, version, readable Chinese, and isolated atlas regions.",
+          "verdict": "pass",
+          "output_summary": "The first screen clearly presents the game identity, route landscape, and required commands without blocking defects or atlas leakage."
+        }
+      ]
+    },
+    "PrologueView": {
+      "screenshot": "e2e/screenshots/scene_PrologueView.png",
+      "captures": [
+        "e2e/screenshots/scene_PrologueView.png",
+        "e2e/screenshots/scene_PrologueView_beat_2.png"
+      ],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "warning",
+      "notes": "Narrative, layout, commands, and atlas use pass. The two specified ink progress marks are present in the scene contract but are not visually discernible in either capture.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T19:01:54Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_PrologueView.png",
+            "e2e/screenshots/scene_PrologueView_beat_2.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify two short invitation beats, one paper surface, landscape continuity, two ink progress marks, final map command, persistent tools, readable Chinese, and isolated atlas regions.",
+          "verdict": "warning",
+          "output_summary": "Core narrative, layout, and asset presentation pass; the specified pair of progress marks is not visibly present."
+        }
+      ]
+    },
+    "JourneyMapView": {
+      "screenshot": "e2e/screenshots/scene_JourneyMapView.png",
+      "captures": [
+        "e2e/screenshots/scene_JourneyMapView.png",
+        "e2e/screenshots/scene_JourneyMapView/frame_000.png",
+        "e2e/screenshots/scene_JourneyMapView/frame_001.png",
+        "e2e/screenshots/scene_JourneyMapView/frame_002.png",
+        "e2e/screenshots/scene_JourneyMapView_route/frame_000.png",
+        "e2e/screenshots/scene_JourneyMapView_route/frame_001.png",
+        "e2e/screenshots/scene_JourneyMapView_route/frame_002.png",
+        "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_000.png",
+        "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_001.png",
+        "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_002.png"
+      ],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "Binding preflight passed. The first call exposed a capture-timing gap; deterministic completion frames were added and a second real VQA call confirmed both routes attach to Scar Gate. No atlas sheet is exposed.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T19:01:54Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_JourneyMapView.png",
+            "e2e/screenshots/scene_JourneyMapView/frame_000.png",
+            "e2e/screenshots/scene_JourneyMapView/frame_001.png",
+            "e2e/screenshots/scene_JourneyMapView/frame_002.png",
+            "e2e/screenshots/scene_JourneyMapView_route/frame_000.png",
+            "e2e/screenshots/scene_JourneyMapView_route/frame_001.png",
+            "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_000.png",
+            "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_001.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify informed choices, one method per route, route ink reaching the shared gate, stable motion, readable Chinese, and isolated atlas regions.",
+          "verdict": "fail",
+          "output_summary": "Candidate and method states are coherent, but no supplied route frame visibly connects either selected route to Scar Gate."
+        },
+        {
+          "ts": "2026-07-25T19:10:42Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_JourneyMapView.png",
+            "e2e/screenshots/scene_JourneyMapView/frame_000.png",
+            "e2e/screenshots/scene_JourneyMapView/frame_001.png",
+            "e2e/screenshots/scene_JourneyMapView/frame_002.png",
+            "e2e/screenshots/scene_JourneyMapView_route/frame_000.png",
+            "e2e/screenshots/scene_JourneyMapView_route/frame_001.png",
+            "e2e/screenshots/scene_JourneyMapView_route/frame_002.png",
+            "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_000.png",
+            "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_001.png",
+            "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_002.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; re-check deterministic completion frames for both routes reaching the open Scar Gate, stable labels and controls, and atlas isolation.",
+          "verdict": "pass",
+          "output_summary": "The new completion frames visibly connect both route variants to the open gate, resolving the previous M8 evidence gap without introducing visual defects."
+        }
+      ]
+    },
+    "GuideEncounterView": {
+      "screenshot": "e2e/screenshots/scene_GuideEncounterView.png",
+      "captures": [
+        "e2e/screenshots/scene_GuideEncounterView.png",
+        "e2e/screenshots/scene_GuideEncounterView_method.png",
+        "e2e/screenshots/scene_GuideEncounterView_liqing.png",
+        "e2e/screenshots/scene_GuideEncounterView_liqing_method.png"
+      ],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "warning",
+      "notes": "Both guides, poses, cards, emblems, commands, and atlas regions pass. The selected route is not visually retained in the encounter background as required by the scene contract.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T19:01:54Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_GuideEncounterView.png",
+            "e2e/screenshots/scene_GuideEncounterView_method.png",
+            "e2e/screenshots/scene_GuideEncounterView_liqing.png",
+            "e2e/screenshots/scene_GuideEncounterView_liqing_method.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify the route-correct guide, matching poses, one shared-layout method card, selected route context, readable Chinese, and isolated atlas regions.",
+          "verdict": "warning",
+          "output_summary": "Both guide and method variants satisfy the main visual contract; the selected route is not visibly retained in the encounter background."
+        }
+      ]
+    },
+    "JudgmentView": {
+      "screenshot": "e2e/screenshots/scene_JudgmentView.png",
+      "captures": [
+        "e2e/screenshots/scene_JudgmentView.png",
+        "e2e/screenshots/scene_JudgmentView_method_reason.png",
+        "e2e/screenshots/scene_JudgmentView_final.png",
+        "e2e/screenshots/scene_JudgmentView_yanhen_reason.png",
+        "e2e/screenshots/scene_JudgmentView_yanhen_final.png",
+        "e2e/screenshots/scene_JudgmentView_atmosphere/frame_000.png",
+        "e2e/screenshots/scene_JudgmentView_atmosphere/frame_001.png",
+        "e2e/screenshots/scene_JudgmentView_atmosphere/frame_002.png",
+        "e2e/screenshots/scene_JudgmentView_atmosphere/frame_003.png",
+        "e2e/screenshots/scene_JudgmentView_evidence/frame_000.png",
+        "e2e/screenshots/scene_JudgmentView_evidence/frame_001.png",
+        "e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_000.png",
+        "e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_001.png",
+        "e2e/screenshots/scene_JudgmentView_feedback/frame_000.png",
+        "e2e/screenshots/scene_JudgmentView_feedback/frame_001.png",
+        "e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
+      ],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "All current-tag bindings and atlas-region checks pass for initial, both method, evidence, final, atmosphere, and feedback states.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T19:02:50Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_JudgmentView.png",
+            "e2e/screenshots/scene_JudgmentView_method_reason.png",
+            "e2e/screenshots/scene_JudgmentView_final.png",
+            "e2e/screenshots/scene_JudgmentView_yanhen_reason.png",
+            "e2e/screenshots/scene_JudgmentView_yanhen_final.png",
+            "e2e/screenshots/scene_JudgmentView_atmosphere/frame_000.png",
+            "e2e/screenshots/scene_JudgmentView_atmosphere/frame_001.png",
+            "e2e/screenshots/scene_JudgmentView_atmosphere/frame_002.png",
+            "e2e/screenshots/scene_JudgmentView_atmosphere/frame_003.png",
+            "e2e/screenshots/scene_JudgmentView_evidence/frame_000.png",
+            "e2e/screenshots/scene_JudgmentView_evidence/frame_001.png",
+            "e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_000.png",
+            "e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_001.png",
+            "e2e/screenshots/scene_JudgmentView_feedback/frame_000.png",
+            "e2e/screenshots/scene_JudgmentView_feedback/frame_001.png",
+            "e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify initial facts and actions, both method reasons and evidence pairs, retained context, neutral final feedback, restrained motion, readable Chinese, and isolated atlas regions.",
+          "verdict": "pass",
+          "output_summary": "Both methods, evidence reveals, atmospheric motion, and neutral seal feedback are complete with no blocking visual defect or atlas leakage."
+        }
+      ]
+    },
+    "TravelNoteView": {
+      "screenshot": "e2e/screenshots/scene_TravelNoteView.png",
+      "captures": [
+        "e2e/screenshots/scene_TravelNoteView.png",
+        "e2e/screenshots/scene_TravelNoteView_1024x768.png",
+        "e2e/screenshots/scene_TravelNoteView/frame_000.png",
+        "e2e/screenshots/scene_TravelNoteView/frame_001.png",
+        "e2e/screenshots/scene_TravelNoteView/frame_002.png"
+      ],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "All note fields, route motif, safety copy, commands, and atlas regions pass. The non-16:9 host request yields a 1024x576 content-area PNG, and that content is complete without crop.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T19:02:50Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_TravelNoteView.png",
+            "e2e/screenshots/scene_TravelNoteView_1024x768.png",
+            "e2e/screenshots/scene_TravelNoteView/frame_000.png",
+            "e2e/screenshots/scene_TravelNoteView/frame_001.png",
+            "e2e/screenshots/scene_TravelNoteView/frame_002.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify every required note field, both route branches, full safety statement, both commands, stable reveal, non-16:9 completeness, readable Chinese, and isolated atlas regions.",
+          "verdict": "pass",
+          "output_summary": "Standard canvas and 1024x576 content-area captures show the complete single-page note with stable reveal and no crop, placeholder, scoring language, or atlas misuse."
+        }
+      ]
+    },
+    "PauseOverlay": {
+      "screenshot": "e2e/screenshots/scene_PauseOverlay.png",
+      "captures": [
+        "e2e/screenshots/scene_PauseOverlay.png",
+        "e2e/screenshots/scene_PauseOverlay_muted.png",
+        "e2e/screenshots/scene_PauseOverlay_restart_confirmation.png"
+      ],
+      "vqa_log": "e2e/screenshots/vqa.log",
+      "result": "pass",
+      "notes": "The initial call requested missing visible states; normal, muted, and confirmation captures were added and the second call passed. E2E separately proves input blocking, focus restoration, and reset semantics.",
+      "vqa_calls": [
+        {
+          "ts": "2026-07-25T19:02:50Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": ["e2e/screenshots/scene_PauseOverlay.png"],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; verify one compact modal, full neutral veil, normal commands, audio state, readable Chinese, fixed bounds, no nested card, and isolated atlas regions.",
+          "verdict": "warning",
+          "output_summary": "Normal pause layout passes, but one static image does not show restart confirmation or the second mute state."
+        },
+        {
+          "ts": "2026-07-25T19:14:45Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "e2e/screenshots/scene_PauseOverlay.png",
+            "e2e/screenshots/scene_PauseOverlay_muted.png",
+            "e2e/screenshots/scene_PauseOverlay_restart_confirmation.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Visible state only; re-check normal, muted, and restart-confirmation states for fixed bounds, content replacement, readable warning and commands, distinct mute state, and isolated atlas regions.",
+          "verdict": "pass",
+          "output_summary": "All three visible states retain one fixed modal; mute is distinct and confirmation replaces normal content with no clipping, nesting, or atlas leakage."
+        }
+      ]
+    }
+  },
+  "phase4_review": [
+    {"category": "scene_readability", "verdict": "ok"},
+    {"category": "method_scene_independence", "verdict": "ok"},
+    {"category": "judgment_clarity_and_tone", "verdict": "ok"},
+    {"category": "pacing_and_feedback", "verdict": "ok"},
+    {"category": "input_coverage", "verdict": "issue: a complete journey driven by real InputEventScreenTouch events is not yet proven"}
+  ],
+  "e2e_tests": {"total": 16, "passed": 16, "failed": 0},
+  "orphan_tests": [],
+  "gameplay_issues": [
+    "A complete journey driven by real InputEventScreenTouch events is not yet proven."
+  ],
+  "critical_issues": [
+    "[v0.1.0-M7] The horizontal screen-touch journey is an unproven mandatory input path; godot-e2e 1.3.0 has no screen-touch command and the game exposes no bounded E2E-safe touch injection interface."
+  ],
+  "major_issues": [
+    "PrologueView's two required ink progress marks are not visually discernible in either authored beat capture.",
+    "GuideEncounterView does not visibly retain the selected route over its map background as required by the scene contract."
+  ],
+  "minor_issues": []
+}

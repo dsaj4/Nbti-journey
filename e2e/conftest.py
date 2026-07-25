@@ -13,7 +13,7 @@ def _read_godot_path():
             for line in f:
                 line = line.split("#", 1)[0].strip()
                 if line.startswith("godot_path:"):
-                    value = line.split(":", 1)[1].strip().strip(""'")
+                    value = line.split(":", 1)[1].strip().strip("\"'")
                     return value or None
     except OSError:
         return None
