@@ -82,6 +82,30 @@ static func simulate_visible_points(
 	return visible
 
 
+static func origin_to_guide_points(
+	route_id: StringName,
+	map_size: Vector2
+) -> PackedVector2Array:
+	if map_size.x <= 0.0 or map_size.y <= 0.0:
+		return PackedVector2Array()
+
+	var guide_point: Vector2
+	match route_id:
+		AZEN_ROUTE_ID:
+			guide_point = AZEN_GUIDE
+		LIQING_ROUTE_ID:
+			guide_point = LIQING_GUIDE
+		_:
+			return PackedVector2Array()
+
+	var selected_points := PackedVector2Array()
+	for point in _normalized_route_points(route_id):
+		selected_points.append(Vector2(point.x * map_size.x, point.y * map_size.y))
+		if point.is_equal_approx(guide_point):
+			return selected_points
+	return PackedVector2Array()
+
+
 static func _scaled_route_points(
 	route_id: StringName,
 	map_size: Vector2

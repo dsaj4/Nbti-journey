@@ -242,6 +242,43 @@ func test_route_geometry_shares_origin_merge_and_gate_exactly() -> void:
 			)
 
 
+func test_origin_to_guide_points_are_exact_canonical_route_prefixes() -> void:
+	for map_size in MAP_SIZES:
+		for route_id in ROUTE_IDS:
+			var full_route := RouteInkPresenter.simulate_visible_points(
+				route_id,
+				1.0,
+				map_size
+			)
+			var segment := RouteInkPresenter.origin_to_guide_points(
+				route_id,
+				map_size
+			)
+			var guide := (
+				RouteInkPresenter.AZEN_GUIDE
+				if route_id == RouteInkPresenter.AZEN_ROUTE_ID
+				else RouteInkPresenter.LIQING_GUIDE
+			)
+			var guide_index := _find_point(full_route, _scale(guide, map_size))
+
+			assert_bool(guide_index > 0).is_true()
+			assert_int(segment.size()).is_equal(guide_index + 1)
+			for index in segment.size():
+				_assert_vector_approx(segment[index], full_route[index])
+
+
+func test_origin_to_guide_points_clear_for_unknown_routes_and_invalid_bounds() -> void:
+	for invalid_size in [Vector2.ZERO, Vector2(-1.0, 504.0), Vector2(1280.0, -1.0)]:
+		assert_int(RouteInkPresenter.origin_to_guide_points(
+			RouteInkPresenter.AZEN_ROUTE_ID,
+			invalid_size
+		).size()).is_equal(0)
+	assert_int(RouteInkPresenter.origin_to_guide_points(
+		&"unknown_route",
+		MAP_SIZES[0]
+	).size()).is_equal(0)
+
+
 func test_visible_points_clamp_unknown_routes_and_presenter_reuses_one_line() -> void:
 	var map_size := MAP_SIZES[0] as Vector2
 	var below_zero := RouteInkPresenter.simulate_visible_points(

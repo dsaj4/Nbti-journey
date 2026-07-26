@@ -45,6 +45,27 @@
 - **Reason:** The current scene and runtime-created unmute icon bind exact named `AtlasTexture` regions whose coordinates match the generated metadata, and tests expose those bindings. Loading immutable atlas JSON at runtime would add scope without changing visible or interactive behavior; retain the drift risk for a later asset-binding automation pass.
 - **Citation:** `memory/presentation.md` "Atlas usage" gotcha and `ASSETS.md` row `pause_audio_icons`.
 
+### 2026-07-26T02:27:36Z - v0.1.0 - touch authorization regression coverage
+- **Finding:** Both authorization cases override the production predicate with hard-coded results. The rejection test remains green if the real `OS.get_cmdline_user_args().has("--e2e")` guard is weakened. Add exact and near-miss argument coverage through a pure predicate or a subprocess launched with and without `--e2e`.
+- **Severity:** minor
+- **Decision:** SKIP
+- **Reason:** C1 intentionally keeps the production guard as one direct OS-argument check and independently verifies its exact source shape. The next Evaluator round launches through godot-e2e with real `--e2e` arguments and will exercise the enabled production predicate; adding a second parsing abstraction now would only support this unit test.
+- **Citation:** `GAP.md` C1/G1 and `memory/input_lifecycle.md` "v0.1.0 Fixgap: Screen-Touch Test Boundary".
+
+### 2026-07-26T02:27:36Z - v0.1.0 - progress-mark rendered regression coverage
+- **Finding:** The progress-mark regression test asserts self-reported shape names and alpha, but never observes the draw signal or rendered output. Removing the draw connection or style-box calls would leave it green. Add a small rendered-pixel/mask comparison between both beats or equivalent observable draw coverage.
+- **Severity:** minor
+- **Decision:** SKIP
+- **Reason:** J1 already has worker and independent runtime-native VQA over both live rendered beats, while unit tests own deterministic geometry and state semantics. A pixel-mask unit assertion would duplicate the visual gate and couple tests to anti-aliasing details.
+- **Citation:** `GAP.md` J1 and `memory/presentation.md` "v0.1.0 Fixgap: Persistent Visual State".
+
+### 2026-07-26T02:27:36Z - v0.1.0 - guide-route predicate isolation coverage
+- **Finding:** The invalid-pairing test changes both `route_id` and `method_ids`, so it cannot independently catch removal of known route/guide consistency or one-method validation. Add one invalid snapshot per predicate; also cover a same-instance switch between both valid routes.
+- **Severity:** minor
+- **Decision:** SKIP
+- **Reason:** J2's shipped behavior is already covered across both committed routes, encounter/reward phases, unknown phases/routes, invalid clearing, canonical geometry, and independent four-state VQA. Same-session route switching is not a legal journey transition, so the suggested cases are useful future hardening rather than a current behavior gap.
+- **Citation:** `GAP.md` J2 and `memory/route_ink.md` "v0.1.0 Fixgap: Canonical Route Prefixes".
+
 ## Component Design Decisions
 
 - **EligibilitySnapshot**: eligibility evaluates each held method independently; presentation copy is looked up only after capability coverage succeeds and can never grant access.

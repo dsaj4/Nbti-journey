@@ -4,6 +4,7 @@ extends Control
 signal checkpoint_requested(event: Dictionary)
 
 const CANVAS_SIZE := Vector2(1280, 720)
+const ROUTE_MAP_SIZE := Vector2(1280, 504)
 const BACKGROUND_PATH := "res://assets/backgrounds/journey_map_first_segment.png"
 const FONT_PATH := "res://assets/fonts/NotoSansSC-Regular.ttf"
 const ATLAS_PATH := "res://assets/ui/ui_panel_kit.png"
@@ -24,6 +25,8 @@ const ENCOUNTER_COPY := {
 const NODE_PATHS := {
 	"landscape": ^"Landscape",
 	"veil": ^"Veil",
+	"route_layer": ^"RouteLayer",
+	"route_ink": ^"RouteLayer/RouteInk",
 	"identity": ^"GuideIdentity",
 	"guide_art": ^"GuideArt",
 	"copy": ^"EncounterCopy",
@@ -33,6 +36,8 @@ const NODE_PATHS := {
 
 @onready var _landscape: TextureRect = $Landscape
 @onready var _veil: ColorRect = $Veil
+@onready var _route_layer: Control = $RouteLayer
+@onready var _route_ink: Line2D = $RouteLayer/RouteInk
 @onready var _identity: Label = $GuideIdentity
 @onready var _guide_art: TextureRect = $GuideArt
 @onready var _encounter_copy: Label = $EncounterCopy
@@ -106,6 +111,7 @@ func get_content_layout_snapshot() -> Dictionary:
 			"route_id": _route_id,
 			"method_ids": _method_ids.duplicate(),
 			"guide_visible": _guide_art.visible,
+			"route_visible": _route_ink.visible,
 			"method_card_visible": _method_card.visible,
 			"continue_disabled": _continue_button.disabled,
 			"repository_ready": _repository != null,
@@ -115,12 +121,14 @@ func get_content_layout_snapshot() -> Dictionary:
 			"canvas": Rect2(Vector2.ZERO, CANVAS_SIZE),
 			"landscape": _rect_relative_to_root(_landscape),
 			"veil": _rect_relative_to_root(_veil),
+			"route_layer": _rect_relative_to_root(_route_layer),
 			"identity": _rect_relative_to_root(_identity),
 			"guide_art": _rect_relative_to_root(_guide_art),
 			"copy": _rect_relative_to_root(_encounter_copy),
 			"method_card": _rect_relative_to_root(_method_card),
 			"continue": _rect_relative_to_root(_continue_button),
 		},
+		"route_points": _route_ink.points.duplicate(),
 		"resource_paths": {
 			"background": _texture_path(_landscape),
 			"guide_art": _guide_art_path if _valid else "",
@@ -202,6 +210,13 @@ func _resolve_projection() -> void:
 
 
 func _render_projection() -> void:
+	var route_points := (
+		RouteInkPresenter.origin_to_guide_points(_route_id, ROUTE_MAP_SIZE)
+		if _valid
+		else PackedVector2Array()
+	)
+	_route_ink.points = route_points
+	_route_ink.visible = route_points.size() > 1
 	_guide_art.visible = _valid
 	_guide_art.texture = load(_guide_art_path) as Texture2D if _valid else null
 	_identity.text = (

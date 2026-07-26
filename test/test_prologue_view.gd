@@ -98,6 +98,58 @@ func test_each_beat_continue_emits_one_exact_advance_and_no_third_beat() -> void
 		assert_bool(sources.contains(forbidden)).is_false()
 
 
+func test_progress_marks_remain_present_visible_and_geometry_stable_on_both_beats() -> void:
+	var view := _make_view()
+	var marks := view.get_node("ProgressMarks") as Control
+	var mark_one := view.get_node("ProgressMarks/MarkOne") as TextureRect
+	var mark_two := view.get_node("ProgressMarks/MarkTwo") as TextureRect
+
+	view.apply_snapshot({"phase_id": &"prologue_1"})
+	var first := view.get_content_layout_snapshot()
+	view.apply_snapshot({"phase_id": &"prologue_2"})
+	var second := view.get_content_layout_snapshot()
+
+	assert_int(marks.get_child_count()).is_equal(2)
+	assert_int(first["progress_marks"]["count"]).is_equal(2)
+	assert_int(second["progress_marks"]["count"]).is_equal(2)
+	assert_bool(first["progress_marks"]["mark_one_visible"]).is_true()
+	assert_bool(first["progress_marks"]["mark_two_visible"]).is_true()
+	assert_bool(second["progress_marks"]["mark_one_visible"]).is_true()
+	assert_bool(second["progress_marks"]["mark_two_visible"]).is_true()
+	assert_bool(first["layout"]["marks"] == Rect2(604, 522, 72, 12)).is_true()
+	assert_bool(first["layout"]["mark_one"] == Rect2(604, 522, 32, 12)).is_true()
+	assert_bool(first["layout"]["mark_two"] == Rect2(644, 522, 32, 12)).is_true()
+	assert_bool(first["layout"] == second["layout"]).is_true()
+	for mark in [mark_one, mark_two]:
+		var atlas_texture := mark.texture as AtlasTexture
+		assert_that(atlas_texture).is_not_null()
+		assert_bool(atlas_texture.region == Rect2(675, 702, 330, 18)).is_true()
+
+
+func test_progress_mark_states_use_opaque_shape_encoding_on_each_beat() -> void:
+	var view := _make_view()
+	var mark_one := view.get_node("ProgressMarks/MarkOne") as TextureRect
+	var mark_two := view.get_node("ProgressMarks/MarkTwo") as TextureRect
+
+	view.apply_snapshot({"phase_id": &"prologue_1"})
+	var first := view.get_content_layout_snapshot()["progress_marks"] as Dictionary
+	view.apply_snapshot({"phase_id": &"prologue_2"})
+	var second := view.get_content_layout_snapshot()["progress_marks"] as Dictionary
+
+	assert_bool(first["states"] == [&"current", &"upcoming"]).is_true()
+	assert_bool(
+		first["shape_encodings"] == [&"outline_with_center_bar", &"outline_only"]
+	).is_true()
+	assert_bool(second["states"] == [&"completed", &"current"]).is_true()
+	assert_bool(
+		second["shape_encodings"] == [&"solid_fill", &"outline_with_center_bar"]
+	).is_true()
+	assert_int(first["outline_width"]).is_equal(2)
+	assert_bool(first["current_bar"] == Rect2(6, 4, 20, 4)).is_true()
+	assert_float(mark_one.modulate.a).is_equal(1.0)
+	assert_float(mark_two.modulate.a).is_equal(1.0)
+
+
 func _make_view() -> PrologueView:
 	var view := auto_free(VIEW_SCENE.instantiate()) as PrologueView
 	add_child(view)

@@ -37,3 +37,9 @@ presenter and forwarding `route_completed` as the flow checkpoint.
 ## Open Issues
 
 - M03 still needs to connect the route presenter and checkpoint to the playable map flow.
+
+## v0.1.0 Fixgap: Canonical Route Prefixes
+
+- `RouteInkPresenter.origin_to_guide_points()` exposes the scaled canonical prefix from the common origin through the committed guide node. Encounter views consume this API instead of copying route coordinates.
+- Invalid route IDs and non-positive map bounds return an empty point set, allowing presentation reset to hide stale ink deterministically.
+- Independent tests verify both prefixes are exact subsets of the full normalized routes at every supported map size.

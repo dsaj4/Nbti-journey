@@ -34,3 +34,9 @@ GameWorld uses zero delta while paused so lifecycle intents continue through the
 ## Open Issues
 
 - M09 owns the final visible wording and three-viewport placement of persistent pause/audio tools.
+
+## v0.1.0 Fixgap: Screen-Touch Test Boundary
+
+- `JourneyMain.simulate_screen_touch()` is the single evaluator-facing touch seam. Production authorization reads `OS.get_cmdline_user_args()` for `--e2e`; rejected and malformed calls never reach the viewport.
+- Accepted calls construct `InputEventScreenTouch` with position, pressed state, index, and window ID, then use `Viewport.push_input()` so `_input`, `gui_input`, button handling, the router, and ECS flow remain the real path.
+- Independent verification passed the full `209/209` unit suite. The Evaluator still owns the final title-to-note journey driven only by press/release touch pairs.

@@ -90,6 +90,24 @@ offset_bottom = 720.0
 mouse_filter = 2
 color = Color(0.85098, 0.858824, 0.792157, 0.34)
 
+[node name="RouteLayer" type="Control" parent="."]
+clip_contents = true
+custom_minimum_size = Vector2(1280, 504)
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 504.0
+mouse_filter = 2
+focus_mode = 0
+
+[node name="RouteInk" type="Line2D" parent="RouteLayer"]
+visible = false
+width = 8.0
+default_color = Color(0.545098, 0.117647, 0.0784314, 0.92)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
 [node name="GuideIdentity" type="Label" parent="."]
 custom_minimum_size = Vector2(420, 74)
 layout_mode = 0

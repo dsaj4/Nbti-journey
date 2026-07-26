@@ -3,6 +3,30 @@ extends GdUnitTestSuite
 const MAIN_SCENE := preload("res://scenes/main.tscn")
 
 
+class E2EEnabledJourneyMain:
+	extends JourneyMain
+
+	func _is_e2e_touch_injection_enabled() -> bool:
+		return true
+
+
+class E2EDisabledJourneyMain:
+	extends JourneyMain
+
+	func _is_e2e_touch_injection_enabled() -> bool:
+		return false
+
+
+class ScreenTouchInputCapture:
+	extends Node
+
+	var events: Array[InputEventScreenTouch] = []
+
+	func _input(event: InputEvent) -> void:
+		if event is InputEventScreenTouch:
+			events.append(event)
+
+
 func after_test() -> void:
 	if ECS.world != null:
 		ECS.set("world", null)
@@ -68,6 +92,86 @@ func test_main_keep_aspect_policy_centers_canvas_in_required_viewports() -> void
 		JourneyMain.content_rect_for_viewport(Vector2(1280, 720))
 		== Rect2(0, 0, 1280, 720)
 	).is_true()
+
+
+func test_simulate_screen_touch_forwards_exact_events_through_viewport_chain() -> void:
+	var main := _make_main(E2EEnabledJourneyMain)
+	var capture := ScreenTouchInputCapture.new()
+	main.add_child(capture)
+	var start_button := main.get_node(
+		"SafeCanvas/Views/TitleView/StartButton"
+	) as Button
+	var gui_events: Array[InputEventScreenTouch] = []
+	start_button.gui_input.connect(
+		func(event: InputEvent) -> void:
+			if event is InputEventScreenTouch:
+				gui_events.append(event)
+	)
+	var touch_position := start_button.get_global_rect().get_center()
+
+	assert_bool(main.simulate_screen_touch(
+		touch_position.x, touch_position.y, true, 3
+	)).is_true()
+	assert_bool(main.simulate_screen_touch(
+		touch_position.x, touch_position.y, false, 3
+	)).is_true()
+	await get_tree().process_frame
+
+	assert_int(capture.events.size()).is_equal(2)
+	assert_int(gui_events.size()).is_equal(2)
+	for event_index in capture.events.size():
+		var event := capture.events[event_index]
+		assert_bool(event is InputEventScreenTouch).is_true()
+		assert_bool(event.position == touch_position).is_true()
+		assert_int(event.index).is_equal(3)
+		assert_bool(event.pressed).is_equal(event_index == 0)
+		assert_int(event.window_id).is_equal(main.get_window().get_window_id())
+	assert_str(String(
+		main.get_projection_snapshot()["snapshot"]["phase_id"]
+	)).is_equal("prologue_1")
+
+
+func test_simulate_screen_touch_rejects_production_use_without_dispatch() -> void:
+	var main := _make_main(E2EDisabledJourneyMain)
+	var capture := ScreenTouchInputCapture.new()
+	main.add_child(capture)
+	var start_button := main.get_node(
+		"SafeCanvas/Views/TitleView/StartButton"
+	) as Button
+	var touch_position := start_button.get_global_rect().get_center()
+	var gui_event_count := 0
+	start_button.gui_input.connect(
+		func(event: InputEvent) -> void:
+			if event is InputEventScreenTouch:
+				gui_event_count += 1
+	)
+
+	assert_bool(main.simulate_screen_touch(
+		touch_position.x, touch_position.y, true
+	)).is_false()
+	assert_bool(main.simulate_screen_touch(
+		touch_position.x, touch_position.y, false
+	)).is_false()
+	await get_tree().process_frame
+
+	assert_int(capture.events.size()).is_equal(0)
+	assert_int(gui_event_count).is_equal(0)
+	assert_str(String(
+		main.get_projection_snapshot()["snapshot"]["phase_id"]
+	)).is_equal("title")
+
+
+func test_simulate_screen_touch_rejects_invalid_numeric_input() -> void:
+	var main := _make_main(E2EEnabledJourneyMain)
+	var capture := ScreenTouchInputCapture.new()
+	main.add_child(capture)
+
+	assert_bool(main.simulate_screen_touch(NAN, 10.0, true)).is_false()
+	assert_bool(main.simulate_screen_touch(10.0, INF, true)).is_false()
+	assert_bool(main.simulate_screen_touch(10.0, 20.0, true, -1)).is_false()
+	await get_tree().process_frame
+
+	assert_int(capture.events.size()).is_equal(0)
 
 
 func test_both_routes_use_real_view_commands_and_auto_enter_judgment() -> void:
@@ -363,8 +467,11 @@ func test_main_source_uses_public_world_interfaces_without_component_access() ->
 	)).is_true()
 
 
-func _make_main() -> JourneyMain:
-	var main := auto_free(MAIN_SCENE.instantiate()) as JourneyMain
+func _make_main(script_override: Script = null) -> JourneyMain:
+	var instance := MAIN_SCENE.instantiate()
+	if script_override != null:
+		instance.set_script(script_override)
+	var main := auto_free(instance) as JourneyMain
 	add_child(main)
 	main.set_process(false)
 	main.get_game_world().set_process(false)

@@ -38,3 +38,9 @@
 
 - Independent Evaluator screenshots and current-tag E2E scenarios are still required before release verification.
 - Audio feedback and the record-only journey timing probe belong to M10 and are intentionally separate from visual presentation.
+
+## v0.1.0 Fixgap: Persistent Visual State
+
+- Prologue progress uses three opaque structural encodings inside the existing fixed rectangles: outline-only for upcoming, outline plus center bar for current, and solid fill for completed. Both beats retain identical geometry.
+- Guide encounters now retain the committed origin-to-guide route segment behind guide, copy, card, and commands. The line ignores mouse/focus input and clears on invalid snapshots.
+- Worker and independent native VQA both passed the two prologue states and all four guide/phase variants without adding or regenerating assets. The external `gpt-image-2-style-library -> gpt-image-2` provider lock remains authoritative for future visual material.

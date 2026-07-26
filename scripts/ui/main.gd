@@ -124,6 +124,30 @@ func simulate_start() -> Dictionary:
 	return get_projection_snapshot()
 
 
+func simulate_screen_touch(
+	x: float,
+	y: float,
+	pressed: bool,
+	index: int = 0
+) -> bool:
+	if not _is_e2e_touch_injection_enabled():
+		return false
+	if not is_finite(x) or not is_finite(y) or index < 0:
+		return false
+	if not is_inside_tree():
+		return false
+	var viewport := get_viewport()
+	if viewport == null:
+		return false
+	var event := InputEventScreenTouch.new()
+	event.window_id = get_window().get_window_id()
+	event.position = Vector2(x, y)
+	event.pressed = pressed
+	event.index = index
+	viewport.push_input(event, true)
+	return true
+
+
 func simulate_advance_prologue() -> Dictionary:
 	_prologue_view.simulate_continue()
 	return get_projection_snapshot()
@@ -388,6 +412,10 @@ func _prepare_tool_textures() -> void:
 	_unmute_texture = AtlasTexture.new()
 	_unmute_texture.atlas = _mute_texture.atlas
 	_unmute_texture.region = ICON_REGIONS["unmute"]
+
+
+func _is_e2e_touch_injection_enabled() -> bool:
+	return OS.get_cmdline_user_args().has("--e2e")
 
 
 static func _view_id_for_phase(phase_id: StringName) -> StringName:

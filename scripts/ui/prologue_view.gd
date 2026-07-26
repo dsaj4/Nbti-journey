@@ -8,6 +8,11 @@ const BACKGROUND_PATH := "res://assets/backgrounds/journey_map_first_segment.png
 const FRAME_PATH := "res://assets/ui/travel_note_frame.png"
 const FONT_PATH := "res://assets/fonts/NotoSansSC-Regular.ttf"
 const ATLAS_PATH := "res://assets/ui/ui_panel_kit.png"
+const MARK_INK_COLOR := Color(0.055, 0.18, 0.17, 1.0)
+const MARK_PAPER_COLOR := Color(0.94, 0.925, 0.84, 1.0)
+const MARK_OUTLINE_WIDTH := 2
+const MARK_CORNER_RADIUS := 2
+const MARK_CURRENT_BAR_RECT := Rect2(6, 4, 20, 4)
 const FIRST_BEAT := "归灯古道仍在雾后。"
 const SECOND_BEAT := "去看看前人为何止步，再决定你要给下一位旅人留下怎样的路标。"
 const NODE_PATHS := {
@@ -17,6 +22,12 @@ const NODE_PATHS := {
 	"body": ^"NarrativeBody",
 	"marks": ^"ProgressMarks",
 	"continue": ^"ContinueButton",
+}
+
+enum ProgressMarkState {
+	UPCOMING,
+	CURRENT,
+	COMPLETED,
 }
 
 @onready var _landscape: TextureRect = $Landscape
@@ -32,9 +43,16 @@ var _phase_id: StringName = &""
 var _beat_index := 0
 var _active := false
 var _focus_pending := false
+var _mark_one_state := ProgressMarkState.UPCOMING
+var _mark_two_state := ProgressMarkState.UPCOMING
+var _mark_outline_style: StyleBoxFlat
+var _mark_solid_style: StyleBoxFlat
+var _mark_current_bar_style: StyleBoxFlat
 
 
 func _ready() -> void:
+	_configure_progress_mark_styles()
+	_marks.draw.connect(_draw_progress_marks)
 	_continue_button.pressed.connect(_on_continue_pressed)
 	_render_projection()
 
@@ -70,6 +88,21 @@ func get_content_layout_snapshot() -> Dictionary:
 			"beat_index": _beat_index,
 			"continue_disabled": _continue_button.disabled,
 			"continue_focus_mode": _continue_button.focus_mode,
+		},
+		"progress_marks": {
+			"count": _marks.get_child_count(),
+			"states": [
+				_progress_mark_state_name(_mark_one_state),
+				_progress_mark_state_name(_mark_two_state),
+			],
+			"shape_encodings": [
+				_progress_mark_shape_name(_mark_one_state),
+				_progress_mark_shape_name(_mark_two_state),
+			],
+			"mark_one_visible": _marks.visible and _mark_one.visible,
+			"mark_two_visible": _marks.visible and _mark_two.visible,
+			"outline_width": MARK_OUTLINE_WIDTH,
+			"current_bar": MARK_CURRENT_BAR_RECT,
 		},
 		"layout": {
 			"canvas": Rect2(Vector2.ZERO, CANVAS_SIZE),
@@ -119,11 +152,53 @@ func _render_projection() -> void:
 	_continue_button.focus_mode = (
 		Control.FOCUS_ALL if _active else Control.FOCUS_NONE
 	)
-	_mark_one.modulate = Color.WHITE if _beat_index == 1 else Color(1, 1, 1, 0.45)
-	_mark_two.modulate = Color.WHITE if _beat_index == 2 else Color(1, 1, 1, 0.45)
+	_mark_one_state = ProgressMarkState.COMPLETED if _beat_index == 2 else (
+		ProgressMarkState.CURRENT if _beat_index == 1 else ProgressMarkState.UPCOMING
+	)
+	_mark_two_state = (
+		ProgressMarkState.CURRENT if _beat_index == 2 else ProgressMarkState.UPCOMING
+	)
+	_mark_one.modulate = Color.WHITE
+	_mark_two.modulate = Color.WHITE
+	_marks.queue_redraw()
 	if _focus_pending:
 		_focus_pending = false
 		call_deferred("_grab_initial_focus")
+
+
+func _configure_progress_mark_styles() -> void:
+	_mark_outline_style = _make_progress_mark_style(
+		MARK_PAPER_COLOR,
+		MARK_OUTLINE_WIDTH
+	)
+	_mark_solid_style = _make_progress_mark_style(
+		MARK_INK_COLOR,
+		MARK_OUTLINE_WIDTH
+	)
+	_mark_current_bar_style = _make_progress_mark_style(MARK_INK_COLOR, 0)
+
+
+func _draw_progress_marks() -> void:
+	_draw_progress_mark(_mark_one, _mark_one_state)
+	_draw_progress_mark(_mark_two, _mark_two_state)
+
+
+func _draw_progress_mark(mark: TextureRect, state: int) -> void:
+	var mark_rect := Rect2(mark.position, mark.size)
+	match state:
+		ProgressMarkState.COMPLETED:
+			_marks.draw_style_box(_mark_solid_style, mark_rect)
+		ProgressMarkState.CURRENT:
+			_marks.draw_style_box(_mark_outline_style, mark_rect)
+			_marks.draw_style_box(
+				_mark_current_bar_style,
+				Rect2(
+					mark_rect.position + MARK_CURRENT_BAR_RECT.position,
+					MARK_CURRENT_BAR_RECT.size
+				)
+			)
+		_:
+			_marks.draw_style_box(_mark_outline_style, mark_rect)
 
 
 func _grab_initial_focus() -> void:
@@ -154,6 +229,44 @@ static func _button_atlas_path(button: Button) -> String:
 	if atlas_texture == null or atlas_texture.atlas == null:
 		return ""
 	return atlas_texture.atlas.resource_path
+
+
+static func _make_progress_mark_style(
+	fill_color: Color,
+	border_width: int
+) -> StyleBoxFlat:
+	var style := StyleBoxFlat.new()
+	style.bg_color = fill_color
+	style.border_color = MARK_INK_COLOR
+	style.border_width_left = border_width
+	style.border_width_top = border_width
+	style.border_width_right = border_width
+	style.border_width_bottom = border_width
+	style.corner_radius_top_left = MARK_CORNER_RADIUS
+	style.corner_radius_top_right = MARK_CORNER_RADIUS
+	style.corner_radius_bottom_right = MARK_CORNER_RADIUS
+	style.corner_radius_bottom_left = MARK_CORNER_RADIUS
+	return style
+
+
+static func _progress_mark_state_name(state: int) -> StringName:
+	match state:
+		ProgressMarkState.CURRENT:
+			return &"current"
+		ProgressMarkState.COMPLETED:
+			return &"completed"
+		_:
+			return &"upcoming"
+
+
+static func _progress_mark_shape_name(state: int) -> StringName:
+	match state:
+		ProgressMarkState.CURRENT:
+			return &"outline_with_center_bar"
+		ProgressMarkState.COMPLETED:
+			return &"solid_fill"
+		_:
+			return &"outline_only"
 
 
 static func _as_string_name(value: Variant) -> StringName:
