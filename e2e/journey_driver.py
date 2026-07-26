@@ -171,6 +171,24 @@ def wait_phase(game, phase, timeout=6.0):
     return projection(game)
 
 
+def wait_note_reveal_settled(game, timeout=6.0):
+    def reveal_is_settled(node):
+        state = node.call("get_content_layout_snapshot")["state"]
+        motion = state["motion"]
+        return (
+            state["valid"]
+            and not motion["active"]
+            and motion["completion_emitted"]
+        )
+
+    note = game.locator(path=NOTE)
+    expect(note, timeout=timeout).to_satisfy(
+        reveal_is_settled,
+        description="travel note reveal completed before settled evidence",
+    )
+    return note.call("get_content_layout_snapshot")
+
+
 def assert_active_view(game, view_id):
     main = game.locator(path=MAIN)
     expect(main).to_satisfy(

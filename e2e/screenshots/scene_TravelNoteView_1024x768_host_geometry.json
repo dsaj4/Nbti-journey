@@ -1,0 +1,24 @@
+{
+  "host_size": {
+    "width": 1024,
+    "height": 768
+  },
+  "content_rect": {
+    "x": 0.0,
+    "y": 96.0,
+    "width": 1024.0,
+    "height": 576.0
+  },
+  "matte_pixels": {
+    "top": 96,
+    "bottom": 96,
+    "left": 0,
+    "right": 0
+  },
+  "internal_capture": "scene_TravelNoteView_1024x576_content.png",
+  "internal_capture_size": {
+    "width": 1024,
+    "height": 576
+  },
+  "external_matte_in_internal_capture": false
+}

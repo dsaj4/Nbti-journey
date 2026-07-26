@@ -14,23 +14,25 @@
         "result": "pass",
         "test": "e2e/test_v0_1_0_M1_route_and_method.py",
         "evidence": [
-          "Both guide routes independently reach scar_gate_initial with exactly one route-correct method.",
-          "e2e/screenshots/scene_JourneyMapView_route/frame_002.png",
-          "e2e/screenshots/scene_JourneyMapView_liqing_route/frame_002.png"
+          "Both Azen and Liqing routes pass normal play and converge on the same Scar Gate.",
+          "Each route grants exactly one corresponding persistent method.",
+          "Fresh JourneyMap and GuideEncounter captures show both route states."
         ]
       },
       "v0.1.0-M2": {
         "result": "pass",
         "test": "e2e/test_v0_1_0_M2_eligibility_coverage.py",
         "evidence": [
-          "Each single method independently opens the shared Scar Gate through capability coverage and preserves its authored matching reason."
+          "Wenxi alone and Yanhen alone independently open Scar Gate through capability coverage.",
+          "No method combination or method/scene ID whitelist is used by the tested player flow."
         ]
       },
       "v0.1.0-M3": {
         "result": "pass",
         "test": "e2e/test_v0_1_0_M3_initial_judgment.py",
         "evidence": [
-          "Commit remains disabled before preselection; explicit commit freezes the initial action and advances through normal play.",
+          "The commit command stays disabled until an explicit action is selected.",
+          "The committed initial judgment remains frozen through the method step.",
           "e2e/screenshots/scene_JudgmentView.png"
         ]
       },
@@ -38,44 +40,45 @@
         "result": "pass",
         "test": "e2e/test_v0_1_0_M4_method_lens.py",
         "evidence": [
-          "Both methods use the same interaction template while revealing distinct reasons, observations, questions, and evidence.",
-          "e2e/screenshots/scene_JudgmentView_evidence/frame_001.png",
-          "e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_001.png"
+          "Both methods use one shared interaction template and reveal route-specific reason, evidence, observation, and question.",
+          "JudgmentView captures cover both method paths without method-specific mechanics."
         ]
       },
       "v0.1.0-M5": {
         "result": "pass",
         "test": "e2e/test_v0_1_0_M5_final_judgment.py",
         "evidence": [
-          "Keep and change paths both generate neutral natural-language feedback and reach the note without score or failure state.",
-          "e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
+          "Keep and change paths both commit through the same three choices and reach the note.",
+          "Feedback remains a neutral sentence and contains no score, win, or loss language.",
+          "e2e/screenshots/scene_JudgmentView_feedback/frame_000.png"
         ]
       },
       "v0.1.0-M6": {
         "result": "pass",
         "test": "e2e/test_v0_1_0_M6_travel_note.py",
         "evidence": [
-          "Travel-note fields match each played route and both restart and return-title commands clear the session through normal UI actions.",
-          "e2e/screenshots/scene_TravelNoteView.png",
-          "The non-16:9 run asserts complete content without crop, but its current PNG captures only the 1024x576 content area; host matte evidence remains a visual-check gap."
+          "Deterministic note fields and both reset commands pass for both guide paths with no ScrollContainer.",
+          "Runtime host geometry is 1024x768 with content Rect2(0,96,1024,576) and 96px top/bottom matte.",
+          "e2e/screenshots/scene_TravelNoteView_1024x768_host_geometry.json",
+          "e2e/screenshots/scene_TravelNoteView_1024x576_content.png"
         ]
       },
       "v0.1.0-M7": {
         "result": "pass",
         "test": "e2e/test_v0_1_0_M7_input_lifecycle.py",
         "evidence": [
-          "Keyboard focus, Escape lifecycle, pointer controls, pause isolation, restart confirmation, mute, refresh reset, and 44px targets pass.",
-          "A touch-only title-to-note journey uses real InputEventScreenTouch events through JourneyMain.simulate_screen_touch and passes normal runtime assertions.",
-          "e2e/screenshots/scene_M7_touch_journey.png",
-          "The touch screenshot proves arrival at TravelNoteView but was captured before its reveal animation settled; that evidence gap is tracked under TravelNoteView."
+          "Keyboard, pointer, pause isolation, restart confirmation, mute, refresh reset, focus order, and touch targets pass.",
+          "The touch-only journey waits for travel_note_reveal completion before capturing the complete note.",
+          "e2e/screenshots/scene_M7_touch_journey.png"
         ]
       },
       "v0.1.0-M8": {
         "result": "pass",
         "test": "e2e/test_v0_1_0_M8_feedback_and_timing.py",
         "evidence": [
-          "The complete feedback chain reaches the travel note in under 240 seconds and records every required audio cue after the first gesture.",
-          "Dynamic frame hashes differ for route ink, node breathing, fog/light, evidence reveal, seal feedback, and note reveal."
+          "The complete journey, including settled note reveal, finishes well under 240 seconds.",
+          "All six event cues occur after the first gesture; route, evidence, judgment atmosphere, feedback, and note motion are present.",
+          "JourneyMap node breathing has changing pixels but fails the separate visual-perceptibility gate recorded under visual_checks."
         ]
       }
     }
@@ -94,61 +97,73 @@
   "visual_checks": {
     "Main": {
       "screenshot": "e2e/screenshots/scene_Main.png",
-      "captures": ["e2e/screenshots/scene_Main.png"],
+      "captures": [
+        "e2e/screenshots/scene_Main.png"
+      ],
       "vqa_log": "e2e/screenshots/vqa.log",
       "result": "pass",
-      "notes": "One coherent primary view fills the complete SafeCanvas with no duplicate visual layer.",
+      "notes": "One coherent primary view fills the authored canvas without duplicate or debug layers.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:02:52Z",
+          "ts": "2026-07-26T11:48:23Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
-          "files": ["E:/Project/nbti-journey/e2e/screenshots/scene_Main.png"],
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_Main.png"
+          ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify one coherent active primary view across the complete 1280x720 SafeCanvas with no duplicate, debug, blank, crop, overlap, or atlas leakage.",
+          "context": "Does this capture satisfy Main's visual contract? Verify the complete 1280x720 SafeCanvas shows exactly one coherent primary view, fixed keep-aspect authored layout, persistent tools using isolated named atlas regions, and no duplicate layer, debug UI, blank region, crop, overlap, or whole-atlas leakage.",
           "verdict": "pass",
-          "output_summary": "Complete 1280x720 SafeCanvas with one coherent primary view and no visible presentation defects."
+          "output_summary": "Main presents one complete coherent primary view with no visual artifacts."
         }
       ]
     },
     "GameWorld": {
       "screenshot": "e2e/screenshots/scene_GameWorld.png",
-      "captures": ["e2e/screenshots/scene_GameWorld.png"],
+      "captures": [
+        "e2e/screenshots/scene_GameWorld.png"
+      ],
       "vqa_log": "e2e/screenshots/vqa.log",
       "result": "pass",
       "notes": "The non-visual ECS host contributes no independent visible layer.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:03:23Z",
+          "ts": "2026-07-26T11:48:23Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
-          "files": ["E:/Project/nbti-journey/e2e/screenshots/scene_GameWorld.png"],
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_GameWorld.png"
+          ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify the non-visual ECS host contributes no independent layer, clipping, overlap, atlas leakage, or false state.",
+          "context": "Does this capture satisfy GameWorld's non-visual host contract? Verify it contributes no independent visible layer, artifact, clipping, overlap, false state, debug UI, or atlas leakage over the one active primary view.",
           "verdict": "pass",
-          "output_summary": "No independent GameWorld visual layer or artifact is visible."
+          "output_summary": "GameWorld adds no independent visible layer or artifact."
         }
       ]
     },
     "TitleView": {
       "screenshot": "e2e/screenshots/scene_TitleView.png",
-      "captures": ["e2e/screenshots/scene_TitleView.png"],
+      "captures": [
+        "e2e/screenshots/scene_TitleView.png"
+      ],
       "vqa_log": "e2e/screenshots/vqa.log",
-      "result": "fail",
-      "notes": "The visible title composition passes, but pause_audio_icons has no TitleView-scoped Visual Asset Contract row. Final result is stricter than the VQA warning because current-tag binding-preflight failures are mandatory failures. The current-state label and action glyph also communicate audio semantics ambiguously.",
+      "result": "pass",
+      "notes": "Identity, exact slogan, start command, current-state audio semantics, readability, and atlas isolation pass.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:03:59Z",
+          "ts": "2026-07-26T11:48:23Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
-          "files": ["E:/Project/nbti-journey/e2e/screenshots/scene_TitleView.png"],
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TitleView.png"
+          ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify identity, exact slogan, route landscape, start command, tools, version, readable Chinese, isolated atlas regions, fixed layout, and no clipping or overlap.",
-          "verdict": "warning",
-          "output_summary": "Title presentation passes, but the audio label/glyph conflict and incomplete toolbar contract scope need resolution."
+          "context": "Does the title capture satisfy its scene contract? Verify NBTI Journey and exact slogan 寻幽探迹，思维奇旅 are first-viewport signals; route landscape, start command, version, and top-right tools are readable; audible state visibly pairs 有声 with the unslashed speaker while tooltip/action semantics need not be inferred; layout is fixed with no clipping/overlap; every icon/button uses only its intended atlas region.",
+          "verdict": "pass",
+          "output_summary": "Title identity, slogan, landscape, commands, version, and audible-state tools pass."
         }
       ]
     },
@@ -159,11 +174,11 @@
         "e2e/screenshots/scene_PrologueView_beat_2.png"
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
-      "result": "fail",
-      "notes": "Both structural progress marks are now clearly visible and advance correctly. Final result is fail because the persistent tools and procedural progress marks are not completely documented by scene-scoped bindings; the audio label/glyph ambiguity remains.",
+      "result": "pass",
+      "notes": "Both invitation beats and structural progress states advance without layout movement.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:04:47Z",
+          "ts": "2026-07-26T11:48:23Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
@@ -172,9 +187,9 @@
             "E:/Project/nbti-journey/e2e/screenshots/scene_PrologueView_beat_2.png"
           ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify two chronological invitation beats, one paper surface, landscape continuity, two structural progress marks, final map command, tools, readable Chinese, stable layout, and isolated atlas regions.",
-          "verdict": "warning",
-          "output_summary": "Both prologue beats and progress states pass visually, with binding-documentation gaps and an ambiguous audio indicator."
+          "context": "Do both captures satisfy the two-beat prologue contract? Verify chronological invitation copy changes, two structural progress marks visibly advance without relying only on color, one paper surface and landscape context remain stable, the final map command and current-state audio indicator are readable, and no layout shift, clipping, overlap, or atlas-sheet leakage appears.",
+          "verdict": "pass",
+          "output_summary": "Both prologue beats advance copy and structural progress while layout stays stable."
         }
       ]
     },
@@ -194,10 +209,10 @@
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
       "result": "fail",
-      "notes": "Visible route, method, readability, atlas, and motion checks pass. Final result is fail because held-method emblems and persistent tools lack JourneyMapView-scoped Visual Asset Contract rows.",
+      "notes": "Routes, one-method state, route ink, readability, layout, and atlas isolation pass. Two independent native VQA calls, including a region-focused pixel-informed recheck, find the selectable guide-node breathing visually imperceptible at the required 0.5-second cadence.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:09:32Z",
+          "ts": "2026-07-26T11:54:22Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
@@ -214,9 +229,24 @@
             "E:/Project/nbti-journey/e2e/screenshots/scene_JourneyMapView_liqing_route/frame_002.png"
           ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify informed route choices, one route-correct method, both branch inks reaching the gate, bounded node breathing, readable controls, fixed layout, and atlas isolation.",
-          "verdict": "warning",
-          "output_summary": "Visible states pass route, method, readability, layout, atlas, and motion checks; the Visual Asset Contract omits JourneyMapView scope for held-method emblems and persistent tool icons."
+          "context": "Do these captures satisfy JourneyMapView's contract? Verify two informed guide choices, one route-correct held method at a time, both independent route inks visibly grow toward the same Scar Gate, structural node states do not rely on color alone, breathing/ink motion is restrained but observable, fixed layout and Chinese remain readable, persistent tools use current-state semantics, and every atlas-backed element shows only its intended region. Multiple methods may independently open the same scene; do not expect them to merge or create separate mechanics.",
+          "verdict": "fail",
+          "output_summary": "Journey map content passes, but guide-node breathing is not visually observable."
+        },
+        {
+          "ts": "2026-07-26T11:57:37Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JourneyMapView/frame_000.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JourneyMapView/frame_001.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JourneyMapView/frame_002.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Re-check whether the selectable guide node icons show restrained but observable opacity breathing across the 0.5-second cadence. Focus on Azen icon around x=602..663,y=128..191 and Liqing icon around x=223..289,y=348..418; compare by flipping frames, while the bottom-right panel should remain stable. Image-derived pixel audit reports Azen changed 1784 then 1770 pixels with mean absolute changes 3.93 and 1.56, Liqing changed 1428 then 1396 pixels with means 2.51 and 1.00, and a stable panel crop changed zero pixels. The contract asks for calm node breathing, not an attention-grabbing pulse. Decide from the images whether this is visually observable; do not pass solely because numbers differ.",
+          "verdict": "fail",
+          "output_summary": "Refined region-focused recheck still finds node opacity breathing imperceptible."
         }
       ]
     },
@@ -229,11 +259,11 @@
         "e2e/screenshots/scene_GuideEncounterView_liqing_method.png"
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
-      "result": "fail",
-      "notes": "Both guide pairs visibly retain the corrected selected-route ink and pass identity, layering, readability, and atlas checks. Final result is fail because encounter map context, procedural route context, and persistent tools are not completely covered by scene-scoped bindings.",
+      "result": "pass",
+      "notes": "Both route contexts, guide identities, poses, selected methods, readability, and atlas isolation pass.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:09:32Z",
+          "ts": "2026-07-26T11:54:22Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
@@ -244,9 +274,9 @@
             "E:/Project/nbti-journey/e2e/screenshots/scene_GuideEncounterView_liqing_method.png"
           ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify route-correct guides, poses, cards, retained origin-to-guide ink, readable Chinese, fixed layout, and atlas isolation.",
-          "verdict": "warning",
-          "output_summary": "Visible guide pairs pass route identity, persistence, layering, readability, layout, and atlas checks; encounter map, route, and tool bindings remain incomplete."
+          "context": "Do these captures satisfy GuideEncounterView's contract? Verify each selected route keeps the correct map/ink context from origin to guide; Azen and Liqing identities and neutral/method poses remain internally consistent; exactly the selected route's one persistent method is shown using the shared card language; readable Chinese, stable layout, current-state persistent tools, and isolated atlas regions have no overlap or leakage.",
+          "verdict": "pass",
+          "output_summary": "Both guide paths retain correct route context and one matching method."
         }
       ]
     },
@@ -271,11 +301,11 @@
         "e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
-      "result": "fail",
-      "notes": "Core facts, judgments, method evidence, neutral feedback, layout, and atlas isolation pass. Persistent tools lack a JudgmentView-scoped contract row, and atmospheric drift is not visually perceptible in the supplied four-frame sequence.",
+      "result": "pass",
+      "notes": "Shared judgment template, distinct method content, neutral feedback, perceptible scenic-only atmosphere, stable information column, and audio semantics pass.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:15:33Z",
+          "ts": "2026-07-26T12:01:47Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
@@ -298,9 +328,9 @@
             "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
           ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify common facts and three actions, both method reasons and evidence pairs, retained initial action, neutral feedback, stable motion, readable Chinese, fixed layout, and atlas isolation.",
-          "verdict": "fail",
-          "output_summary": "Core judgment states pass, but persistent pause/audio icons lack a JudgmentView contract row and atmospheric drift is not perceptible."
+          "context": "Do these captures satisfy JudgmentView's contract? Verify common facts and the same three actions before/after method use; both methods use the same interaction template while showing distinct reason, evidence, observation, and question; initial choice remains visible; feedback is neutral without score/win language; 7.2-second fog/inverse-light motion is restrained but clearly perceptible across the four 0.5-second frames, stays within the left 704px scenic region, and leaves all right-side text/control pixels and layout stable; current-state audio semantics, Chinese readability, and atlas isolation pass with no flashes or overlap.",
+          "verdict": "pass",
+          "output_summary": "Judgment states, both method lenses, neutral feedback, and left-only atmosphere pass."
         }
       ]
     },
@@ -308,33 +338,33 @@
       "screenshot": "e2e/screenshots/scene_TravelNoteView.png",
       "captures": [
         "e2e/screenshots/scene_TravelNoteView.png",
-        "e2e/screenshots/scene_TravelNoteView_1024x768.png",
         "e2e/screenshots/scene_M7_touch_journey.png",
+        "e2e/screenshots/scene_TravelNoteView_1024x576_content.png",
         "e2e/screenshots/scene_TravelNoteView/frame_000.png",
         "e2e/screenshots/scene_TravelNoteView/frame_001.png",
         "e2e/screenshots/scene_TravelNoteView/frame_002.png"
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
-      "result": "fail",
-      "notes": "Settled 720p captures contain all fields, route motif, safety copy, and commands. TravelNoteView lacks scene-matching contract rows for its route landscape and decision seal; the touch capture precedes settled reveal; the nominal 1024x768 file is a 1024x576 content-area capture and does not visually prove matte framing.",
+      "result": "pass",
+      "notes": "Settled pointer and touch captures contain every field, route motif, safety statement, and command. The truthful 1024x576 internal capture remains complete; runtime host geometry is recorded separately in e2e/screenshots/scene_TravelNoteView_1024x768_host_geometry.json.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:17:54Z",
+          "ts": "2026-07-26T12:01:47Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
           "files": [
             "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView.png",
-            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView_1024x768.png",
             "E:/Project/nbti-journey/e2e/screenshots/scene_M7_touch_journey.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView_1024x576_content.png",
             "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView/frame_000.png",
             "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView/frame_001.png",
             "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView/frame_002.png"
           ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify a complete no-scroll note with all route and judgment fields, route motif, safety statement, both commands, stable reveal, completed touch state, and complete non-16:9 presentation.",
-          "verdict": "fail",
-          "output_summary": "Binding scope is incomplete; the touch capture omits motif and safety content, and the nominal 1024x768 evidence is 1024x576."
+          "context": "Do these captures satisfy TravelNoteView's contract? Verify the settled 1280x720 and touch-only captures both show every route/judgment field, route motif, full safety statement, and both commands in one no-scroll 1120x630 note; reveal frames settle without celebratory effects or layout movement; text is complete and readable; the separately named 1024x576 internal-content image proves all authored content remains complete and uncropped for a 1024x768 host. Do NOT expect external matte pixels inside that internal screenshot: runtime geometry separately records host 1024x768, content Rect2(0,96,1024,576), and 96px top/bottom matte. Verify current-state audio semantics and isolated atlas regions, with no fabricated padding.",
+          "verdict": "pass",
+          "output_summary": "Settled pointer, touch, reveal, and truthful 1024x576 content evidence pass."
         }
       ]
     },
@@ -347,10 +377,10 @@
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
       "result": "pass",
-      "notes": "Normal, muted, and restart-confirmation states retain one fixed modal with readable commands and isolated atlas regions.",
+      "notes": "Normal, muted, and restart-confirmation modal states remain distinct and readable.",
       "vqa_calls": [
         {
-          "ts": "2026-07-26T03:19:42Z",
+          "ts": "2026-07-26T11:48:23Z",
           "mode": "question",
           "backend": "native",
           "model": "native",
@@ -360,9 +390,9 @@
             "E:/Project/nbti-journey/e2e/screenshots/scene_PauseOverlay_restart_confirmation.png"
           ],
           "log": "e2e/screenshots/vqa.log",
-          "context": "Verify one fixed modal, normal commands, distinct mute state, replacement confirmation content, readable warning, fixed layout, and atlas isolation.",
+          "context": "Do these captures satisfy PauseOverlay's visual contract? Verify one centered fixed modal blocks the coherent view beneath it; normal commands, muted/current-state semantics, and replacement restart-confirmation warning are distinct and readable; controls remain stable with no overflow; each command icon isolates one named atlas region and no whole sheet appears.",
           "verdict": "pass",
-          "output_summary": "PauseOverlay satisfies the binding preflight and all visible modal, mute-state, confirmation, readability, fixed-layout, and atlas-leakage criteria."
+          "output_summary": "Pause, muted, and restart-confirmation modal states pass."
         }
       ]
     }
@@ -370,7 +400,7 @@
   "phase4_review": [
     {
       "category": "scene_readability",
-      "verdict": "issue: the top-right master-audio control mixes a current-state label with an action glyph, making its meaning ambiguous"
+      "verdict": "ok"
     },
     {
       "category": "method_scene_independence",
@@ -382,7 +412,7 @@
     },
     {
       "category": "pacing_and_feedback",
-      "verdict": "issue: the supplied JudgmentView atmosphere frames do not make the intended drift visibly perceptible"
+      "verdict": "issue: selectable guide-node breathing is not visually perceptible across the supplied JourneyMapView frame sequence"
     },
     {
       "category": "input_coverage",
@@ -390,29 +420,21 @@
     },
     {
       "category": "responsive_framing",
-      "verdict": "issue: the 1024x768 host framing and matte bars are not directly shown by the current 1024x576 content-only capture"
+      "verdict": "ok"
     }
   ],
   "e2e_tests": {
-    "total": 17,
-    "passed": 17,
+    "total": 18,
+    "passed": 18,
     "failed": 0
   },
   "orphan_tests": [],
   "gameplay_issues": [
-    "The top-right master-audio control mixes a current-state label with an action glyph, making its meaning ambiguous.",
-    "The supplied JudgmentView atmosphere frames do not make the intended drift visibly perceptible.",
-    "The 1024x768 host framing and matte bars are not directly shown by the current 1024x576 content-only capture."
+    "Selectable JourneyMapView guide-node breathing is not visually perceptible across the required 0.5-second frame cadence."
   ],
   "critical_issues": [
-    "[visual-binding] pause_audio_icons is used by TitleView, PrologueView, JourneyMapView, GuideEncounterView, and JudgmentView but its Visual Asset Contract is scoped only to PauseOverlay.",
-    "[visual-binding] Prologue progress marks, JourneyMap held-method emblems, GuideEncounter selected-route map/ink context, and TravelNote landscape/seal do not have complete scene-matching binding coverage.",
-    "[TravelNoteView] The touch-only journey screenshot is captured before the note reveal settles, omitting the route motif and safety copy from the visual evidence.",
-    "[TravelNoteView] The nominal 1024x768 evidence PNG is 1024x576 content only, so the required non-16:9 host framing and matte bars are not visually demonstrated."
+    "[JourneyMapView] Selectable guide-node breathing is not visually perceptible across three 0.5-second frames; two native VQA calls agree after a region-focused recheck."
   ],
-  "major_issues": [
-    "The persistent master-audio control pairs a current-state label with an action glyph, creating ambiguous audio semantics.",
-    "JudgmentView atmospheric drift is not perceptible across the supplied four-frame sequence."
-  ],
+  "major_issues": [],
   "minor_issues": []
 }

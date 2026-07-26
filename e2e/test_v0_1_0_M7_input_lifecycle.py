@@ -25,6 +25,7 @@ from journey_driver import (
     assert_note_matches,
     session,
     start_to_map,
+    wait_note_reveal_settled,
     wait_phase,
 )
 
@@ -122,6 +123,7 @@ def test_real_screen_touch_events_drive_complete_journey_to_note(game):
     _touch_node(game, FEEDBACK_BLOCKER)
     wait_phase(game, "travel_note")
 
+    wait_note_reveal_settled(game)
     assert_note_matches(game, case, "cross_carefully", "defer_judgment")
     assert time.monotonic() - started_at < 600.0
     game.screenshot("e2e/screenshots/scene_M7_touch_journey.png")

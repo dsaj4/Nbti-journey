@@ -11,6 +11,7 @@ from journey_driver import (
     select_guide,
     session,
     start_to_map,
+    wait_note_reveal_settled,
     wait_phase,
     FEEDBACK_BLOCKER,
 )
@@ -35,6 +36,7 @@ def test_full_feedback_chain_finishes_well_inside_four_minutes(game):
     commit_judgment(game, "defer_judgment", "route_outcome")
     game.locator(path=FEEDBACK_BLOCKER).click()
     wait_phase(game, "travel_note")
+    wait_note_reveal_settled(game)
     elapsed = time.monotonic() - started_at
     assert elapsed < 240.0
     assert_note_matches(

@@ -1,7 +1,9 @@
+import json
 import os
+import struct
 from pathlib import Path
 
-from godot_e2e import GodotE2E, Vector2i, expect
+from godot_e2e import GodotE2E, Rect2, Vector2, Vector2i, expect
 
 from conftest import GODOT_PATH, GODOT_PROJECT
 from journey_driver import (
@@ -23,6 +25,7 @@ from journey_driver import (
     PROLOGUE_CONTINUE,
     ROUTE_CONFIRM,
     START_BUTTON,
+    wait_note_reveal_settled,
     wait_phase,
 )
 
@@ -35,6 +38,54 @@ def capture(game, name):
     path.parent.mkdir(parents=True, exist_ok=True)
     saved = game.screenshot(str(path))
     print(saved)
+    return path
+
+
+def png_size(path):
+    with path.open("rb") as image_file:
+        header = image_file.read(24)
+    assert header[:8] == b"\x89PNG\r\n\x1a\n"
+    return struct.unpack(">II", header[16:24])
+
+
+def write_host_geometry_evidence(game, internal_capture):
+    host_size = game.get_property("/root", "size")
+    content_rect = game.call(
+        MAIN,
+        "content_rect_for_viewport",
+        [Vector2(float(host_size.x), float(host_size.y))],
+    )
+    expected_rect = Rect2(0.0, 96.0, 1024.0, 576.0)
+    internal_size = png_size(internal_capture)
+
+    assert host_size == Vector2i(1024, 768)
+    assert content_rect == expected_rect
+    assert internal_size == (1024, 576)
+
+    evidence = {
+        "host_size": {"width": host_size.x, "height": host_size.y},
+        "content_rect": {
+            "x": content_rect.x,
+            "y": content_rect.y,
+            "width": content_rect.w,
+            "height": content_rect.h,
+        },
+        "matte_pixels": {"top": 96, "bottom": 96, "left": 0, "right": 0},
+        "internal_capture": internal_capture.name,
+        "internal_capture_size": {
+            "width": internal_size[0],
+            "height": internal_size[1],
+        },
+        "external_matte_in_internal_capture": False,
+    }
+    evidence_path = SCREENSHOTS / (
+        "scene_TravelNoteView_1024x768_host_geometry.json"
+    )
+    evidence_path.write_text(
+        json.dumps(evidence, ensure_ascii=True, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(evidence_path)
 
 
 def capture_sequence(game, directory, count):
@@ -137,12 +188,16 @@ def main():
         game.locator(path=FEEDBACK_BLOCKER).click()
         wait_phase(game, "travel_note")
         capture_sequence(game, "scene_TravelNoteView", 3)
-        game.wait_seconds(0.5)
+        wait_note_reveal_settled(game)
         capture(game, "scene_TravelNoteView.png")
 
         game.set_property("/root", "size", Vector2i(1024, 768))
         game.wait_seconds(0.5)
-        capture(game, "scene_TravelNoteView_1024x768.png")
+        internal_capture = capture(
+            game,
+            "scene_TravelNoteView_1024x576_content.png",
+        )
+        write_host_geometry_evidence(game, internal_capture)
 
         assert game.get_property(MUTE_TOOL, "visible") is True
 
