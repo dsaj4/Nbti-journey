@@ -58,3 +58,11 @@
 - Fog drift is bounded to `+/-42px` with `4%-10%` opacity, while inverse light is bounded to `+/-26px` with `3%-8%` opacity. Sine position plus cosine opacity avoids a static-looking first sample without producing a flash.
 - Exact half-second samples, extrema, inactive reset, and layout invariance are unit-covered. The focused suite passed `17/17`, the headless build passed, and native four-frame VQA passed.
 - No asset was added or regenerated; the external `gpt-image-2-style-library -> generate_image.py -> gpt-image-2` route remains the only future visual-generation path.
+
+## v0.1.0 Fixgap: Perceptible Journey Nodes
+
+- Selectable JourneyMap guide nodes use a `2.4s` sinusoidal opacity cycle with a `0.60` floor so the breathing remains calm but reads at the Evaluator's `0.5s` capture cadence.
+- In selection state, apply the motion through both selectable guide icons' `self_modulate`; in route-travel state, project the same restrained cycle through the current-marker icon as required by `SCENES.md` [v0.1.0-M8]. Bounds, labels, information band, commands, and persistent tools remain fixed while route ink advances independently.
+- Unit coverage owns exact extrema, half-second samples, cycle wrap, stable targets, repeated-snapshot continuity, and inactive-guide reset behavior. Worker-focused tests passed `6/6`, the headless build passed, and native three-frame VQA passed.
+- No asset was added or regenerated; future visual material remains locked to `gpt-image-2-style-library -> generate_image.py -> gpt-image-2`.
+- Independent verification passed the focused build/test checks and both selection-state and route-travel VQA. The route marker stayed about `29x29`, and stable information/tool crops had zero changed pixels.

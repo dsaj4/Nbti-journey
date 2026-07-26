@@ -156,17 +156,46 @@ func test_route_travel_projects_one_line_exact_held_method_and_same_geometry() -
 	assert_bool(invalid_projection["state"]["gate_open"]).is_false()
 
 
-func test_node_breathing_is_deterministic_bounded_and_layout_stable() -> void:
+func test_node_breathing_has_exact_extrema_half_second_samples_and_wraps() -> void:
+	var view := _make_view()
+	view.apply_snapshot(_map_snapshot())
+	var motion: Dictionary = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["opacity"]).is_equal_approx(0.8, 0.0001)
+
+	view.simulate_advance_motion(0.6)
+	motion = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["opacity"]).is_equal_approx(1.0, 0.0001)
+
+	view.simulate_advance_motion(1.2)
+	motion = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["opacity"]).is_equal_approx(0.6, 0.0001)
+
+	view.simulate_advance_motion(0.6)
+	motion = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["elapsed"]).is_equal_approx(0.0, 0.0001)
+	assert_float(motion["opacity"]).is_equal_approx(0.8, 0.0001)
+
+	view.simulate_advance_motion(0.5)
+	motion = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["opacity"]).is_equal_approx(0.9932, 0.0001)
+	view.simulate_advance_motion(0.5)
+	motion = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["opacity"]).is_equal_approx(0.9, 0.0001)
+	view.simulate_advance_motion(0.5)
+	motion = view.get_content_layout_snapshot()["state"]["motion"]
+	assert_float(motion["opacity"]).is_equal_approx(0.6586, 0.0001)
+
+
+func test_node_breathing_preserves_layout_targets_and_inactive_guides() -> void:
 	var view := _make_view()
 	var snapshot := _map_snapshot()
 	view.apply_snapshot(snapshot)
 	var before := view.get_content_layout_snapshot()
-
 	view.simulate_advance_motion(0.6)
 	var moving := view.get_content_layout_snapshot()
 	var motion: Dictionary = moving["state"]["motion"]
 	assert_bool(motion["active"]).is_true()
-	assert_float(motion["opacity"]).is_between(0.82, 1.0)
+	assert_float(motion["opacity"]).is_between(0.6, 1.0)
 	assert_bool(motion["targets"] == ["azen_node", "liqing_node"]).is_true()
 	assert_bool(moving["layout"] == before["layout"]).is_true()
 
@@ -176,12 +205,16 @@ func test_node_breathing_is_deterministic_bounded_and_layout_stable() -> void:
 		view.get_content_layout_snapshot()["state"]["motion"]["elapsed"]
 	).is_equal_approx(elapsed, 0.0001)
 
-	view.simulate_advance_motion(12.0)
-	var wrapped: Dictionary = view.get_content_layout_snapshot()["state"]["motion"]
-	assert_float(wrapped["elapsed"]).is_between(0.0, 2.4)
-	assert_bool(
-		view.get_content_layout_snapshot()["layout"] == before["layout"]
-	).is_true()
+	var inactive := _map_snapshot()
+	inactive["phase_id"] = &"scar_gate_initial"
+	view.apply_snapshot(inactive)
+	var settled := view.get_content_layout_snapshot()
+	assert_bool(settled["state"]["motion"]["active"]).is_false()
+	assert_bool(settled["state"]["motion"]["targets"].is_empty()).is_true()
+	assert_float(settled["state"]["motion"]["opacity"]).is_equal_approx(1.0, 0.0001)
+	assert_float((view.get_node("MapRegion/AzenNode/Icon") as TextureRect).self_modulate.a).is_equal(1.0)
+	assert_float((view.get_node("MapRegion/LiqingNode/Icon") as TextureRect).self_modulate.a).is_equal(1.0)
+	assert_bool(settled["layout"] == before["layout"]).is_true()
 
 
 func test_map_sources_use_projection_boundaries_and_named_atlas_regions() -> void:

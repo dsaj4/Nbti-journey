@@ -73,6 +73,13 @@
 - **Reason:** Focus ownership belongs to the active primary view, not the persistent toolbar. `TitleView` defers focus to Start on activation, while `PauseOverlay` captures and restores the exact valid prior owner; the M7 E2E path asserts initial title focus and keyboard traversal through the pause controls.
 - **Citation:** `MEMORY.md` System Index entry `input_lifecycle`, linked `memory/input_lifecycle.md` Design Decisions (capture focus before opening and restore only a valid prior owner).
 
+### 2026-07-26T13:05:34Z - v0.1.0 - JourneyMap active-motion unit observation
+- **Finding:** Active-state tests assert reported `motion.opacity` and targets, but directly inspect guide `self_modulate.a` only after inactive reset; `CurrentMarker` alpha and `is_processing()` are not asserted, so a projection or scheduling regression could evade the focused unit suite.
+- **Severity:** minor
+- **Decision:** SKIP
+- **Reason:** The gap is valid hardening, but this fixgap round already observed the real selection icons and route-travel current marker through independent runtime captures and native VQA, including stable bounds and fixed UI crops. Adding another implementation-coupled projection assertion would duplicate the current visual gate without changing shipped behavior.
+- **Citation:** `GAP.md` C1/G1 Verification Notes and `memory/presentation.md` "v0.1.0 Fixgap: Perceptible Journey Nodes".
+
 ## Component Design Decisions
 
 - **EligibilitySnapshot**: eligibility evaluates each held method independently; presentation copy is looked up only after capability coverage succeeds and can never grant access.

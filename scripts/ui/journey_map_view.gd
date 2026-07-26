@@ -10,7 +10,7 @@ const MAP_ATLAS_PATH := "res://assets/ui/map_ui_atlas.png"
 const UI_ATLAS_PATH := "res://assets/ui/ui_panel_kit.png"
 const FONT_PATH := "res://assets/fonts/NotoSansSC-Regular.ttf"
 const BREATH_CYCLE_SECONDS := 2.4
-const BREATH_MIN_OPACITY := 0.82
+const BREATH_MIN_OPACITY := 0.60
 const GUIDE_PROFESSIONS := {
 	&"azen": "残图修补师",
 	&"liqing": "岩层拓印师",
