@@ -18,8 +18,14 @@ const INITIAL_ACTION_PREFIX := "初次选择："
 const OBSERVATION_LENS_POSITION := Vector2(38.0, 438.0)
 const OBSERVATION_FINAL_POSITION := Vector2(-602.0, 438.0)
 const ATMOSPHERE_CYCLE_SECONDS := 7.2
-const FOG_BASE_POSITION := Vector2(-8.0, 0.0)
-const LIGHT_BASE_POSITION := Vector2.ZERO
+const FOG_DRIFT_AMPLITUDE := 42.0
+const LIGHT_DRIFT_AMPLITUDE := 26.0
+const FOG_OPACITY_BASE := 0.07
+const FOG_OPACITY_AMPLITUDE := 0.03
+const LIGHT_OPACITY_BASE := 0.055
+const LIGHT_OPACITY_AMPLITUDE := 0.025
+const FOG_BASE_POSITION := Vector2(-42.0, 0.0)
+const LIGHT_BASE_POSITION := Vector2(-26.0, 0.0)
 
 @onready var _far_layer: TextureRect = $ScarGateFar
 @onready var _mid_layer: TextureRect = $ScarGateMid
@@ -455,10 +461,20 @@ func _apply_atmosphere_projection() -> void:
 	if not is_node_ready():
 		return
 	var phase := (_atmosphere_elapsed / ATMOSPHERE_CYCLE_SECONDS) * TAU
-	_fog_offset = sin(phase) * 6.0 if _atmosphere_active else 0.0
-	_light_offset = cos(phase) * 4.0 if _atmosphere_active else 0.0
-	_fog_opacity = 0.055 + sin(phase) * 0.012 if _atmosphere_active else 0.0
-	_light_opacity = 0.035 + cos(phase) * 0.008 if _atmosphere_active else 0.0
+	var drift := sin(phase)
+	var breath := cos(phase)
+	_fog_offset = drift * FOG_DRIFT_AMPLITUDE if _atmosphere_active else 0.0
+	_light_offset = -drift * LIGHT_DRIFT_AMPLITUDE if _atmosphere_active else 0.0
+	_fog_opacity = (
+		FOG_OPACITY_BASE + breath * FOG_OPACITY_AMPLITUDE
+		if _atmosphere_active
+		else 0.0
+	)
+	_light_opacity = (
+		LIGHT_OPACITY_BASE - breath * LIGHT_OPACITY_AMPLITUDE
+		if _atmosphere_active
+		else 0.0
+	)
 	_fog_drift.position = FOG_BASE_POSITION + Vector2(_fog_offset, 0.0)
 	_light_drift.position = LIGHT_BASE_POSITION + Vector2(_light_offset, 0.0)
 	_fog_drift.self_modulate = Color(0.82, 0.92, 0.88, _fog_opacity)

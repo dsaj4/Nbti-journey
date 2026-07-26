@@ -44,3 +44,17 @@
 - Prologue progress uses three opaque structural encodings inside the existing fixed rectangles: outline-only for upcoming, outline plus center bar for current, and solid fill for completed. Both beats retain identical geometry.
 - Guide encounters now retain the committed origin-to-guide route segment behind guide, copy, card, and commands. The line ignores mouse/focus input and clears on invalid snapshots.
 - Worker and independent native VQA both passed the two prologue states and all four guide/phase variants without adding or regenerating assets. The external `gpt-image-2-style-library -> gpt-image-2` provider lock remains authoritative for future visual material.
+
+## v0.1.0 Fixgap: Persistent Audio State Semantics
+
+- Persistent audio labels and icons both describe the current state: the audible label uses the unslashed `unmute` atlas region, while the muted label uses the slashed `mute` region.
+- Tooltip and accessibility copy continue to describe the action triggered by the control, keeping visible state and available action unambiguous.
+- Exact projection and atlas-region tests protect both states from semantic reversal and whole-sheet leakage without changing toolbar geometry, focus, theme, or lifecycle routing.
+- Focused tests passed `15/15`, and native VQA passed both live TitleView states without overlap, clipping, or atlas leakage.
+
+## v0.1.0 Fixgap: Perceptible Scenic Atmosphere
+
+- JudgmentView retains a `7.2s` cycle while fog and inverse-light layers move in opposite directions inside the clipped `704x720` scenic region; the information column never moves.
+- Fog drift is bounded to `+/-42px` with `4%-10%` opacity, while inverse light is bounded to `+/-26px` with `3%-8%` opacity. Sine position plus cosine opacity avoids a static-looking first sample without producing a flash.
+- Exact half-second samples, extrema, inactive reset, and layout invariance are unit-covered. The focused suite passed `17/17`, the headless build passed, and native four-frame VQA passed.
+- No asset was added or regenerated; the external `gpt-image-2-style-library -> generate_image.py -> gpt-image-2` route remains the only future visual-generation path.

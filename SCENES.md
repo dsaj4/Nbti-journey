@@ -37,11 +37,14 @@
 |---------|------------------|--------------|-----------------|
 | Letterbox matte | procedural | host remainder | Flat `deep_teal`; no gradient/orb/pattern and no crop of SafeCanvas |
 | SafeCanvas and containers | procedural | 1280x720 | Anchors remain fixed while host window scales |
+| Persistent tools overlay | pause_audio_icons / assets/ui/pause_audio_icons.png | 48x48 each | Shared named atlas regions remain fixed at top-right on every primary view; icon and visible label describe current state while tooltip/accessibility name describes the toggle action |
 | Audio host | not required this tag | non-visual | Audio uses rows in ASSETS.md or M10 procedural fallback; no visual asset |
 
 ### Acceptance criteria
 
 - [v0.1.0-M7] At `1440x900` and `1024x768`, the entire 16:9 canvas is visible with even matte bars and no reflow or crop.
+- Non-16:9 evidence uses two truthful parts: the runtime root size plus `content_rect_for_viewport`/matte assertions prove host framing, while GodotMaker's required internal `game.screenshot()` proves the scaled 16:9 content is complete. At `1024x768`, that internal content capture is intentionally `1024x576` and excludes the external matte pixels.
+- Internal viewport evidence must be named for its captured content size (for example, `scene_TravelNoteView_1024x576_content.png`); it must not be presented as a 1024x768 host-window screenshot or padded/composited with fabricated matte pixels.
 - Exactly one of `TitleView`, `PrologueView`, `JourneyMapView`, `GuideEncounterView`, `JudgmentView`, or `TravelNoteView` is visible in any normal screenshot.
 - `PauseOverlay` can cover the active view while the view underneath remains frozen and coherent.
 - No world-space player, free camera, combat HUD, debug label, or placeholder texture is visible.
@@ -108,7 +111,7 @@
 | Mountain landscape | journey_map_first_segment / assets/backgrounds/journey_map_first_segment.png | 1280x720 | Strong mountain/pass landmark, text-safe left zone, no fake text/buttons |
 | Title, Slogan, commands, version | UI text + cjk_body_font / assets/fonts/NotoSansSC-Regular.ttf | title 48px; Slogan 24px; command 22px | Longest Chinese text fits; title remains game identity rather than oversized hero marketing |
 | Start command surface/focus | ui_panel_kit / assets/ui/ui_panel_kit.png | 240x56 | Rectangular paper/ink control, <=6px corners, focused state includes outline |
-| Mute tool | pause_audio_icons / assets/ui/pause_audio_icons.png | 48x48 | Mute/unmute symbols distinct and paired with tooltip |
+| Mute tool | pause_audio_icons / assets/ui/pause_audio_icons.png | 48x48 | Visible icon and label both describe current audible/muted state; tooltip and accessible name describe the toggle action |
 
 ### Acceptance criteria
 
@@ -150,8 +153,9 @@
 | Landscape continuation | journey_map_first_segment / assets/backgrounds/journey_map_first_segment.png | 1280x720 | Same crop/alignment as title, with readable note contrast |
 | Old travel note | travel_note_frame / assets/ui/travel_note_frame.png | 720x430 NinePatch crop | Paper texture stays subtle and contains no baked writing |
 | Narrative/commands/progress labels | UI text + cjk_body_font / assets/fonts/NotoSansSC-Regular.ttf | body 24px; command 22px | Premise fits in two beats with no clipped punctuation |
+| Structural progress marks | procedural | two 30x12 marks inside 72x12 | Outline-only means upcoming, outline plus center bar means current, and solid fill means completed; geometry is identical in both beats |
 | Continue command/focus | ui_panel_kit / assets/ui/ui_panel_kit.png | 220x52 | Stable selected/focused states |
-| Persistent tools | pause_audio_icons / assets/ui/pause_audio_icons.png | 48x48 each | Match TitleView placement and semantics |
+| Persistent tools | pause_audio_icons / assets/ui/pause_audio_icons.png | 48x48 each | Match TitleView placement and current-state icon/label semantics |
 
 ### Acceptance criteria
 
@@ -241,6 +245,7 @@
 | Element | Asset Row / Path | Runtime Size | Visual Contract |
 |---------|------------------|--------------|-----------------|
 | Map context | journey_map_first_segment / assets/backgrounds/journey_map_first_segment.png | 1280x720 | Landmark and selected route still readable; no heavy blur |
+| Selected route context | procedural | normalized origin-to-guide Line2D segment | Uses the committed route's canonical geometry behind encounter content; remains unchanged between neutral and method states and ignores input |
 | 阿岑 poses | azen_neutral / assets/characters/azen_neutral.png; azen_method / assets/characters/azen_method.png | 45% vh / 324px | Static UI display derived from azen_canonical; no combat/action pose |
 | 砾青 poses | liqing_neutral / assets/characters/liqing_neutral.png; liqing_method / assets/characters/liqing_method.png | 45% vh / 324px | Static UI display derived from liqing_canonical; no combat/action pose |
 | Method frame | method_card_frame / assets/ui/method_card_frame.png | 260x360 | Shared visual structure for both methods; no nested card |
@@ -358,6 +363,7 @@
 | Header seal | decision_stamp / assets/ui/decision_stamp.png | 72x72 | Same restrained commitment language as judgment scene |
 | All evidence/safety/command text | UI text + cjk_body_font / assets/fonts/NotoSansSC-Regular.ttf | body 18-20px; heading 30px; commands 20px | All fields visible in one frame; long reason wraps within fixed column |
 | Command surfaces/focus | ui_panel_kit / assets/ui/ui_panel_kit.png | 200x52 each | Stable bounds and clear focus, no reward button styling |
+| Persistent tools | pause_audio_icons / assets/ui/pause_audio_icons.png | 48x48 each | Fixed top-right overlay remains outside note content and uses current-state icon/label semantics |
 
 ### Acceptance criteria
 
@@ -366,6 +372,8 @@
 - The note is exactly one `1120x630` surface with no `ScrollContainer`, pagination, disclosure, or overflow at all required viewports.
 - [v0.1.0-M5] The keep/adjust sentence reflects only the two committed actions and does not evaluate either choice.
 - [v0.1.0-M8] Fields may reveal in order, but the settled frame contains every item and no celebratory particles/confetti.
+- Any completion screenshot used as settled visual evidence, including the touch-only path, waits until `presentation_motion_completed("travel_note_reveal")` or the equivalent public projection reports `state.motion.active == false`; reaching the `travel_note` phase alone is not a settled capture boundary.
+- At a `1024x768` host size, runtime geometry proves `Rect2(0, 96, 1024, 576)` content plus even matte bars, and the separately named `1024x576` internal capture proves that every note field remains complete without crop.
 - Both completion commands are visible, focusable, and do not shift when the method/reason string changes.
 
 ### Transitions

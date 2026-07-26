@@ -66,6 +66,13 @@
 - **Reason:** J2's shipped behavior is already covered across both committed routes, encounter/reward phases, unknown phases/routes, invalid clearing, canonical geometry, and independent four-state VQA. Same-session route switching is not a legal journey transition, so the suggested cases are useful future hardening rather than a current behavior gap.
 - **Citation:** `GAP.md` J2 and `memory/route_ink.md` "v0.1.0 Fixgap: Canonical Route Prefixes".
 
+### 2026-07-26T11:27:40Z - v0.1.0 - persistent-tools focus entry
+- **Finding:** Persistent pause/audio buttons become focusable but no control receives initial focus or focus after tools are restored. Keyboard and assistive-technology users can have no active entry point to reach the mute action. The tests assert `FOCUS_ALL` but do not exercise a focus owner.
+- **Severity:** major
+- **Decision:** REJECT
+- **Reason:** Focus ownership belongs to the active primary view, not the persistent toolbar. `TitleView` defers focus to Start on activation, while `PauseOverlay` captures and restores the exact valid prior owner; the M7 E2E path asserts initial title focus and keyboard traversal through the pause controls.
+- **Citation:** `MEMORY.md` System Index entry `input_lifecycle`, linked `memory/input_lifecycle.md` Design Decisions (capture focus before opening and restore only a valid prior owner).
+
 ## Component Design Decisions
 
 - **EligibilitySnapshot**: eligibility evaluates each held method independently; presentation copy is looked up only after capability coverage succeeds and can never grant access.

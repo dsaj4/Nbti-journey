@@ -399,7 +399,7 @@ func _render_persistent_tools() -> void:
 		_pause_tool_button.release_focus()
 		_mute_tool_button.release_focus()
 	var muted := bool(_last_snapshot.get("muted", false))
-	_mute_tool_button.icon = _unmute_texture if muted else _mute_texture
+	_mute_tool_button.icon = _mute_texture if muted else _unmute_texture
 	_mute_tool_button.tooltip_text = "开启声音" if muted else "静音"
 	_mute_tool_button.accessibility_name = _mute_tool_button.tooltip_text
 	_mute_tool_label.text = "已静音" if muted else "有声"

@@ -108,15 +108,40 @@ func test_scenic_motion_is_bounded_and_parent_hook_advances_child_reveals() -> v
 	assert_bool(atmosphere.clip_contents).is_true()
 	assert_int(atmosphere.mouse_filter).is_equal(Control.MOUSE_FILTER_IGNORE)
 
+	var initial_motion: Dictionary = before["state"]["presentation_motion"]
+	assert_float(initial_motion["atmosphere_cycle"]).is_equal_approx(7.2, 0.0001)
+	assert_float(initial_motion["fog_offset"]).is_equal_approx(0.0, 0.001)
+	assert_float(initial_motion["light_offset"]).is_equal_approx(0.0, 0.001)
+	assert_float(initial_motion["fog_opacity"]).is_equal_approx(0.10, 0.0001)
+	assert_float(initial_motion["light_opacity"]).is_equal_approx(0.03, 0.0001)
+
 	view.simulate_advance_presentation(1.8)
 	var moving := view.get_content_layout_snapshot()
 	var motion: Dictionary = moving["state"]["presentation_motion"]
 	assert_bool(motion["atmosphere_active"]).is_true()
-	assert_float(absf(float(motion["fog_offset"]))).is_less_equal(6.0)
-	assert_float(absf(float(motion["light_offset"]))).is_less_equal(4.0)
-	assert_float(motion["fog_opacity"]).is_between(0.043, 0.067)
-	assert_float(motion["light_opacity"]).is_between(0.027, 0.043)
+	assert_float(motion["fog_offset"]).is_equal_approx(42.0, 0.001)
+	assert_float(motion["light_offset"]).is_equal_approx(-26.0, 0.001)
+	assert_float(motion["fog_opacity"]).is_equal_approx(0.07, 0.0001)
+	assert_float(motion["light_opacity"]).is_equal_approx(0.055, 0.0001)
 	assert_bool(moving["layout"] == before["layout"]).is_true()
+
+	view.simulate_advance_presentation(1.8)
+	var inverse_light := view.get_content_layout_snapshot()
+	var inverse_motion: Dictionary = inverse_light["state"]["presentation_motion"]
+	assert_float(inverse_motion["fog_offset"]).is_equal_approx(0.0, 0.001)
+	assert_float(inverse_motion["light_offset"]).is_equal_approx(0.0, 0.001)
+	assert_float(inverse_motion["fog_opacity"]).is_equal_approx(0.04, 0.0001)
+	assert_float(inverse_motion["light_opacity"]).is_equal_approx(0.08, 0.0001)
+	assert_bool(inverse_light["layout"] == before["layout"]).is_true()
+
+	view.simulate_advance_presentation(1.8)
+	var opposite := view.get_content_layout_snapshot()
+	var opposite_motion: Dictionary = opposite["state"]["presentation_motion"]
+	assert_float(opposite_motion["fog_offset"]).is_equal_approx(-42.0, 0.001)
+	assert_float(opposite_motion["light_offset"]).is_equal_approx(26.0, 0.001)
+	assert_float(opposite_motion["fog_opacity"]).is_equal_approx(0.07, 0.0001)
+	assert_float(opposite_motion["light_opacity"]).is_equal_approx(0.055, 0.0001)
+	assert_bool(opposite["layout"] == before["layout"]).is_true()
 
 	view.apply_snapshot(_lens_snapshot(&"wenxi", true, true))
 	var reveal_before: Dictionary = (
@@ -134,6 +159,85 @@ func test_scenic_motion_is_bounded_and_parent_hook_advances_child_reveals() -> v
 	)
 	assert_bool(
 		view.get_content_layout_snapshot()["layout"] == before["layout"]
+	).is_true()
+
+
+func test_atmosphere_has_exact_half_second_samples_and_inactive_reset() -> void:
+	var view := _make_view()
+	var baseline_layout: Dictionary = (
+		view.get_content_layout_snapshot()["layout"].duplicate(true)
+	)
+	var expected_samples: Array[Dictionary] = [
+		{"fog": 0.0, "light": 0.0, "fog_alpha": 0.10, "light_alpha": 0.03},
+		{"fog": 17.7500, "light": -10.9881, "fog_alpha": 0.097189, "light_alpha": 0.032342},
+		{"fog": 32.1739, "light": -19.9172, "fog_alpha": 0.089284, "light_alpha": 0.038930},
+		{"fog": 40.5689, "light": -25.1141, "fog_alpha": 0.077765, "light_alpha": 0.048530},
+	]
+	var actual_samples: Array[Dictionary] = []
+
+	for index in expected_samples.size():
+		var projection := view.get_content_layout_snapshot()
+		var motion: Dictionary = projection["state"]["presentation_motion"]
+		var expected: Dictionary = expected_samples[index]
+		actual_samples.append(motion.duplicate(true))
+		assert_float(motion["fog_offset"]).is_equal_approx(expected["fog"], 0.001)
+		assert_float(motion["light_offset"]).is_equal_approx(expected["light"], 0.001)
+		assert_float(motion["fog_opacity"]).is_equal_approx(
+			expected["fog_alpha"], 0.0001
+		)
+		assert_float(motion["light_opacity"]).is_equal_approx(
+			expected["light_alpha"], 0.0001
+		)
+		assert_bool(projection["layout"] == baseline_layout).is_true()
+		if index < expected_samples.size() - 1:
+			view.simulate_advance_presentation(0.5)
+
+	for index in range(1, actual_samples.size()):
+		var previous: Dictionary = actual_samples[index - 1]
+		var current: Dictionary = actual_samples[index]
+		assert_float(absf(
+			float(current["fog_offset"]) - float(previous["fog_offset"])
+		)).is_greater(8.3)
+		assert_float(absf(
+			float(current["light_offset"]) - float(previous["light_offset"])
+		)).is_greater(5.1)
+		assert_float(absf(
+			float(current["fog_opacity"]) - float(previous["fog_opacity"])
+		)).is_greater(0.0027)
+		assert_float(absf(
+			float(current["light_opacity"]) - float(previous["light_opacity"])
+		)).is_greater(0.0022)
+
+	var inactive_snapshot := _snapshot()
+	inactive_snapshot["phase_id"] = &"map"
+	view.apply_snapshot(inactive_snapshot)
+	var reset_projection := view.get_content_layout_snapshot()
+	var reset_motion: Dictionary = reset_projection["state"]["presentation_motion"]
+	var fog := view.get_node("ScenicAtmosphere/FogDrift") as TextureRect
+	var light := view.get_node("ScenicAtmosphere/LightDrift") as TextureRect
+
+	assert_bool(reset_motion["atmosphere_active"]).is_false()
+	assert_float(reset_motion["atmosphere_elapsed"]).is_equal(0.0)
+	assert_float(reset_motion["fog_offset"]).is_equal(0.0)
+	assert_float(reset_motion["light_offset"]).is_equal(0.0)
+	assert_float(reset_motion["fog_opacity"]).is_equal(0.0)
+	assert_float(reset_motion["light_opacity"]).is_equal(0.0)
+	assert_bool(fog.position == JudgmentView.FOG_BASE_POSITION).is_true()
+	assert_bool(light.position == JudgmentView.LIGHT_BASE_POSITION).is_true()
+	assert_float(fog.self_modulate.a).is_equal(0.0)
+	assert_float(light.self_modulate.a).is_equal(0.0)
+	assert_bool(view.is_processing()).is_false()
+	assert_bool(reset_projection["layout"] == baseline_layout).is_true()
+
+	view.simulate_advance_presentation(0.5)
+	var inactive_motion: Dictionary = (
+		view.get_content_layout_snapshot()["state"]["presentation_motion"]
+	)
+	assert_float(inactive_motion["atmosphere_elapsed"]).is_equal(0.0)
+	assert_float(inactive_motion["fog_opacity"]).is_equal(0.0)
+	assert_float(inactive_motion["light_opacity"]).is_equal(0.0)
+	assert_bool(
+		view.get_content_layout_snapshot()["layout"] == baseline_layout
 	).is_true()
 
 

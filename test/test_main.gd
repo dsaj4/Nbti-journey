@@ -94,6 +94,48 @@ func test_main_keep_aspect_policy_centers_canvas_in_required_viewports() -> void
 	).is_true()
 
 
+func test_persistent_audio_tool_projects_audible_state_and_unmute_region() -> void:
+	var main := _make_main()
+	var projection := main.get_projection_snapshot()
+	var mute_tool := main.get_node(
+		"SafeCanvas/Overlays/PersistentTools/MuteButton"
+	) as Button
+	var icon := mute_tool.icon as AtlasTexture
+
+	assert_bool(projection["snapshot"]["muted"]).is_false()
+	assert_str(projection["persistent_tools"]["mute_label"]).is_equal("有声")
+	assert_str(projection["persistent_tools"]["mute_tooltip"]).is_equal("静音")
+	assert_str(mute_tool.accessibility_name).is_equal("静音")
+	assert_str(icon.atlas.resource_path).is_equal(
+		"res://assets/ui/pause_audio_icons.png"
+	)
+	assert_bool(icon.region == Rect2(352, 143, 106, 98)).is_true()
+	assert_bool(
+		icon.region == JourneyMain.ICON_REGIONS["unmute"]
+	).is_true()
+
+
+func test_simulate_toggle_mute_projects_muted_state_and_mute_region() -> void:
+	var main := _make_main()
+	var toggled := main.simulate_toggle_mute()
+	var projection := main.get_projection_snapshot()
+	var mute_tool := main.get_node(
+		"SafeCanvas/Overlays/PersistentTools/MuteButton"
+	) as Button
+	var icon := mute_tool.icon as AtlasTexture
+
+	assert_bool(toggled["snapshot"]["muted"]).is_true()
+	assert_bool(projection["snapshot"]["muted"]).is_true()
+	assert_str(projection["persistent_tools"]["mute_label"]).is_equal("已静音")
+	assert_str(projection["persistent_tools"]["mute_tooltip"]).is_equal("开启声音")
+	assert_str(mute_tool.accessibility_name).is_equal("开启声音")
+	assert_str(icon.atlas.resource_path).is_equal(
+		"res://assets/ui/pause_audio_icons.png"
+	)
+	assert_bool(icon.region == Rect2(209, 142, 93, 102)).is_true()
+	assert_bool(icon.region == JourneyMain.ICON_REGIONS["mute"]).is_true()
+
+
 func test_simulate_screen_touch_forwards_exact_events_through_viewport_chain() -> void:
 	var main := _make_main(E2EEnabledJourneyMain)
 	var capture := ScreenTouchInputCapture.new()
