@@ -1,7 +1,7 @@
-[gd_scene load_steps=23 format=3]
+[gd_scene format=3 uid="uid://ccren44ip33ey"]
 
 [ext_resource type="PackedScene" path="res://scenes/game_world.tscn" id="1_game_world"]
-[ext_resource type="Script" path="res://scripts/ui/main.gd" id="2_main"]
+[ext_resource type="Script" uid="uid://42l7hi3xvvl5" path="res://scripts/ui/main.gd" id="2_main"]
 [ext_resource type="PackedScene" path="res://scenes/views/title_view.tscn" id="3_title"]
 [ext_resource type="PackedScene" path="res://scenes/views/prologue_view.tscn" id="4_prologue"]
 [ext_resource type="PackedScene" path="res://scenes/views/journey_map_view.tscn" id="5_map"]
@@ -9,39 +9,16 @@
 [ext_resource type="PackedScene" path="res://scenes/views/judgment_view.tscn" id="7_judgment"]
 [ext_resource type="PackedScene" path="res://scenes/views/travel_note_view.tscn" id="8_note"]
 [ext_resource type="PackedScene" path="res://scenes/ui/pause_overlay.tscn" id="9_pause_overlay"]
-[ext_resource type="Script" path="res://scripts/input/input_intent_router.gd" id="10_router"]
-[ext_resource type="Script" path="res://scripts/audio/audio_director.gd" id="11_audio"]
-[ext_resource type="Texture2D" path="res://assets/ui/ui_panel_kit.png" id="12_panel_atlas"]
-[ext_resource type="Texture2D" path="res://assets/ui/pause_audio_icons.png" id="13_icon_atlas"]
-[ext_resource type="FontFile" path="res://assets/fonts/NotoSansSC-Regular.ttf" id="14_font"]
-[ext_resource type="Script" path="res://scripts/diagnostics/journey_timing_probe.gd" id="15_timing"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tool_button"]
-atlas = ExtResource("12_panel_atlas")
-region = Rect2(20, 276, 325, 145)
+[ext_resource type="Script" uid="uid://xdgg87h0v1cs" path="res://scripts/input/input_intent_router.gd" id="10_router"]
+[ext_resource type="Script" uid="uid://by3royh1hb3v6" path="res://scripts/audio/audio_director.gd" id="11_audio"]
+[ext_resource type="Texture2D" uid="uid://tbabu0gru7de" path="res://assets/ui/ui_panel_kit.png" id="12_panel_atlas"]
+[ext_resource type="Texture2D" uid="uid://ckmyco1svtwq8" path="res://assets/ui/pause_audio_icons.png" id="13_icon_atlas"]
+[ext_resource type="FontFile" uid="uid://dmfifhd45p7r6" path="res://assets/fonts/NotoSansSC-Regular.ttf" id="14_font"]
+[ext_resource type="Script" uid="uid://cjqrfudqowdk4" path="res://scripts/diagnostics/journey_timing_probe.gd" id="15_timing"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tool_focus"]
 atlas = ExtResource("12_panel_atlas")
 region = Rect2(709, 188, 296, 300)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pause"]
-atlas = ExtResource("13_icon_atlas")
-region = Rect2(70, 13, 77, 98)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_mute"]
-atlas = ExtResource("13_icon_atlas")
-region = Rect2(209, 142, 93, 102)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tool_button"]
-texture = SubResource("AtlasTexture_tool_button")
-texture_margin_left = 24.0
-texture_margin_top = 24.0
-texture_margin_right = 24.0
-texture_margin_bottom = 24.0
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tool_focus"]
 texture = SubResource("AtlasTexture_tool_focus")
@@ -51,6 +28,21 @@ texture_margin_right = 40.0
 texture_margin_bottom = 40.0
 draw_center = false
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_tool_button"]
+atlas = ExtResource("12_panel_atlas")
+region = Rect2(20, 276, 325, 145)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tool_button"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+texture = SubResource("AtlasTexture_tool_button")
+texture_margin_left = 24.0
+texture_margin_top = 24.0
+texture_margin_right = 24.0
+texture_margin_bottom = 24.0
+
 [sub_resource type="Theme" id="Theme_persistent_tools"]
 default_font = ExtResource("14_font")
 default_font_size = 18
@@ -59,78 +51,81 @@ Button/styles/hover = SubResource("StyleBoxTexture_tool_button")
 Button/styles/normal = SubResource("StyleBoxTexture_tool_button")
 Button/styles/pressed = SubResource("StyleBoxTexture_tool_button")
 
-[node name="Main" type="Control"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_pause"]
+atlas = ExtResource("13_icon_atlas")
+region = Rect2(70, 13, 77, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mute"]
+atlas = ExtResource("13_icon_atlas")
+region = Rect2(209, 142, 93, 102)
+
+[node name="Main" type="Control" unique_id=1907541069]
+process_priority = 100
 custom_minimum_size = Vector2(1280, 720)
 layout_mode = 3
 anchors_preset = 0
 offset_right = 1280.0
 offset_bottom = 720.0
-process_priority = 100
 script = ExtResource("2_main")
 
-[node name="GameWorld" parent="." instance=ExtResource("1_game_world")]
+[node name="GameWorld" parent="." unique_id=1047671848 instance=ExtResource("1_game_world")]
 
-[node name="InputIntentRouter" type="Node" parent="."]
+[node name="InputIntentRouter" type="Node" parent="." unique_id=902800830]
 script = ExtResource("10_router")
 
-[node name="SafeCanvas" type="Control" parent="."]
+[node name="SafeCanvas" type="Control" parent="." unique_id=2118481426]
 custom_minimum_size = Vector2(1280, 720)
-layout_mode = 0
+anchors_preset = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 mouse_filter = 2
 
-[node name="Views" type="Control" parent="SafeCanvas"]
+[node name="Views" type="Control" parent="SafeCanvas" unique_id=1350585447]
 custom_minimum_size = Vector2(1280, 720)
-layout_mode = 0
+anchors_preset = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 mouse_filter = 2
 
-[node name="TitleView" parent="SafeCanvas/Views" instance=ExtResource("3_title")]
+[node name="TitleView" parent="SafeCanvas/Views" unique_id=16651833 instance=ExtResource("3_title")]
 layout_mode = 0
 
-[node name="PrologueView" parent="SafeCanvas/Views" instance=ExtResource("4_prologue")]
+[node name="PrologueView" parent="SafeCanvas/Views" unique_id=276609307 instance=ExtResource("4_prologue")]
+layout_mode = 0
+
+[node name="JourneyMapView" parent="SafeCanvas/Views" unique_id=1755291691 instance=ExtResource("5_map")]
+layout_mode = 0
+
+[node name="GuideEncounterView" parent="SafeCanvas/Views" unique_id=102203120 instance=ExtResource("6_guide")]
+layout_mode = 0
+
+[node name="JudgmentView" parent="SafeCanvas/Views" unique_id=2077196538 instance=ExtResource("7_judgment")]
 visible = false
 layout_mode = 0
 
-[node name="JourneyMapView" parent="SafeCanvas/Views" instance=ExtResource("5_map")]
-visible = false
+[node name="TravelNoteView" parent="SafeCanvas/Views" unique_id=712043436 instance=ExtResource("8_note")]
 layout_mode = 0
 
-[node name="GuideEncounterView" parent="SafeCanvas/Views" instance=ExtResource("6_guide")]
-visible = false
-layout_mode = 0
-
-[node name="JudgmentView" parent="SafeCanvas/Views" instance=ExtResource("7_judgment")]
-visible = false
-layout_mode = 0
-
-[node name="TravelNoteView" parent="SafeCanvas/Views" instance=ExtResource("8_note")]
-visible = false
-layout_mode = 0
-
-[node name="Overlays" type="Control" parent="SafeCanvas"]
+[node name="Overlays" type="Control" parent="SafeCanvas" unique_id=1015196601]
 custom_minimum_size = Vector2(1280, 720)
-layout_mode = 0
+anchors_preset = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 mouse_filter = 2
 
-[node name="PersistentTools" type="Control" parent="SafeCanvas/Overlays"]
+[node name="PersistentTools" type="Control" parent="SafeCanvas/Overlays" unique_id=690653221]
 custom_minimum_size = Vector2(224, 48)
-layout_mode = 0
+anchors_preset = 0
 offset_left = 1008.0
 offset_right = 1232.0
 offset_bottom = 48.0
 mouse_filter = 2
 theme = SubResource("Theme_persistent_tools")
 
-[node name="PauseLabel" type="Label" parent="SafeCanvas/Overlays/PersistentTools"]
+[node name="PauseLabel" type="Label" parent="SafeCanvas/Overlays/PersistentTools" unique_id=1112439902]
 layout_mode = 0
 offset_right = 48.0
 offset_bottom = 48.0
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.0901961, 0.14902, 0.141176, 1)
 theme_override_fonts/font = ExtResource("14_font")
 theme_override_font_sizes/font_size = 18
@@ -138,27 +133,26 @@ text = "暂停"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="PauseButton" type="Button" parent="SafeCanvas/Overlays/PersistentTools"]
+[node name="PauseButton" type="Button" parent="SafeCanvas/Overlays/PersistentTools" unique_id=462606055]
 custom_minimum_size = Vector2(48, 48)
 layout_mode = 0
 offset_left = 52.0
 offset_right = 100.0
 offset_bottom = 48.0
+tooltip_text = "暂停旅途"
 focus_neighbor_left = NodePath("../MuteButton")
 focus_neighbor_right = NodePath("../MuteButton")
 focus_next = NodePath("../MuteButton")
 focus_previous = NodePath("../MuteButton")
-tooltip_text = "暂停旅途"
 accessibility_name = "暂停旅途"
 icon = SubResource("AtlasTexture_pause")
 expand_icon = true
 
-[node name="MuteLabel" type="Label" parent="SafeCanvas/Overlays/PersistentTools"]
+[node name="MuteLabel" type="Label" parent="SafeCanvas/Overlays/PersistentTools" unique_id=589560726]
 layout_mode = 0
 offset_left = 112.0
 offset_right = 160.0
 offset_bottom = 48.0
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.0901961, 0.14902, 0.141176, 1)
 theme_override_fonts/font = ExtResource("14_font")
 theme_override_font_sizes/font_size = 18
@@ -166,26 +160,26 @@ text = "有声"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MuteButton" type="Button" parent="SafeCanvas/Overlays/PersistentTools"]
+[node name="MuteButton" type="Button" parent="SafeCanvas/Overlays/PersistentTools" unique_id=1162601726]
 custom_minimum_size = Vector2(48, 48)
 layout_mode = 0
 offset_left = 164.0
 offset_right = 212.0
 offset_bottom = 48.0
+tooltip_text = "静音"
 focus_neighbor_left = NodePath("../PauseButton")
 focus_neighbor_right = NodePath("../PauseButton")
 focus_next = NodePath("../PauseButton")
 focus_previous = NodePath("../PauseButton")
-tooltip_text = "静音"
 accessibility_name = "静音"
 icon = SubResource("AtlasTexture_mute")
 expand_icon = true
 
-[node name="PauseOverlay" parent="SafeCanvas/Overlays" instance=ExtResource("9_pause_overlay")]
+[node name="PauseOverlay" parent="SafeCanvas/Overlays" unique_id=1153655913 instance=ExtResource("9_pause_overlay")]
 layout_mode = 0
 
-[node name="Audio" type="Node" parent="."]
+[node name="Audio" type="Node" parent="." unique_id=1855432367]
 script = ExtResource("11_audio")
 
-[node name="JourneyTimingProbe" type="Node" parent="."]
+[node name="JourneyTimingProbe" type="Node" parent="." unique_id=138441031]
 script = ExtResource("15_timing")
