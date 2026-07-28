@@ -37,6 +37,7 @@ for evaluator use.
 - Do not infer a committed action from UI selection state; only C_JudgmentRecord is authoritative.
 - Preserve the fixed stage-label bounds and zero glyph spacing so the label does not overlap heading, facts, or reserved tools.
 - Final judgment is valid only after the initial action and method lens are committed; do not accept a final preselection from a partial session.
+- v0.1.0 Fixgap: size fixed text panels from real font metrics, never from line counts alone. NotoSansSC @20 lays out at a 33px stride (`get_height(20)` 30 + default `line_spacing` 3); the ui_panel_kit NinePatch border art sits ~16-17px inside the panel rect edge, so centered text blocks need >=18px clearance to the panel edge. `test_authored_text_blocks_keep_panel_edge_safety_insets` locks this per label for both methods — line-count-only checks passed the clipped layout before.
 
 ## Open Issues
 

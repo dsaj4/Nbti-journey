@@ -58,7 +58,7 @@ func test_view_exposes_exact_layer_order_and_fixed_layout_snapshot() -> void:
 		"actual StageLabel rect: %s" % layout["stage_label"]
 	).is_true()
 	assert_bool(layout["heading"] == Rect2(752, 48, 480, 54)).is_true()
-	assert_bool(layout["fact_conflict"] == Rect2(742, 120, 500, 148)).is_true()
+	assert_bool(layout["fact_conflict"] == Rect2(742, 120, 500, 180)).is_true()
 	assert_bool(layout["choice_group"] == Rect2(742, 366, 500, 188)).is_true()
 	assert_bool(layout["choice_rows"] == [
 		Rect2(742, 366, 500, 52),
@@ -66,10 +66,10 @@ func test_view_exposes_exact_layer_order_and_fixed_layout_snapshot() -> void:
 		Rect2(742, 502, 500, 52),
 	]).is_true()
 	assert_bool(layout["commit"] == Rect2(882, 574, 220, 52)).is_true()
-	assert_bool(layout["initial_strip"] == Rect2(742, 280, 500, 42)).is_true()
-	assert_bool(layout["reason_band"] == Rect2(742, 334, 500, 92)).is_true()
+	assert_bool(layout["initial_strip"] == Rect2(742, 312, 500, 42)).is_true()
+	assert_bool(layout["reason_band"] == Rect2(742, 366, 500, 92)).is_true()
 	assert_bool(
-		layout["observation_question_band"] == Rect2(742, 438, 500, 178)
+		layout["observation_question_band"] == Rect2(742, 470, 500, 208)
 	).is_true()
 	assert_bool(layout["method_card"] == Rect2(436, 336, 260, 360)).is_true()
 	assert_bool(layout["evidence_layer"] == Rect2(8, 420, 420, 260)).is_true()
@@ -505,9 +505,9 @@ func test_authored_facts_fit_inside_unchanged_fact_panel() -> void:
 	var common := view.get_node("InformationRegion/FactBlock/CommonFact") as Label
 	var conflict := view.get_node("InformationRegion/FactBlock/Conflict") as Label
 
-	assert_bool(panel.get_rect() == Rect2(38, 120, 500, 148)).is_true()
-	assert_bool(common.get_rect() == Rect2(14, 4, 472, 72)).is_true()
-	assert_bool(conflict.get_rect() == Rect2(14, 76, 472, 68)).is_true()
+	assert_bool(panel.get_rect() == Rect2(38, 120, 500, 180)).is_true()
+	assert_bool(common.get_rect() == Rect2(14, 16, 472, 72)).is_true()
+	assert_bool(conflict.get_rect() == Rect2(14, 90, 472, 76)).is_true()
 	assert_bool(common.get_rect().intersects(conflict.get_rect())).is_false()
 	for label in [common, conflict]:
 		assert_bool(label.clip_text).is_true()
@@ -535,13 +535,13 @@ func test_authored_lens_copy_fits_fixed_label_bounds_for_both_methods() -> void:
 		},
 		{
 			"path": ^"InformationRegion/ObservationQuestionBand/ObservationLabel",
-			"rect": Rect2(12, 4, 476, 96),
+			"rect": Rect2(12, 18, 476, 100),
 			"font_size": 20,
 			"wrap": true,
 		},
 		{
 			"path": ^"InformationRegion/ObservationQuestionBand/QuestionLabel",
-			"rect": Rect2(12, 102, 476, 72),
+			"rect": Rect2(12, 118, 476, 76),
 			"font_size": 20,
 			"wrap": true,
 		},
@@ -601,6 +601,75 @@ func test_authored_lens_copy_fits_fixed_label_bounds_for_both_methods() -> void:
 				assert_float(text_width).is_less_equal(label.size.x)
 
 
+func test_authored_text_blocks_keep_panel_edge_safety_insets() -> void:
+	# Measured NinePatch border art: the inner border line sits ~16-17px
+	# inside the panel rect edge. The spacing-inclusive block is the engine's
+	# laid-out paragraph height and overestimates glyph ink by the trailing
+	# line spacing, so 18px keeps every real ink edge >= ~4px clear of the
+	# border art.
+	# Pre-fix geometry failed this (old QuestionLabel bottom clearance 10px,
+	# old Conflict bottom clearance 8px) — this locks the regression.
+	const MIN_BLOCK_EDGE_CLEARANCE := 18.0
+	var label_paths: Array[NodePath] = [
+		^"InformationRegion/FactBlock/CommonFact",
+		^"InformationRegion/FactBlock/Conflict",
+		^"InformationRegion/ObservationQuestionBand/ObservationLabel",
+		^"InformationRegion/ObservationQuestionBand/QuestionLabel",
+	]
+	for method_id in [&"wenxi", &"yanhen"]:
+		var view := _make_view()
+		view.apply_snapshot(_lens_snapshot(method_id, true, true))
+		await get_tree().process_frame
+		for label_path in label_paths:
+			var label := view.get_node(label_path) as Label
+			var panel := label.get_parent() as Control
+			var font := label.get_theme_font("font")
+			var font_size := label.get_theme_font_size("font_size")
+			var line_height := (
+				font.get_height(font_size)
+				+ label.get_theme_constant("line_spacing")
+			)
+			var line_count := label.get_line_count()
+			var block := line_count * line_height
+			assert_float(block).override_failure_message(
+				"%s %s block %.1f (%d lines) exceeds label height %.1f"
+				% [method_id, label.name, block, line_count, label.size.y]
+			).is_less_equal(label.size.y)
+			assert_int(label.vertical_alignment).is_equal(
+				VERTICAL_ALIGNMENT_CENTER
+			)
+			var top_clear := label.position.y + (label.size.y - block) / 2.0
+			var bottom_clear := (
+				panel.size.y - (label.position.y + (label.size.y + block) / 2.0)
+			)
+			assert_float(top_clear).override_failure_message(
+				(
+					"%s %s top_clear %.1f < %.1f (%d lines x %.1fpx)"
+					% [
+						method_id,
+						label.name,
+						top_clear,
+						MIN_BLOCK_EDGE_CLEARANCE,
+						line_count,
+						line_height,
+					]
+				)
+			).is_greater_equal(MIN_BLOCK_EDGE_CLEARANCE)
+			assert_float(bottom_clear).override_failure_message(
+				(
+					"%s %s bottom_clear %.1f < %.1f (%d lines x %.1fpx)"
+					% [
+						method_id,
+						label.name,
+						bottom_clear,
+						MIN_BLOCK_EDGE_CLEARANCE,
+						line_count,
+						line_height,
+					]
+				)
+			).is_greater_equal(MIN_BLOCK_EDGE_CLEARANCE)
+
+
 func test_final_choice_all_nine_combinations_share_nonoverlapping_layout() -> void:
 	var baseline_layout: Dictionary = {}
 	var baseline_tree: Dictionary = {}
@@ -639,10 +708,10 @@ func test_final_choice_all_nine_combinations_share_nonoverlapping_layout() -> vo
 				assert_bool(state["method_card_visible"]).is_false()
 				assert_bool(state["reason_visible"]).is_false()
 				assert_bool(state["evidence_visible"]).is_false()
-				assert_bool(layout["fact_conflict"] == Rect2(742, 120, 500, 148)).is_true()
-				assert_bool(layout["initial_strip"] == Rect2(742, 280, 500, 42)).is_true()
+				assert_bool(layout["fact_conflict"] == Rect2(742, 120, 500, 180)).is_true()
+				assert_bool(layout["initial_strip"] == Rect2(742, 312, 500, 42)).is_true()
 				assert_bool(layout["observation_question_band"] == Rect2(
-					102, 438, 500, 178
+					102, 470, 500, 208
 				)).is_true()
 				assert_bool(layout["choice_group"] == Rect2(742, 366, 500, 188)).is_true()
 				assert_bool(layout["commit"] == Rect2(882, 574, 220, 52)).is_true()

@@ -91,12 +91,15 @@ mouse_filter = 2
 layout_mode = 0
 
 [node name="PrologueView" parent="SafeCanvas/Views" unique_id=276609307 instance=ExtResource("4_prologue")]
+visible = false
 layout_mode = 0
 
 [node name="JourneyMapView" parent="SafeCanvas/Views" unique_id=1755291691 instance=ExtResource("5_map")]
+visible = false
 layout_mode = 0
 
 [node name="GuideEncounterView" parent="SafeCanvas/Views" unique_id=102203120 instance=ExtResource("6_guide")]
+visible = false
 layout_mode = 0
 
 [node name="JudgmentView" parent="SafeCanvas/Views" unique_id=2077196538 instance=ExtResource("7_judgment")]
@@ -104,6 +107,7 @@ visible = false
 layout_mode = 0
 
 [node name="TravelNoteView" parent="SafeCanvas/Views" unique_id=712043436 instance=ExtResource("8_note")]
+visible = false
 layout_mode = 0
 
 [node name="Overlays" type="Control" parent="SafeCanvas" unique_id=1015196601]

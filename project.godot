@@ -20,7 +20,7 @@ config/features=PackedStringArray("4.7")
 
 [autoload]
 
-AutomationServer="*uid://in1keqegyku1"
+AutomationServer="*res://addons/godot_e2e/automation_server.gd"
 ECS="*uid://dfqwl5njvdnmq"
 
 [display]
@@ -28,6 +28,7 @@ ECS="*uid://dfqwl5njvdnmq"
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
 
 [editor_plugins]
 

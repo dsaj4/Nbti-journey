@@ -283,14 +283,14 @@
 | Far/mid/foreground landscape | full canvas behind UI | 1280x720 each | Stone gate, broken warning stele, fog valley, narrow pass |
 | Procedural fog/light | scenic region | <=55%w x 100%h | Slow drift and local inverse light outside text safe area |
 | Scene heading | right-top | 480x54 | `缺刻关` and short stage label |
-| Common facts | right-upper | 500x148 | Shared facts visible in initial and final phases |
+| Common facts | right-upper | 500x180 | Shared facts visible in initial and final phases |
 | Choice group | right-lower | 500x188 | Same three rows: 遵从止步、谨慎越关、暂不判断 |
 | Commit command | right-bottom | 220x52 | “落印”; disabled until a choice is preselected |
 | Initial evidence strip | right-middle in later phases | 500x42 | Shows the committed initial action without replacing facts |
 | Method card slot | scenic/right boundary | 260x360 when active | Only held method; click reveals concrete reason before lens content |
 | Match reason band | right-middle | 500x92 | Full authored reason, displayed before “展开视角” |
 | Evidence reveal layer | scenic left | <=420x260 | Method-specific prop pair with local reveal |
-| Observation/question band | right-middle | 500x178 | Authored observation and key question, visible with facts and initial action |
+| Observation/question band | right-middle | 500x208 | Authored observation and key question, visible with facts and initial action |
 | Route feedback/seal | centered overlay after final commit | seal 96x96 | Natural keep/adjust sentence and restrained stamp; no score |
 | Persistent tools | top-right edge | 112x56 | Mute and pause outside copy region |
 

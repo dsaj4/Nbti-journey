@@ -22,6 +22,8 @@
 
 - 2026-07-24: Godot 4.7 parses the frozen Chinese JSON correctly through FileAccess and JSON; repository getters must return defensive deep copies.
 - 2026-07-24: A queued-for-free GECS entity keeps its node name until the frame ends; rename the retiring session before World removal so its replacement retains the stable JourneySession path.
+- 2026-07-28: Godot 4.7 editor saves rewrite `res://` autoloads to `uid://` form and drop `window/stretch/aspect` plus instance-node `visible = false` overrides; restore the semantic lines only (keep UID/`unique_id` churn) and never open the editor afterward — headless `--quit`/gdUnit/E2E runs do not rewrite `project.godot`.
+- 2026-07-28: Label text blocks measure `line_count * (font.get_height(size) + line_spacing)` (default spacing 3); the ui_panel_kit NinePatch inner border line sits ~16-17px inside the rect edge, so text panels gate at >=18px block-to-edge clearance.
 
 ## What Worked
 
