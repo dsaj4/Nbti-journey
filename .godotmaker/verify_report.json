@@ -1,6 +1,6 @@
 {
-  "result": "fail",
-  "ts": "2026-07-28T07:28:34Z",
+  "result": "pass",
+  "ts": "2026-07-28T08:59:49Z",
   "checks": {
     "build": {
       "result": "pass",
@@ -8,7 +8,7 @@
     },
     "unit_tests": {
       "result": "pass",
-      "passed": 213,
+      "passed": 214,
       "failed": 0,
       "failures": []
     },
@@ -18,13 +18,8 @@
       "format_drift": null
     },
     "static_check": {
-      "result": "fail",
-      "issues": [
-        {
-          "check": "static_check",
-          "detail": "AutomationServer autoload missing in project.godot"
-        }
-      ]
+      "result": "pass",
+      "issues": []
     }
   },
   "tooling_notes": []
