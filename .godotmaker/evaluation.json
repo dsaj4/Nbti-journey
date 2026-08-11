@@ -1,6 +1,6 @@
 {
   "tag": "v0.1.0",
-  "result": "reject",
+  "result": "approve",
   "playable_closed_loop": {
     "builds_clean": true,
     "boots_main_scene": true,
@@ -102,7 +102,7 @@
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
       "result": "pass",
-      "notes": "One coherent primary view fills the authored canvas without duplicate or debug layers.",
+      "notes": "One coherent primary view fills the authored canvas without duplicate, stacked, or first-frame-ghosted layers; declarative visible=false view overrides restored in the fixgap and re-verified on the fresh 2026-07-28 capture.",
       "vqa_calls": [
         {
           "ts": "2026-07-26T11:48:23Z",
@@ -116,6 +116,19 @@
           "context": "Does this capture satisfy Main's visual contract? Verify the complete 1280x720 SafeCanvas shows exactly one coherent primary view, fixed keep-aspect authored layout, persistent tools using isolated named atlas regions, and no duplicate layer, debug UI, blank region, crop, overlap, or whole-atlas leakage.",
           "verdict": "pass",
           "output_summary": "Main presents one complete coherent primary view with no visual artifacts."
+        },
+        {
+          "ts": "2026-07-28T09:06:51Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_Main.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Does this capture satisfy Main's visual contract? Verify the complete 1280x720 SafeCanvas shows exactly one coherent primary view, fixed keep-aspect authored layout, persistent tools using isolated named atlas regions, and no duplicate layer, no stacked/ghosted first-frame views, debug UI, blank region, crop, overlap, or whole-atlas leakage.",
+          "verdict": "pass",
+          "output_summary": "Exactly one coherent title view fills the canvas; clean isolated tool icons; no first-frame ghosting, atlas leakage, or debug UI."
         }
       ]
     },
@@ -316,8 +329,8 @@
         "e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
-      "result": "fail",
-      "notes": "Shared judgment template, distinct method content, neutral feedback, perceptible scenic-only atmosphere, stable information column, and audio semantics pass. Fresh 2026-07-28 native VQA finds two blocking text-safety defects: the wenxi final question last wrapped line touches the observation/question band bottom border, and the scene-facts panel fourth line is clipped by its bottom border in both method variants.",
+      "result": "pass",
+      "notes": "Shared judgment template, distinct method content, neutral feedback, perceptible scenic-only atmosphere confined to the left 704px (right side bit-exact), stable information column, audio semantics, and restored vertical ink safety all pass on fresh 2026-07-28 post-fixgap captures. The previously blocking facts-panel fourth-line and observation-band question-line bottom-border clipping is fixed (facts 500x180, observation band 500x208 with >=18px metric-derived block-to-edge clearance) and independently re-verified.",
       "vqa_calls": [
         {
           "ts": "2026-07-26T12:01:47Z",
@@ -360,6 +373,34 @@
           "context": "In the final judgment state, verify every glyph of the observation and follow-up question text is fully inside the lower-left observation+question panel with clear vertical safety from its bottom border (no clipping, no ink touching the border) and text is complete/readable in both method variants; rest of layout shows no overlap or clipping.",
           "verdict": "fail",
           "output_summary": "Final question last line touches the observation band bottom border; facts panel fourth line is clipped at the bottom border in both variants."
+        },
+        {
+          "ts": "2026-07-28T09:10:56Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_method_reason.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_final.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_yanhen_reason.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_yanhen_final.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_atmosphere/frame_000.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_atmosphere/frame_001.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_atmosphere/frame_002.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_atmosphere/frame_003.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_evidence/frame_000.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_evidence/frame_001.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_000.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_yanhen_evidence/frame_001.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_feedback/frame_000.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_feedback/frame_001.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_JudgmentView_feedback/frame_002.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Do these captures satisfy JudgmentView's contract? Verify common facts and the same three actions before/after method use; both methods use the same interaction template with distinct reason, evidence, observation, and question; initial choice visible; neutral feedback; restrained but perceptible 7.2s fog/inverse-light motion confined to the left 704px scenic region with stable right-side UI; audio semantics, readability, atlas isolation. Additionally verify every facts-panel glyph (incl. fourth line) and observation/question glyph (incl. wenxi question last line) sits fully inside its panel with clear vertical separation from the bottom border art in both method variants.",
+          "verdict": "pass",
+          "output_summary": "Contract holds in both method variants; previously blocking ink-overflow defect fixed — every glyph sits fully inside its panel with clear separation from the border art."
         }
       ]
     },
@@ -375,7 +416,7 @@
       ],
       "vqa_log": "e2e/screenshots/vqa.log",
       "result": "pass",
-      "notes": "Settled pointer and touch captures contain every field, route motif, safety statement, and command. The truthful 1024x576 internal capture remains complete; runtime host geometry is recorded separately in e2e/screenshots/scene_TravelNoteView_1024x768_host_geometry.json.",
+      "notes": "Settled pointer and touch captures contain every field, route motif, safety statement, and command; reveal converges exactly (final frame byte-identical to settled capture); the truthful 1024x576 internal capture remains complete with host geometry recorded separately. Fresh 2026-07-28 VQA returned warning on one style-only observation — the HUD 声 glyph terminates flush at the speaker icon edge; lead overrode to pass because the rendering is byte-identical to pre-fixgap captures (label rect x112..160 vs button x164, no true overlap) and audio semantics stay unambiguous; tracked in minor_issues.",
       "vqa_calls": [
         {
           "ts": "2026-07-26T12:01:47Z",
@@ -394,6 +435,24 @@
           "context": "Do these captures satisfy TravelNoteView's contract? Verify the settled 1280x720 and touch-only captures both show every route/judgment field, route motif, full safety statement, and both commands in one no-scroll 1120x630 note; reveal frames settle without celebratory effects or layout movement; text is complete and readable; the separately named 1024x576 internal-content image proves all authored content remains complete and uncropped for a 1024x768 host. Do NOT expect external matte pixels inside that internal screenshot: runtime geometry separately records host 1024x768, content Rect2(0,96,1024,576), and 96px top/bottom matte. Verify current-state audio semantics and isolated atlas regions, with no fabricated padding.",
           "verdict": "pass",
           "output_summary": "Settled pointer, touch, reveal, and truthful 1024x576 content evidence pass."
+        },
+        {
+          "ts": "2026-07-28T09:16:11Z",
+          "mode": "question",
+          "backend": "native",
+          "model": "native",
+          "files": [
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_M7_touch_journey.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView_1024x576_content.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView/frame_000.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView/frame_001.png",
+            "E:/Project/nbti-journey/e2e/screenshots/scene_TravelNoteView/frame_002.png"
+          ],
+          "log": "e2e/screenshots/vqa.log",
+          "context": "Do these captures satisfy TravelNoteView's contract? Verify the settled 1280x720 and touch-only captures both show every route/judgment field, route motif, full safety statement, and both commands in one no-scroll 1120x630 note; reveal frames settle without celebratory effects or layout movement; text complete/readable; the 1024x576 internal-content image proves all authored content complete and uncropped for a 1024x768 host (host geometry recorded separately: content Rect2(0,96,1024,576), 96px top/bottom matte); current-state audio semantics and isolated atlas regions, no fabricated padding.",
+          "verdict": "warning",
+          "output_summary": "Contract satisfied in all captures including truthful 1024x576 non-16:9 evidence; one minor non-blocking style note on the HUD audio label glyph edge."
         }
       ]
     },
@@ -429,7 +488,7 @@
   "phase4_review": [
     {
       "category": "scene_readability",
-      "verdict": "issue: JudgmentView text panels lack vertical ink safety — final question line touches the observation band bottom border and the facts panel clips its fourth line."
+      "verdict": "ok"
     },
     {
       "category": "method_scene_independence",
@@ -458,12 +517,10 @@
     "failed": 0
   },
   "orphan_tests": [],
-  "gameplay_issues": [
-    "JudgmentView vertical text safety: final question line touches the observation band bottom border (wenxi); facts panel fourth line clipped at bottom border (both methods)."
-  ],
-  "critical_issues": [
-    "JudgmentView text-panel ink safety: (1) wenxi final question last line is clipped by the observation/question band bottom border; (2) scene-facts panel fourth line is clipped by its bottom border in both method variants. Fresh native VQA verdict fail on 2026-07-28; violates SCENES.md JudgmentView acceptance criterion that every phase fits without scroll or clipping."
-  ],
+  "gameplay_issues": [],
+  "critical_issues": [],
   "major_issues": [],
-  "minor_issues": []
+  "minor_issues": [
+    "HUD audio label glyph edge: the final glyph of the persistent 有声 label terminates flush at the speaker icon edge in every view (pre-existing, byte-identical before this fixgap; label rect x112..160 vs button x164 — no true overlap; audio state semantics remain unambiguous)."
+  ]
 }
