@@ -1,0 +1,65 @@
+{
+  "status": "tag_sealed",
+  "tag": "v0.1.0",
+  "completed_at": "2026-08-11T22:33:08Z",
+  "archive_path": "docs/tags/v0.1.0/",
+  "git_tagged": true,
+  "summary": {
+    "tag_mechanics": [
+      "v0.1.0-M1",
+      "v0.1.0-M2",
+      "v0.1.0-M3",
+      "v0.1.0-M4",
+      "v0.1.0-M5",
+      "v0.1.0-M6",
+      "v0.1.0-M7",
+      "v0.1.0-M8"
+    ],
+    "systems_added": [
+      "InputIntentRouter",
+      "JourneyFlowSystem",
+      "JudgmentSystem",
+      "MethodEligibilitySystem",
+      "MethodLensSystem",
+      "RouteOutcomeSystem",
+      "RouteInkSystem",
+      "TravelNoteSystem",
+      "JourneyMapPresenter",
+      "RouteInkPresenter",
+      "EvidenceRevealLayer",
+      "AudioDirector",
+      "JourneyTimingProbe",
+      "ContentRepository"
+    ],
+    "components_added": [
+      "JourneyPhase",
+      "JourneyIntentQueue",
+      "RouteChoice",
+      "MethodInventory",
+      "SceneProgress",
+      "PauseState",
+      "AudioState",
+      "JudgmentRecord",
+      "LensPresentationState",
+      "EligibilitySnapshot",
+      "RouteInkProgress",
+      "RouteOutcome",
+      "TravelNoteSnapshot"
+    ],
+    "test_count": {
+      "unit": 24,
+      "e2e_tag": 10,
+      "e2e_regression": 0
+    }
+  },
+  "evidence": {
+    "archive_path": "docs/tags/v0.1.0/evidence/",
+    "e2e_files": 26,
+    "screenshots": 90
+  },
+  "doc_updates": [],
+  "known_limitations": [
+    "HUD audio label glyph edge: the final glyph of the persistent 有声 label terminates flush at the speaker icon edge in every view (pre-existing, byte-identical before this fixgap; label rect x112..160 vs button x164 — no true overlap; audio state semantics remain unambiguous).",
+    "ASSETS.md audio rows are deferred; v0.1.0 ships the documented procedural runtime fallback for the ambience loop and six cue classes."
+  ]
+}
